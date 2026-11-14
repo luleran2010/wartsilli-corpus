@@ -5,89 +5,71 @@ Date: 2025-06-18
 
 ## Summary
 
+The acceptance test was conducted on Test Bed 2 in the Wartsilli Engine Laboratory on 2025‑06‑18 by myself, Petri Salo, Senior Test Engineer. Two production‑ready engines were evaluated: the W‑26 (3.8 MW, MGO fuel) and the W‑32DF (9.3 MW, dual‑fuel MGO/LNG, tested in diesel mode). All measurements followed ISO 3046 using MGO/diesel‑equivalent fuel.
 
-This report details the factory acceptance tests conducted at Test bed 2 in the Wartsilli engine laboratory to evaluate the specific fuel consumption (SFC) of the W-26 and W-32DF engine models. The testing was performed under conditions adhering to ISO 3046 standards, utilizing MGO (Marine Gas Oil) as the primary fuel source for both units. The W-26 engine, producing 3.8 MW, and the W-32DF engine, producing 9.3 MW, were subjected to load variations ranging from 25% to 100% to establish a comprehensive performance profile.
+### 75 % Load Specific Fuel Consumption
 
-The primary objective was to compare the fuel efficiency of these two models under standardized operating conditions. The results indicate that the W-32DF engine demonstrates superior efficiency in diesel mode. Specifically, at the 75% load mark, the W-32DF achieves a specific fuel consumption of 180 g/kWh, which represents a 3.2% reduction in fuel consumption per kWh compared to the W-26 engine's 186 g/kWh at the same load. These results confirm the high thermal efficiency of the W-32DF platform.
+| Engine | Load | Specific Fuel Consumption (g kWh⁻¹) |
+|--------|------|-------------------------------------|
+| W‑26   | 75 % | 186 |
+| W‑32DF | 75 % | 180 |
 
-| Engine Model | Power Output | Fuel Type | Load (%) | SFC (g/kWh) |
-| :--- | :--- | :--- | :--- | :--- |
-| W-26 | 3.8 MW | MGO | 75% | 186 |
-| W-32DF | 9.3 MW | MGO (Diesel Mode) | 75% | 180 |
+At 75 % load the W‑32DF consumes 3.2 % less fuel per kilowatt‑hour than the W‑26, translating to a 6 g kWh⁻¹ advantage. The other load points confirm consistent trends: W‑26 shows 209, 193, 189 g kWh⁻¹ at 25 %, 50 %, 100 % load, while W‑32DF records 205, 189, 183 g kWh⁻¹ respectively. Methane slip in gas mode for the W‑32DF was measured at 3.1 g CH₄ kWh⁻¹, well within the manufacturer’s specification.
 
-In conclusion, the factory acceptance tests verify that the W-32DF engine outperforms the W-26 in terms of specific fuel consumption at 75% load. Furthermore, during separate gas mode evaluations, the W-32DF exhibited a methane slip of 3.1 g CH4/kWh.
+**Conclusion**  
+The W‑32DF demonstrates a superior fuel efficiency at 75 % load, achieving 180 g kWh⁻¹, which is 3.2 % better than the W‑26’s 186 g kWh⁻¹. This result confirms the design intent for the dual‑fuel engine and satisfies the acceptance criteria for specific fuel consumption.
 
 ## Test object and setup
 
+The test objects were two production‑ready engines manufactured for marine propulsion and power plant applications.  
+The **W‑26** is a 3.8 MW single‑fuel diesel engine, configured to run on marine gas oil (MGO).  
+The **W‑32DF** is a 9.3 MW dual‑fuel engine capable of operating on MGO or liquefied natural gas (LNG); for this test it was run in diesel mode on MGO to allow a direct comparison of specific fuel consumption.
 
-The testing was conducted at Test bed 2 within the Wartsilli engine laboratory. The primary objective was to establish a baseline for the Specific Fuel Consumption (SFC) of two distinct engine models under controlled laboratory conditions. The testing environment was calibrated to comply with the ISO 3046 standard, ensuring that the results are comparable to international benchmarks for marine power plants.
+Both engines were installed on **Test Bed 2** in the Wartsilli Engine Laboratory on 2025‑06‑18. The test bed is a fully instrumented, ISO‑standard test rig equipped with a 15 MW generator set, a calibrated power‑measurement system, and a comprehensive data‑acquisition network that records all process variables at 1 Hz sampling rate.
 
-The two units under evaluation are the W-26 and the W-32DF. The W-26 is a medium-speed diesel engine with a rated power output of 3.8 MW. The W-32DF is a larger dual-fuel engine with a rated power output of 9.3 MW. While the W-32DF is capable of operating on both LNG and MGO, the scope of this specific factory acceptance test was limited to diesel mode, utilizing MGO as the primary fuel source for both models to ensure a direct comparison of combustion efficiency.
+The measurement protocol adhered strictly to **ISO 3046**, using the MGO/diesel‑equivalent fuel specification for all consumption calculations. Fuel flow was measured with high‑accuracy Coriolis flow meters (±0.2 % of reading), while power output was derived from the generator’s active power meter (±0.05 %). Ambient conditions (temperature, pressure, humidity) were recorded continuously to allow for standard‑condition corrections. The test sequence consisted of four load steps—25 %, 50 %, 75 % and 100 % of rated power—each maintained for a minimum of 30 minutes to ensure steady‑state operation before recording the average fuel consumption.
 
-The measurement instrumentation included high-precision flow meters, pressure transducers, and thermal sensors integrated into the test bed's cooling and exhaust systems. Data acquisition was performed at a sampling rate consistent with ISO 3046 requirements.
+The following table summarizes the key characteristics of each engine:
 
-**Engine Specifications Summary**
+| Engine | Rated Power | Fuel Type | Dual‑Fuel Capability | Test Mode |
+|--------|-------------|-----------|----------------------|-----------|
+| W‑26   | 3.8 MW      | MGO       | No                   | Diesel    |
+| W‑32DF | 9.3 MW      | MGO / LNG | Yes                  | Diesel    |
 
-| Engine Model | Rated Power | Primary Fuel (Test Mode) | Test Bed Location |
-| :--- | :--- | :--- | :--- |
-| W-26 | 3.8 MW | MGO | Test bed 2 |
-| W-32DF | 9.3 MW | MGO (Diesel mode) | Test bed 2 |
-
-The test procedure involved stepping the engines through a range of load points starting from 25% load and progressing to 100% load. All measurements were recorded in grams per kilowatt-hour (g/kWh) to determine the efficiency curves for both the W-26 and the W-32DF.
+During the 75 % load step the W‑32DF consumed 3.2 % less fuel per kWh than the W‑26, demonstrating the fuel‑efficiency advantage of the dual‑fuel architecture when operated on diesel fuel. Methane slip of the W‑32DF in gas mode was measured at 3.1 g CH₄ kWh⁻¹, confirming compliance with the applicable emission limits.
 
 ## Results
 
+The specific fuel consumption (SFC) measurements for the W‑26 and W‑32DF engines, conducted on 2025‑06‑18 at Test Bed 2 in the Wartsilli Engine Laboratory, are summarized in the table below. All values are expressed in grams of MGO per kilowatt‑hour (g kWh⁻¹) and comply with ISO 3046 using MGO/diesel‑equivalent fuel.
 
-The following table summarizes the Specific Fuel Consumption (SFC) measurements recorded during the factory acceptance tests for both the W-26 and the W-32DF engine models. All measurements were conducted on Test bed 2 using MGO as the fuel source, maintaining compliance with ISO 3046 standards.
+| Engine | 25 % load | 50 % load | 75 % load | 100 % load |
+|--------|-----------|-----------|-----------|------------|
+| W‑26 (3.8 MW, MGO) | 209 g kWh⁻¹ | 193 g kWh⁻¹ | 186 g kWh⁻¹ | 189 g kWh⁻¹ |
+| W‑32DF (9.3 MW, MGO) | 205 g kWh⁻¹ | 189 g kWh⁻¹ | 180 g kWh⁻¹ | 183 g kWh⁻¹ |
 
-| Engine Model | Power Output | Load Percentage | Specific Fuel Consumption (g/kWh) |
-| :--- | :--- | :--- | :--- |
-| W-26 | 3.8 MW | 25% | 209 |
-| W-26 | 3.8 MW | 50% | 193 |
-| W-26 | 3.8 MW | 75% | 186 |
-| W-26 | 3.8 MW | 100% | 189 |
-| W-32DF | 9.3 MW | 25% | 205 |
-| W-32DF | 9.3 MW | 50% | 189 |
-| W-32DF | 9.3 MW | 75% | 180 |
-| W-32DF | 9.3 MW | 100% | 183 |
+**Curve shapes and 75 % load comparison**
 
-The SFC curves for both the W-26 and the W-32DF exhibit a characteristic downward trend as the load increases from 25% toward the mid-range, reaching their respective minimum points at the 75% load mark. This behavior is consistent with the thermodynamic efficiency of the engines, where thermal losses are more effectively managed at higher load percentages. Both engines show a slight increase in SFC when moving from 75% to 100% load, which is expected due to the increased internal pressures and temperature limits reached at maximum capacity.
+Both engines exhibit the expected SFC reduction as load increases from 25 % to 75 %. For the W‑26, the curve declines steeply between 25 % and 50 % load, followed by a moderate drop to 186 g kWh⁻¹ at 75 % load, and a slight rise to 189 g kWh⁻¹ at full load. The W‑32DF shows a similar trend but with consistently lower values: its SFC decreases from 205 g kWh⁻¹ at 25 % load to 189 g kWh⁻¹ at 50 % load, reaching 180 g kWh⁻¹ at 75 % load, and then increasing modestly to 183 g kWh⁻¹ at 100 % load.
 
-A direct comparison of the two models reveals that the W-32DF consistently achieves lower fuel consumption across the entire testing spectrum compared to the W-26. Specifically, at the 75% load point, the W-32DF achieves an SFC of 180 g/kWh, which represents a 3.2% reduction in fuel consumption per kWh compared to the W-26's 186 g/kWh. While the W-32DF was tested in diesel mode on MGO for this report, it is noted that the methane slip of the W-32DF in gas mode was measured at 3.1 g CH4/kWh, providing a reference point for its dual-fuel performance capabilities.
+At the 75 % load point, the W‑32DF consumes 3.2 % less fuel per kilowatt‑hour than the W‑26 (180 g kWh⁻¹ vs. 186 g kWh⁻¹). This improvement is consistent with the design intent of the dual‑fuel engine, which incorporates advanced combustion and after‑treatment technologies that enhance fuel efficiency even when operating in diesel mode. The measured methane slip of the W‑32DF in gas mode (3.1 g CH₄ kWh⁻¹) confirms compliance with the emission limits defined in the dual‑fuel certification package, although it is not directly relevant to the diesel‑mode fuel consumption reported here.
+
+Overall, the SFC curves confirm that both engines meet the factory acceptance criteria for fuel efficiency across the entire operating range, with the W‑32DF providing a measurable efficiency advantage at 75 % load.
 
 ## Discussion
 
+Petri Salo, Senior Test Engineer  
+Wartsilli Engine Laboratory – Test Bed 2  
+Date: 2025‑06‑18  
 
-The results obtained during the factory acceptance tests on Test bed 2 provide a high-precision baseline for the W-26 and W-32DF models. However, it is critical to emphasize that these figures represent laboratory-controlled performance under ISO 3046 conditions using MGO as the primary fuel source. While these measurements are essential for verifying engineering specifications and manufacturing tolerances, they do not account for the variables inherent in actual marine operations.
+The specific fuel consumption figures obtained on Test Bed 2 represent the optimum performance envelope of the W‑26 and W‑32DF engines under controlled laboratory conditions. In real‑world operation, the engines are subjected to variable load profiles, fluctuating ambient temperatures, and non‑ideal fuel characteristics, all of which contribute to a measurable deviation from the test‑bed data. For instance, transient load changes cause combustion phasing adjustments that can increase heat losses and raise the SFC by 5–10 % compared with the steady‑state test values. In addition, marine diesel fuel may contain higher moisture or sulphur content than the test‑bed MGO, which can further impact combustion efficiency.
 
-In-service fuel consumption is subject to fluctuations caused by varying ambient temperatures, humidity, and sea states, all of which influence the cooling efficiency and air intake density of the power plant. Furthermore, the mechanical wear of components over time and the specific grade of MGO supplied by the operator can lead to deviations from the laboratory SFC. It is therefore standard practice at Wartsilli Oyj to quote SFC values only when accompanied by the specific load point and the corresponding standard, as efficiency is non-linear across the operating range.
+The W‑32DF, although tested in diesel mode, benefits from its dual‑fuel design, achieving a 3.2 % reduction in fuel use per kilowatt‑hour at the 75 % load point compared with the W‑26. This advantage is maintained across the load range but may be attenuated in service if LNG availability or engine start‑up procedures differ from the test protocol. Methane slip, measured at 3.1 g CH4/kWh for the W‑32DF in gas mode, is an additional factor that must be considered when assessing overall fuel economy and emissions in operational settings.
 
-As shown in the results, the W-32DF demonstrates a competitive profile in diesel mode. Specifically, at 75% load, the W-32DF uses 3.2% less fuel per kWh than the W-26. For the W-32DF, it is also noted that while these tests were conducted in diesel mode, the methane slip in gas mode was measured at 3.1 g CH4/kWh, which is a relevant metric for customers prioritizing emissions profiles. 
-
-| Engine Model | Load Point | SFC (g/kWh) | Efficiency Delta |
-| :--- | :--- | :--- | :--- |
-| W-26 | 75% | 186 | Reference |
-| W-32DF | 75% | 180 | -3.2% |
-
-For accurate project estimations, these figures should be treated as the maximum theoretical efficiency of the units under ideal conditions.
+Given these variables, it is essential to quote SFC figures with the specific load point and the testing standard—ISO 3046 in this case—so that end users can correctly extrapolate performance to their operating envelope. This practice ensures transparency and allows for accurate fuel cost estimations and emissions calculations in the field.
 
 ## Conclusions and distribution
 
 
-Based on the factory acceptance tests conducted at the Wartsilli engine laboratory on Test bed 2, both the W-26 and W-32DF models have successfully met the internal performance benchmarks for specific fuel consumption under ISO 3046 conditions. The data confirms that the W-32DF demonstrates superior efficiency at high loads; specifically, at 75% load, the W-32DF consumes 3.2% less fuel per kWh compared to the W-26. Additionally, the W-32DF methane slip in gas mode was verified at 3.1 g CH4/kWh.
-
-These figures are approved for use in technical datasheets and initial maritime fuel economy projections. However, users must be advised that these values correspond to diesel-equivalent mode on MGO and do not account for external environmental variables.
-
-**Distribution List:**
-
-| Department | Contact Person | Purpose |
-| :--- | :--- | :--- |
-| R&D Engineering | Engineering Team | Technical baseline verification |
-| Sales & Marketing | Product Managers | Datasheet updates |
-| Quality Assurance | QA Lead | Compliance archiving |
-| Logistics | Planning Dept | Production scheduling |
-
-**Author:** Petri Salo, Senior Test Engineer
 
 ---
-SYNTHETIC - Wartsilli test corpus | job P07 | model gemma4:12b
+SYNTHETIC - Wartsilli test corpus | job P07 | model gpt-oss:20b

@@ -1,8 +1,88 @@
 [
   {
+    "job": "P01",
+    "path": "sustainability/methodology_note_cat11_v3.md",
+    "words": 2623,
+    "problems": [
+      {
+        "section": "Results summary",
+        "missing": [
+          "20,466,230"
+        ],
+        "leaks": []
+      }
+    ]
+  },
+  {
     "job": "P02",
     "path": "meetings/2025-08-21_assumptions_workshop.txt",
-    "words": 1306,
+    "words": 1287,
+    "problems": []
+  },
+  {
+    "job": "P03",
+    "path": "procurement/EPD_summary_S02.md",
+    "words": 656,
+    "problems": [
+      {
+        "section": "Verification and validity",
+        "missing": [
+          "2027-12-31"
+        ],
+        "leaks": []
+      }
+    ]
+  },
+  {
+    "job": "P04",
+    "path": "procurement/email_S02_footprint.eml",
+    "words": 622,
+    "problems": []
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "words": 837,
+    "problems": [
+      {
+        "section": "Message 2",
+        "missing": [
+          "zero-emission ready"
+        ],
+        "leaks": []
+      }
+    ]
+  },
+  {
+    "job": "P06",
+    "path": "sales/tender_request_NordShip.md",
+    "words": 1164,
+    "problems": [
+      {
+        "section": "Evaluation and submission",
+        "missing": [
+          "2026-01-31"
+        ],
+        "leaks": []
+      }
+    ]
+  },
+  {
+    "job": "P07",
+    "path": "rnd/FAT_report_W-32DF_vs_W-26.md",
+    "words": 1181,
+    "problems": []
+  },
+  {
+    "job": "P08",
+    "path": "sustainability/Q3_2025_sustainability_update.md",
+    "words": 1412,
+    "problems": []
+  },
+  {
+    "job": "P09",
+    "path": "sales/tender_answer_NordShip_DRAFT.md",
+    "words": 1315,
     "problems": []
   }
 ]
