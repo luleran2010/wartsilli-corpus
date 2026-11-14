@@ -21,6 +21,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 from facts import build_context
+from postprocess import clean_section
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAK = re.compile(r"\$\{|\{\{|\b[a-z]+_[a-z0-9]+(?:_[a-z0-9]+)*\b")
@@ -89,7 +90,7 @@ def render_job(job, dtype, cfg, prompts, ctx, mode):
         user = Template(prompts["section"]).substitute(
             title=job["title"], doc_label=dtype["label"], tone=dtype["tone"], task=job["task"],
             outline=outline, previous=previous, heading=sec["heading"], author=author,
-            date_line=f"Date: {sec['date']}\n" if sec.get("date") else "",
+            date_line=f"Date: {sec.get('date') or job['date']} (use this date wherever the text needs one)\n",
             instruction=sec["instruction"], words=sec["words"],
             format_note="Markdown tables are allowed." if dtype["format"] != "eml" else
                         "Write the complete email body including greeting and signature.",
@@ -103,6 +104,7 @@ def render_job(job, dtype, cfg, prompts, ctx, mode):
                 text = f"(mock text for {sec['heading']}) " + " ".join(required)
             else:
                 text = call_ollama(cfg, prompts["system"], user, cfg["seed"] + attempt)
+            text = clean_section(text, sec["heading"], job["title"], dtype["format"])
             missing = [s for s in required if s not in text]
             leaks = sorted(set(LEAK.findall(text)))
             if not missing and not leaks:

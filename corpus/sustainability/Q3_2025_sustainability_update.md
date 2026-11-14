@@ -5,57 +5,89 @@ Date: 2025-11-12
 
 ## Key messages
 
-*   **Scope 3 Use Phase (Category 11) totals reflect methodology alignment and fleet performance.** Using the updated v3 methodology, effective from 2025-09-30, the baseline emissions for Category 11 are recorded at 20,466,230 tCO2e. This represents a total increase of 2.0% compared to the previous year due to fleet telemetry indicating lower container loads and lifetime power plant alignments with service contracts. In the transition scenario, the figure stands at 20,536,441 tCO2e, marking a marginal rise of 0.3%. The mix is led by W-32DF units contributing 15,282,534 tCO2e, followed by W-26 units at 5,183,696 tCO2e.
 
-*   **Supply chain emissions (Category 1) show coverage gaps.** Purchased goods and services account for 97,917 tCO2e across our top 10 key suppliers. Data quality remains a focus point, as only 23.4% of spend is covered by specific supplier data; the remainder relies on generic emission factors.
+The following points summarize the primary sustainability metrics and developments for the Q3 2025 reporting period. These figures are based on the transition from methodology v2 to v3, finalized on 2025-09-30.
 
-*   **Communication claims require immediate attention.** We proceed with Claim C01 (W-32DF fuel efficiency advantage at 75% load) and Claim C03 (LNG switching lifecycle reduction), while Claim C02 regarding zero-emission readiness is rejected pending zero-carbon fuel validation.
+*   **Scope 3 Use Phase (Category 11) Baseline:** The total baseline for Category 11 stands at 20,466,230 tCO2e (approximately 20.5 Mt). This is comprised of the W-26 at 5,183,696 tCO2e and the W-32DF at 15,282,534 tCO2e. Under the current transition scenario, this figure is projected at 20,536,441 tCO2e, representing a marginal increase of +0.3%.
+*   **Methodology Impact:** The shift to methodology v3 on 2025-09-30 resulted in a +2.0% increase in the total footprint. This adjustment is attributed to updated fleet telemetry indicating lower container loads and the alignment of power-plant lifetimes with actual service contracts.
+*   **Supply Chain Transparency (Category 1):** Emissions from purchased goods total 97,917 tCO2e across our 10 key suppliers. Currently, only 23.4% of our total spend is covered by specific supplier-provided data, with the remaining portion calculated using generic factors.
+*   **Marketing Claim Status:** Claim C01 is approved, confirming that at 75% load, the W-32DF utilizes 3.2% less fuel per kWh than the W-26. Claim C02 was rejected due to a lack of validated zero-carbon fuel. Claim C03 remains pending as methane slip must be integrated into the lifecycle GHG calculations.
 
 ## Scope 3 use phase (Category 11)
 
-The updated baseline for Scope 3 Category 11, reflecting the adoption of methodology version 3 effective from 2025-09-30, stands at 20,466,230 tCO2e. This figure represents a total increase of 2.0% compared to the previous year's reporting period. The transition scenario projects the emissions to rise slightly further to 20,536,441 tCO2e, an increase of 0.3%.
 
-The primary drivers behind these results are rooted in updated fleet telemetry and contractual alignments. Telemetry data indicates that container loads have been lower than previously estimated, directly impacting fuel consumption calculations. Additionally, the modeling now aligns power plant lifetimes strictly with current service contracts rather than historical averages. The breakdown of emissions by product line is as follows:
+The calculations for Category 11 (Use of Sold Products) represent the most significant portion of Wartsilli Oyj’s carbon footprint. Following the methodology transition from v2 to v3, finalized on 2025-09-30, we have updated the baseline figures to reflect more accurate fleet telemetry and lifecycle assumptions.
 
-| Product Model | Baseline Emissions (tCO2e) | Share of Total |
+The current baseline for Category 11 under methodology v3 stands at 20,466,230 tCO2e. This is distributed across our primary engine models as follows:
+
+| Product Model | Baseline Emissions (tCO2e) | % of Category 11 |
 | :--- | :--- | :--- |
 | W-26 | 5,183,696 | 25.3% |
 | W-32DF | 15,282,534 | 74.7% |
+| **Total** | **20,466,230** | **100.0%** |
 
-While the use phase dominates our Scope 3 footprint, we must acknowledge the contribution of purchased goods. Category 1 purchases from ten key suppliers account for 97,917 tCO2e. Currently, supplier-specific data covers 23.4% of our spend; the remaining portion is estimated using generic emission factors.
+Under our current transition scenario, the projected figure is 20,536,441 tCO2e, representing a marginal increase of +0.3% over the baseline. 
 
-These figures also validate specific product claims. Claim C01 regarding the W-32DF engine is approved: at 75% load, this model utilizes 3.2% less fuel per kWh compared to the W-26. Conversely, Claim C02 stating that the W-32DF is a zero-emission ready engine has been rejected due to a lack of validated zero-carbon fuel options and insufficient evidence of inherent reduction capabilities. Finally, Claim C03 remains pending; our current calculation indicates that switching to LNG cuts lifecycle GHG emissions by 20%, though this figure excludes methane slip, which will be addressed in the next iteration of our data model.
+The shift from methodology v2 to v3 resulted in a +2.0% increase in total reported emissions. This adjustment was primarily driven by two factors:
+1.  **Updated Fleet Telemetry:** Data indicated a lower average container load across the active fleet than previously modeled, leading to a recalculation of fuel efficiency parameters.
+2.  **Service Contract Alignment:** We have now aligned the power-plant lifetime calculations with our actual long-term service contracts, providing a more realistic timeframe for the "use phase" emissions.
+
+While these figures are more robust, the high weighting of the W-32DF model underscores the importance of fuel efficiency in our primary sales driver. Accurate reporting of these figures remains critical for our upcoming LCA (Life Cycle Assessment) disclosures and for validating our efficiency claims in the marketing pipeline.
+
+*Prepared by: Heidi Nieminen, Head of Sustainability, with Anna Virtanen, Sustainability Analyst.*
 
 ## Supply chain (Category 1)
 
-Scope 3 Category 1, covering purchased goods and services, totals 97,917 tCO2e. This figure is derived from our procurement data across the year, focusing primarily on raw materials for marine engine manufacturing. Currently, only 23.4% of our total spend is covered by supplier-specific emissions data, while the remainder relies on generic emission factors. We have identified approximately 10 key suppliers as critical to this footprint, including major steel and component manufacturers in the Baltic region.
 
-To improve data quality and reduce reliance on average factors, we are launching a targeted engagement program with these top-tier suppliers by Q1 2026. Our plan involves requesting detailed Scope 3 breakdowns for specific material lines, starting with raw steel and castings which constitute the largest mass inputs. This initiative aims to increase the share of spend covered by granular data points over the next two years. We have also established a dedicated working group with Anna Virtanen to validate incoming supplier responses against our internal quality thresholds before they are incorporated into the annual calculation cycle.
+The reporting for Category 1 (Purchased Goods and Services) focuses on the upstream emissions generated by our primary procurement activities. For the Q3 2025 period, the total emissions for Category 1 are calculated at 97,917 tCO2e. This figure represents the carbon intensity of the raw materials, components, and services required to manufacture our marine engines and power plant units.
 
-The current low coverage percentage presents a moderate risk regarding accuracy, particularly as global freight rates and raw material sourcing patterns shift. However, the majority of our spend remains within the Nordic supply chain where local data availability is higher. We will present a revised roadmap for expanding supplier data collection at the next Management Board meeting, targeting a 50% increase in covered spend by the end of fiscal year 2026.
+Currently, our data granularity is limited. We have successfully gathered supplier-specific data for 10 key suppliers, which covers 23.4% of our total spend. The remaining 76.6% of the spend is currently estimated using generic industry factors. While this provides a baseline for our Scope 3 reporting, the reliance on generic factors introduces a margin of uncertainty that we aim to reduce in the coming fiscal year.
+
+To improve data quality and move toward primary data reporting, the Sustainability Department is initiating a tiered supplier engagement program. Our goal is to increase the share of spend covered by supplier-specific data to at least 50% by the end of 2026. This will be achieved by mandating carbon disclosure requirements in our procurement contracts and providing technical support to smaller, high-impact suppliers to help them calculate their own Scope 1 and 2 emissions.
+
+| Metric | Value |
+| :--- | :--- |
+| Category 1 Total Emissions | 97,917 tCO2e |
+| Number of Key Suppliers with Primary Data | 10 |
+| Spend Coverage (Supplier-Specific Data) | 23.4% |
+| Spend Coverage (Generic Factors) | 76.6% |
+
+*Prepared by Heidi Nieminen, Head of Sustainability, with Anna Virtanen, Sustainability Analyst.*
 
 ## Claims and communication
 
-This section outlines the current status of our primary sustainability claims for external communication, ensuring compliance with updated methodology version 3 (effective 2025-09-30) and accurate representation of our product portfolio. Claims are assessed by Heidi Nieminen (Head of Sustainability) with Anna Virtanen (Sustainability Analyst).
 
-| Claim ID | Status | Decision & Reasoning | Guidance for Sales Team |
+This section outlines the current status of our formal sustainability claims as of the Q3 2025 review. Ensuring the accuracy of these claims is critical to maintaining our brand integrity and avoiding "greenwashing" risks, especially following the methodology transition to v3 finalized on 2025-09-30.
+
+The following table summarizes the status of the primary claims currently under review by the Sustainability Department:
+
+| Claim ID | Claim Description | Status | Reason / Action Required |
 | :--- | :--- | :--- | :--- |
-| **C01** | Approved | At 75% load, the W-32DF uses 3.2% less fuel per kWh than the W-26. This performance metric is validated against fleet telemetry data reflecting lower container loads and updated power-plant lifetime alignments. | Use this specific load condition when discussing efficiency gains. Avoid implying this fuel saving applies at partial loads below 50%. The total Scope 3 Category 11 baseline impact reflects a 2.0% increase due to these operational adjustments. |
-| **C02** | Rejected | Do not state that the W-32DF is a "zero-emission ready engine." While the hardware architecture supports future fuel types, no zero-carbon fuel has been validated for operation yet. Furthermore, making a capability claim without evidence of actual emission reductions violates our transparency standards. | Position the W-32DF as a high-efficiency platform that *can* support low-carbon operations in the future. Focus marketing on the 3.2% efficiency gain (C01) rather than readiness for zero-emission fuels until validation data exists. |
-| **C03** | Pending | We cannot currently claim that switching to LNG cuts lifecycle GHG emissions by 20%. The calculation does not yet include methane slip, which significantly alters the net benefit of LNG usage compared to traditional marine fuels. | Do not use the "20% reduction" figure in customer presentations until the methane slip model is finalized. Refer customers to our upcoming technical white paper (due Q4 2025) for a more complete lifecycle analysis that accounts for these emissions factors. |
+| C01 | At 75% load, W-32DF uses 3.2% less fuel per kWh than W-26. | Approved | Validated against current fuel consumption data. |
+| C02 | W-32DF is a zero-emission ready engine. | Rejected | No zero-carbon fuel has been validated; capability claim lacks reduction evidence. |
+| C03 | Switching to LNG cuts lifecycle GHG emissions by 20%. | Pending | Methane slip is not yet included in the calculation. |
 
-Please route all inquiries regarding these claims to the Sustainability Analyst for validation before external release.
+**Guidance for Sales and Marketing:**
+The Sales team is authorized to use Claim C01 in all active tenders and brochures. However, Claim C02 must be removed from all marketing collateral immediately to avoid regulatory scrutiny. Regarding Claim C03, sales representatives should refrain from making specific GHG reduction figures until the methane slip data is integrated into our lifecycle assessment. All communications must remain consistent with the updated Category 11 baseline of 20,466,230 tCO2e.
+
+*Prepared by: Heidi Nieminen, Head of Sustainability, with Anna Virtanen, Sustainability Analyst.*
 
 ## Risks and decisions needed
 
-The transition from Methodology version 2 to version 3, effective 2025-09-30, resulted in a +2.0% adjustment to our total Scope 3 use phase emissions (Category 11). This recalibration reflects updated fleet telemetry showing lower container loads and power-plant lifetimes aligned with service contracts. The new baseline for Category 11 is now 20,466,230 tCO2e, representing approximately 20.5 Mt. Under the transition scenario, this figure stands at 20,536,441 tCO2e, an increase of +0.3% over the baseline. While these adjustments ensure regulatory compliance, they introduce volatility that could affect our long-term net-zero trajectory if not managed carefully.
 
-Significant data quality risks remain in Scope 3 Category 1. Only 23.4% of our procurement spend currently utilizes supplier-specific emissions data, with the remaining 97,917 tCO2e footprint reliant on generic factors. Our engagement with approximately 10 key suppliers, particularly major steel producers, remains a critical vulnerability; relying on average emission factors for these high-volume materials understates or overstates our true impact depending on market fluctuations.
+Prepared by: Heidi Nieminen, Head of Sustainability, with Anna Virtanen, Sustainability Analyst.
 
-We require immediate management decisions regarding three specific sustainability claims to maintain credibility:
-- **Claim C01** is approved, stating that at 75% load, the W-32DF uses 3.2% less fuel per kWh than the W-26. We will proceed with marketing this efficiency advantage.
-- **Claim C02**, describing the W-32DF as a zero-emission ready engine, is rejected due to the lack of validated zero-carbon fuel options and insufficient evidence of emission reductions. Sales must cease using this terminology immediately.
-- **Claim C03**, which projects a 20% lifecycle GHG reduction via LNG switching, remains pending. We cannot validate this until methane slip is incorporated into our calculation models. Approval to update claim wording regarding LNG will depend on the inclusion of this factor in our next reporting cycle.
+The primary risk facing Wartsilli Oyj at this stage is the potential for "greenwashing" allegations due to the current lack of data granularity in our supply chain reporting. Currently, only 23.4% of our spend for Category 1 purchased goods is covered by supplier-specific data, with the remaining 76.6% relying on generic emission factors. This creates a risk where our reported figures of 97,917 tCO2e may not fully reflect the actual carbon footprint of our upstream procurement.
+
+Furthermore, the transition from methodology v2 to v3 on 2025-09-30 has resulted in a +2.0% increase in total emissions. This shift, driven by fleet telemetry showing lower container loads and aligned power-plant lifetimes, must be communicated clearly to stakeholders to explain why the baseline figures have moved despite no change in physical output.
+
+The Management Board is requested to review and approve the following decisions:
+
+| Decision Item | Description | Action Required |
+| :--- | :--- | :--- |
+| **Data Procurement Strategy** | Authorization to allocate budget for primary data collection from the remaining 76.6% of suppliers to improve Category 1 accuracy. | **Approval Required** |
+| **Claim C03 Validation** | Decision on whether to delay the publication of the LNG lifecycle GHG emission reduction claim until methane slip is integrated into the calculation. | **Decision Required** |
+| **Methodology Communication** | Approval of the internal briefing note explaining the +2.0% increase caused by the 2025-09-30 methodology update. | **Approval Required** |
 
 ---
-SYNTHETIC - Wartsilli test corpus | job P08 | model qwen3.5:9b
+SYNTHETIC - Wartsilli test corpus | job P08 | model gemma4:12b
