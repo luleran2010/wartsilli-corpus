@@ -1,0 +1,19 @@
+label: Draft tender answer, environmental section (supplier response)
+format: md
+tone: Professional sales-engineering language, persuasive but careful and well referenced.
+sections:
+  - heading: Introduction
+    words: 160
+    instruction: Thank the customer, restate the request, introduce the offered engine and what this section contains.
+  - heading: Engine performance data
+    words: 250
+    instruction: Give the specific fuel consumption curve with test standard and conditions, in a Markdown table, and explain it.
+  - heading: Lifetime emissions estimate
+    words: 300
+    instruction: Fill in the customer's requested metrics for one engine in a container vessel, under the baseline and transition fuel scenarios, in a Markdown table. State all assumptions explicitly and reference the methodology version.
+  - heading: Fuel flexibility and methane slip
+    words: 220
+    instruction: Explain gas and diesel operation, methane slip, and how methane slip offsets the lower CO2 of LNG, so the transition scenario does not reduce lifetime emissions much, if at all. Use only approved wording.
+  - heading: References and caveats
+    words: 150
+    instruction: List source documents and caveats about estimates versus measured values.

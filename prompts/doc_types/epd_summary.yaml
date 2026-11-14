@@ -1,0 +1,16 @@
+label: Environmental Product Declaration summary (supplier document)
+format: md
+tone: Formal, technical, standards-oriented, as written by a supplier's environmental department.
+sections:
+  - heading: Company and product information
+    words: 200
+    instruction: Introduce the supplier, the production site, the product supplied to the customer, and its typical applications.
+  - heading: Declared unit and system boundary
+    words: 220
+    instruction: Define the declared unit, the life-cycle stages included (A1 raw materials, A2 transport, A3 manufacturing) and excluded, cut-off rules and data sources.
+  - heading: Environmental performance results
+    words: 260
+    instruction: Present the global warming potential in a Markdown table split by stage A1, A2, A3 and total, then interpret the results in prose.
+  - heading: Verification and validity
+    words: 180
+    instruction: State the standards followed, independent verification, validity date, and how customers should use the figure in their own reporting.

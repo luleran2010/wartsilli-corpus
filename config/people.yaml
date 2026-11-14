@@ -1,0 +1,11 @@
+# Fictional Wartsilli staff and external contacts. Referenced in jobs as ${key}, ${key_name}, ${key_first}.
+analyst:   {name: Anna Virtanen,   title: Sustainability Analyst}
+head_sus:  {name: Heidi Nieminen,  title: Head of Sustainability}
+fleet:     {name: Mikko Laine,     title: Manager Fleet Services}
+sales:     {name: Jussi Koskinen,  title: Sales Manager Marine}
+rnd:       {name: Petri Salo,      title: Senior Test Engineer}
+buyer:     {name: Laura Mäkelä,    title: Category Buyer Castings}
+coord:     {name: Sanna Heikkinen, title: Project Coordinator}
+supplier_kam: {name: Tomas Lindqvist, title: Key Account Manager}
+customer:  {name: Erik Solberg,    title: "Technical Superintendent, NordShip AS"}
+tender_officer: {name: Ingrid Halvorsen, title: "Procurement Officer, NordShip AS"}

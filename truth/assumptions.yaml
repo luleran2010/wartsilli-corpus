@@ -1,0 +1,34 @@
+current_version: v3
+versions:
+  v2:
+    approved: '2024-03-15'
+    segments:
+      container:
+        hours_per_year: 6000
+        avg_load_pct: 70
+        lifetime_years: 25
+      cruise:
+        hours_per_year: 5500
+        avg_load_pct: 60
+        lifetime_years: 25
+      power_plant:
+        hours_per_year: 4000
+        avg_load_pct: 80
+        lifetime_years: 25
+  v3:
+    approved: '2025-09-30'
+    change_reason: Fleet telemetry showed lower container load; power-plant lifetime
+      aligned with service contracts
+    segments:
+      container:
+        hours_per_year: 6000
+        avg_load_pct: 65
+        lifetime_years: 25
+      cruise:
+        hours_per_year: 5500
+        avg_load_pct: 60
+        lifetime_years: 25
+      power_plant:
+        hours_per_year: 4000
+        avg_load_pct: 80
+        lifetime_years: 30

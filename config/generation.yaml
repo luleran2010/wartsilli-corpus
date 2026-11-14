@@ -1,0 +1,9 @@
+# LLM settings for render_prose.py (CLI flags override these)
+ollama_host: http://localhost:11434
+model: qwen3.5:9b
+temperature: 0.8
+seed: 42
+num_ctx: 8192
+num_predict: 2048     # max tokens per section
+think: false          # set null for models without a thinking mode, if Ollama complains
+retries: 3            # per section

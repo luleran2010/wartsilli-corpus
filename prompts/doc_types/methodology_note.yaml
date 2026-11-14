@@ -1,0 +1,28 @@
+label: Internal methodology note (controlled document)
+format: md
+tone: Formal, precise, explanatory. Written for internal reviewers and external auditors. Uses numbered paragraphs where helpful.
+sections:
+  - heading: Document control
+    words: 120
+    instruction: State document owner, approver, version, approval date, status and the documents this note replaces or refers to. A short Markdown table is welcome.
+  - heading: Purpose and scope
+    words: 220
+    instruction: Explain why the company reports Scope 3 Category 11, which products and markets are covered, the reporting year, and who uses this note.
+  - heading: Reporting boundary and calculation method
+    words: 320
+    instruction: Explain the boundary and write out the calculation logic in words and as a simple formula (units sold x rated power x load x hours x lifetime x specific fuel consumption x emission factor, plus methane slip for gas operation). Explain each term.
+  - heading: Use-phase assumptions by segment
+    words: 280
+    instruction: Present the current assumptions per segment in a Markdown table, then explain the rationale for each segment in prose.
+  - heading: Emission factors and fuel scenarios
+    words: 220
+    instruction: Describe fuel emission factors, the methane global warming potential, and the baseline and transition fuel scenarios for dual-fuel engines.
+  - heading: Changes from the previous version
+    words: 250
+    instruction: Compare the previous and current assumption versions in a Markdown table, explain why the changes were made, and what effect they have on the reported total.
+  - heading: Results summary
+    words: 220
+    instruction: Report the resulting Category 11 totals by product and by scenario, restating key figures. Comment on how the transition scenario compares with the baseline and why - methane slip offsets the lower CO2 of LNG.
+  - heading: Limitations and review cycle
+    words: 180
+    instruction: Discuss data quality, estimation uncertainty, dependence on assumptions, and the planned annual review. Do not cite any telemetry coverage figure.

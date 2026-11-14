@@ -1,0 +1,95 @@
+USE-PHASE ASSUMPTIONS WORKSHOP
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-08-21
+
+HEADER AND ATTENDEES
+**Date:** 21 Aug 2025
+**Time:** 13:00–14:30
+**Location:** Microsoft Teams
+**Note taker:** Sanna Heikkinen, Project Coordinator
+
+**Attendees:**
+*   Anna Virtanen, Sustainability Analyst
+*   Mikko Laine, Manager Fleet Services
+*   Jussi Koskinen, Sales Manager Marine
+
+**Current method v2 (approved 2024-03-15):**
+*   Container avg load: 70%
+*   Power plant lifetime: 25 years
+
+**Key discussion points:**
+*   Mikko showed fleet data -> engines at ~65% load, not 70%.
+*   Anna proposed updating power plant lifetime to 30 years for long-term service agreements.
+*   Telemetry gap: only 14/30 W-32DF engines delivered this year send telemetry; older vessels/data missing.
+*   Sales claim check: Jussi wants 'zero-emission ready' wording, Anna flags as unapproved.
+*   Action items: Anna to draft methodology v3 by end of Sep; Mikko to check owner data sharing potential.
+
+1. CONTAINER LOAD ASSUMPTION
+
+Mikko kicked off with the slide deck showing our actual fleet telemetry. We were expecting a 70% average load based on Method v2 (approved 2024-03-15), but the reality is starker. Mikko pulled up the latest run from the W-32DF units and showed that engines are sitting around 65% load on average. He argued this reflects typical operational profiles better than the theoretical max we've been using for years.
+
+> "The numbers don't lie," Mikko noted, pointing to the dashboard where the fleet-wide average clearly sits below the 70% threshold. "If we keep claiming higher loads for our LCA calculations, we're overstating the carbon footprint compared to how these things actually run."
+
+Anna nodded but pushed back slightly on jumping straight to 65%. She mentioned that while current telemetry is the hard truth, it's skewed because only 14 of the 30 W-32DF engines delivered this year are actually sending data. Older vessels and some owners just refuse to share their logs, which biases our dataset toward newer, optimized units. If we base the whole assumption solely on that 65% figure, we might be underestimating loads for the older segment of the fleet or for customers who run them harder.
+
+Jussi chimed in from Sales perspective, saying he needs to know if we can update our customer claims immediately. He wants to push the 'zero-emission ready' narrative, though Anna reminded him that wording hasn't been approved yet and we need to be careful not to over-promise on specs while we sort out the assumptions.
+
+The consensus was leaning toward adopting the 65% figure for the update but flagging the data gap as a risk. We need to document that this 65% is derived from the active telemetry subset, not necessarily the entire installed base including the silent majority of older ships. Anna will check if we can get more owners on board to share data to smooth out any variance, but for now, she feels lowering the assumption to match reality makes sense.
+
+**Decision:**
+*   Adopt 65% as the new container average load for Methodology v3.
+*   Add a disclaimer noting telemetry coverage limitations (only 14/30 engines).
+
+**Open question:**
+*   How do we handle the older fleet segment that isn't telemetered? Mikko will ask his team to estimate their typical load if they can't share raw data.
+
+2. POWER PLANT LIFETIME
+2. Power plant lifetime
+Mikko shifted the focus to hardware longevity immediately after the load discussion. He argued that our current 25-year assumption for power plant lifetime (Method v2, approved 2024-03-15) is already conservative given how we handle repairs now. "If we are extending service contracts anyway," Mikko said, "we might as well assume the hardware lasts longer." He pointed out that W-32DF units in our own fleet show no major overhauls yet at age 18 years.
+
+Anna pushed back on this optimism but quickly pivoted to a commercial necessity. She proposed bumping the lifetime assumption to 30 years. Her logic was entirely tied to our upcoming long-term service agreements. "Our sales team is quoting 30-year powertrain support packages," Anna explained, tapping her notes. "If we model only 25 years in the backend but sell 30-year coverage, the financial modeling will break or look suspicious." The room agreed that a jump to 30 years makes sense for the P&L view and aligns with the marketing push Jussi mentioned earlier about 'W-32DF' being ready for the future.
+
+However, there was friction regarding data validation. Mikko noted that without more telemetry from older vessels, we are flying blind on failure rates beyond 20 years. He admitted the current data gap is real: only 14 of the 30 W-32DF engines delivered this year actually send telemetry back to headquarters. Older vessels and certain owners simply don't share their logs. Anna conceded that while we want to claim reliability, we need better data to back up a 30-year life without triggering regulatory red flags later.
+
+We settled on adopting the 30-year figure for the new methodology draft, but with a caveat in the documentation noting the data limitation. The group agreed this was a pragmatic business decision rather than a purely technical one. Anna will include a risk note about the lack of long-term failure statistics in the upcoming version 3 document. Mikko offered to reach out to three specific owner groups tomorrow to see if they can release anonymized logs for the analysis. We need that data before we finalize the claim, but for now, the 30-year number stands for the internal models.
+
+3. TELEMETRY COVERAGE AND DATA GAPS
+3. Telemetry coverage and data gaps
+
+Mikko showed us the reality check on our data ingestion pipeline. Of the 30 W-32DF engines delivered this year, only 14 are actually sending telemetry back to our central servers. That leaves 16 units completely in the blind. The old fleet is even worse; several owners from the early deployments just don't have a data connection or refuse to share it. Anna noted that this gap makes our current confidence intervals shaky. If we rely on Method v2 (approved 2024-03-15) which assumes a clean dataset, we are overestimating our knowledge of real-world performance.
+
+The discussion turned to *why* the data is missing. Some owners operate in remote regions where bandwidth is poor or nonexistent. Others have legacy SCADA systems that haven't been integrated with our cloud platform yet. There's also the factor of owner autonomy—some customers simply don't want their operational habits broadcast to Wartsilli Oyj servers. Mikko admitted this creates a bias in our reporting. The 14 active units seem to skew towards newer builds or owners who value digital monitoring, but we can't ignore the silent majority.
+
+Jussi raised a concern about how this impacts customer claims. He wants to market the W-32DF as 'zero-emission ready' immediately. Anna shut that down fast, reminding the room that our wording isn't approved and that unsupported data could lead to regulatory trouble if customers make false claims based on incomplete telemetry. We can't let sales pitch features we can't verify across the whole fleet.
+
+We need a way to treat the missing 16 engines as a known variable rather than zero data. Anna suggested running Monte Carlo simulations where the load factor for these silent units is treated as a distribution rather than a fixed number, though that adds complexity to our reporting tools. Mikko promised to follow up with his technical team to see if we can push an update to older owners' interfaces to encourage connectivity without forcing it. Until then, our methodology needs a section specifically addressing this telemetry gap, otherwise we are walking on thin ice.
+
+**Action items:**
+*   **Anna:** Draft the data uncertainty section for Methodology v3. Deadline: end of September.
+*   **Mikko:** Contact the list of non-sharing owners to gauge feasibility of adding telemetry hardware.
+
+4. SALES QUESTIONS ABOUT CLAIMS
+- Jussi started the section with a direct question: "How do I answer the customer asking if the W-32DF is ready for immediate zero-emission certification?" He wants to push the 'zero-emission ready' claim in the brochure, noting that this phrasing isn't yet approved by Sustainability.
+- Anna immediately flagged the risk. She reminded us that the current methodology v2 (approved 2024-03-15) relies on specific assumptions we haven't fully validated for marketing claims. Specifically, she pointed out that our telemetry data is incomplete. Out of the 30 W-32DF engines delivered this year, only 14 are actually sending telemetry back to our central servers. That leaves 16 units completely in the blind.
+- Mikko added context on fleet usage patterns which makes the 'ready' claim tricky without qualification. He showed that while our modeling assumes a 70% average load, actual fleet data suggests container engines run closer to 65%. This discrepancy affects long-term durability predictions. Anna proposed adjusting the power plant lifetime assumption from 25 years to 30 years to align better with how we handle long-term service agreements and repairs today.
+- We discussed that older vessels present an even bigger problem; several owners from early deployments just don't have a data connection or refuse to share it, making our confidence intervals shaky for new claims.
+- Jussi asked if we could use 'low-carbon transition ready' instead of 'zero-emission'. Anna said she'd check the legal team's stance on that specific wording before we finalize anything.
+- Action items decided: Anna will draft methodology v3 by end of September to cover these updated lifetime and load assumptions. Mikko needs to check with Fleet Services contacts if more owners can share data to improve our telemetry coverage. We need a clear green light from Anna before Jussi updates any sales collateral.
+
+DECISIONS AND ACTION ITEMS
+Decisions and action items
+
+1. **Methodology Update Status**: Methodology v2 (approved 2024-03-15) remains active but requires revision based on workshop findings. The container average load assumption will be updated from 70% to reflect the realistic operational data of ~65%. Power plant lifetime assumptions will shift from 25 years to 30 years to align with long-term service agreements. Anna Virtanen will draft Methodology v3 incorporating these changes.
+
+| Action Item | Owner | Deadline |
+| :--- | :--- | :--- |
+| Draft Methodology v3 document including updated load and lifetime assumptions | Anna Virtanen | End of September |
+| Investigate feasibility of increasing telemetry data sharing with current fleet owners | Mikko Laine | ASAP |
+
+2. **Marketing Claims**: Immediate approval for the "zero-emission ready" claim is denied until Legal reviews the final v3 documentation. Jussi Koskinen must update sales brochures to use neutral phrasing until further notice.
+
+**Open questions for next meeting:**
+* How do we handle the 16 W-32DF engines currently without telemetry? Shall we model them separately or exclude them from LCA calculations pending a data-sharing agreement?
+* Can we secure commitments from early-deployment owners to restore data connections before the Q4 reporting cycle?
+
+[SYNTHETIC - Wartsilli test corpus | job P02 | model qwen3.5:9b]

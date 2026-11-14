@@ -1,0 +1,22 @@
+# Starting values for the synthetic Wartsilli corpus.
+# TODO: replace each value with a public Wärtsilä figure (product guide / annual report),
+# record the source URL, then apply the perturbation so nothing equals the real number.
+perturbation_pct: 8          # max +/- shift applied to anchored values
+reporting_year: 2025
+company: Wartsilli Oyj
+products:
+  W-26:
+    rated_mw: 4.0
+    fuels: [MGO]
+    sfoc_g_per_kwh: {25: 206, 50: 191, 75: 184, 100: 187}   # MGO, ISO 3046
+    anchor_source: "TODO"
+  W-32DF:
+    rated_mw: 9.0
+    fuels: [MGO, LNG]
+    sfoc_g_per_kwh: {25: 201, 50: 186, 75: 177, 100: 180}   # diesel-equivalent
+    methane_slip_g_per_kwh: 3.0
+    anchor_source: "TODO"
+emission_factors:            # tCO2 per t fuel (IMO-style values)
+  MGO: 3.206
+  LNG: 2.750
+gwp100_ch4: 29.8             # IPCC AR6, fossil methane

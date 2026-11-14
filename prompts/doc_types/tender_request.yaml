@@ -1,0 +1,16 @@
+label: Tender document, environmental section (customer document)
+format: md
+tone: Formal procurement language from a shipping company. Demanding and specific.
+sections:
+  - heading: Background and project description
+    words: 220
+    instruction: Introduce the customer, the newbuilding project, the vessel type and the company's own decarbonisation commitments.
+  - heading: Environmental requirements
+    words: 260
+    instruction: List required information - lifetime CO2e per engine, assumptions used, fuel flexibility, methane slip, data sources - and explain why each matters to the customer.
+  - heading: Required data format
+    words: 200
+    instruction: Provide a Markdown table template the supplier must fill in, with column headings and units but no values.
+  - heading: Evaluation and submission
+    words: 180
+    instruction: Explain how answers are weighted, the reporting framework expected, the deadline, and contact person.

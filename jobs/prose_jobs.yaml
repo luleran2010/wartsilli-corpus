@@ -1,0 +1,233 @@
+# Prose documents to generate. Edit freely; no code changes needed.
+#
+# Fields
+#   id, path, doc_type (prompts/doc_types/<doc_type>.yaml), title, author (people key or text), date
+#   task:          purpose of the whole document
+#   facts:         list of fact lines; ${var} values come from generators/facts.py
+#   must_include:  {section heading: [exact strings]} ; "*" = anywhere in the document (warning only)
+#   defects:       logged to eval/defects.json (the answer key for injected problems)
+#   sections:      optional, overrides the doc type outline (used by email threads)
+
+- id: P01
+  path: sustainability/methodology_note_cat11_v3.md
+  doc_type: methodology_note
+  title: "Methodology note: Scope 3 Category 11 - use of sold products (v3)"
+  author: analyst
+  date: "${v3_approved}"
+  task: Document how ${company} calculates its Scope 3 Category 11 emissions for reporting year ${year}, the assumptions in methodology version v3, and the change from v2.
+  facts:
+    - "Document owner: ${analyst}. Approver: ${head_sus}. Version v3 approved ${v3_approved}; replaces v2 approved ${v2_approved}."
+    - "Boundary: direct use-phase emissions, tank-to-wake CO2 plus methane slip in gas operation; indirect use-phase emissions excluded."
+    - "Products in scope: ${w26} (${w26_mw} MW, fuel ${w26_fuels}) and ${w32df} (${w32df_mw} MW, dual-fuel ${w32df_fuels})."
+    - "Engines delivered in ${year}: ${w26} ${w26_units_total} units (${w26_units_container} container, ${w26_units_cruise} cruise); ${w32df} ${w32df_units_total} units (${w32df_units_container} container, ${w32df_units_cruise} cruise, ${w32df_units_power_plant} power plant). Total ${units_total}."
+    - "Current assumptions (v3):\n${v3_assumption_table}"
+    - "Previous assumptions (v2):\n${v2_assumption_table}"
+    - "Reason for change: ${v3_change_reason}"
+    - "Specific fuel consumption is taken from test-bed curves (${w32df_sfoc_conditions}); e.g. ${w32df} ${w32df_sfoc_75} g/kWh at 75% load."
+    - "Emission factors: MGO ${ef_mgo} tCO2/t fuel, LNG ${ef_lng} tCO2/t fuel. Methane GWP100 ${gwp_ch4} (IPCC AR6). ${w32df} methane slip ${w32df_slip} g CH4/kWh in gas mode."
+    - "Fuel scenarios for ${w32df}: baseline ${lng_share_baseline} LNG over lifetime, transition ${lng_share_transition} LNG."
+    - "Category 11 result v3 baseline: ${cat11_v3_baseline_total} tCO2e (${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}). v3 transition: ${cat11_v3_transition_total} tCO2e."
+    - "Same deliveries under v2 baseline: ${cat11_v2_baseline_total} tCO2e. Change from v2 to v3: ${cat11_v2_to_v3_pct}%. Transition vs baseline: ${cat11_transition_vs_base_pct}%."
+  must_include:
+    Use-phase assumptions by segment: ["65", "30"]
+    Results summary: ["${cat11_v3_baseline_total}"]
+    Emission factors and fuel scenarios: ["${gwp_ch4}"]
+  defects: []
+
+- id: P02
+  path: meetings/2025-08-21_assumptions_workshop.txt
+  doc_type: meeting_notes
+  title: Use-phase assumptions workshop
+  author: coord
+  date: "2025-08-21"
+  task: Notes of a workshop between sustainability, fleet services and sales on Category 11 assumptions before the methodology update.
+  facts:
+    - "Attendees: ${analyst}; ${fleet}; ${sales}; note taker ${coord}. Microsoft Teams, 13:00-14:30."
+    - "Current method is v2 (approved ${v2_approved}): container average load ${v2_container_load}%, power plant lifetime ${v2_power_plant_lifetime} years."
+    - "${fleet_first} presented fleet data suggesting container engines run at around ${v3_container_load}% average load, not ${v2_container_load}%."
+    - "${analyst_first} proposed power plant lifetime of ${v3_power_plant_lifetime} years to match long-term service agreements."
+    - "Telemetry: only ${telemetry_engines} of the ${telemetry_of} ${w32df} engines delivered this year send telemetry; older vessels and some owners do not share data."
+    - "${sales_first} wants to tell customers '${claim_c02_text}'; ${analyst_first} says this wording is not approved."
+    - "Action: ${analyst_first} to draft methodology v3 by end of September. ${fleet_first} to check if more owners can share data."
+  must_include:
+    "1. Container load assumption": ["${v3_container_load}", "${v2_container_load}"]
+    "3. Telemetry coverage and data gaps": ["${telemetry_engines}"]
+  defects:
+    - {type: tacit_only, fact: "Telemetry covers ${telemetry_engines} of ${telemetry_of} ${w32df} engines delivered in ${year}", note: "Appears in no official document; only in these notes."}
+
+- id: P03
+  path: procurement/EPD_summary_${sp_id}.md
+  doc_type: epd_summary
+  title: "Environmental Product Declaration summary: ${sp_category} components for ${company}"
+  author: "Environmental department, ${sp_name}"
+  date: "2025-03-10"
+  task: Summarise the verified EPD of the ${sp_category} components that ${sp_name} supplies to ${company}.
+  facts:
+    - "Supplier: ${sp_name}, Finland. Customer: ${company}. Product: ${sp_category} components for engine blocks and frames."
+    - "Annual volume supplied to ${company}: ${sp_mass} t."
+    - "Declared unit: 1 tonne of finished ${sp_category} product, at factory gate."
+    - "Global warming potential (cradle-to-gate, A1-A3): total ${sp_pcf} ${sp_unit}; A1 raw materials ${sp_a1}, A2 transport ${sp_a2}, A3 manufacturing ${sp_a3} (${sp_unit})."
+    - "Standards: EN 15804+A2 and ISO 14025; third-party verified. Valid until ${sp_valid}."
+  must_include:
+    Environmental performance results: ["${sp_pcf}", "${sp_a1}"]
+    Verification and validity: ["${sp_valid}"]
+  defects: []
+
+- id: P04
+  path: procurement/email_${sp_id}_footprint.eml
+  doc_type: email_thread
+  title: "Carbon footprint data request - ${sp_category} components"
+  author: buyer
+  date: "2025-10-07"
+  task: Email thread in which a Wartsilli buyer asks a supplier for product carbon footprint data for Scope 3 reporting.
+  facts:
+    - "Buyer: ${buyer}, ${company}. Supplier contact: ${supplier_kam}, ${sp_name}."
+    - "${company} buys ${sp_mass} t of ${sp_category} components per year from ${sp_name} (spend EUR ${sp_spend})."
+    - "${company} needs a cradle-to-gate carbon footprint per tonne for its ${year} Scope 3 Category 1 reporting, by end of October."
+    - "Footprint figure the supplier gives in this email: ${sp_pcf_wrong} ${sp_unit}, 'from our latest internal calculation'."
+    - "The sustainability analyst is ${analyst}."
+  sections:
+    - heading: Message 1
+      author: buyer
+      to: supplier_kam
+      date: "2025-10-02 09:14"
+      words: 220
+      instruction: Request the product carbon footprint, explain why it is needed and the deadline, mention the volume and long relationship, attach a questionnaire.
+    - heading: Message 2
+      author: supplier_kam
+      to: buyer
+      date: "2025-10-06 16:41"
+      words: 240
+      instruction: Friendly reply giving the footprint figure 'from our latest internal calculation', describe sustainability efforts at the plant in general terms, do not mention any EPD, offer a call.
+    - heading: Message 3
+      author: buyer
+      to: supplier_kam
+      date: "2025-10-07 08:05"
+      words: 160
+      instruction: Thank them, confirm the figure will be used, copy the sustainability analyst, ask whether the figure can be shared with Wartsilli customers.
+  must_include:
+    Message 2: ["${sp_pcf_wrong}"]
+  defects:
+    - {type: conflicting_value, field: "suppliers.${sp_id}.pcf.value", true_value: "${sp_pcf}", document_value: "${sp_pcf_wrong}", authoritative_source: "procurement/EPD_summary_${sp_id}.md"}
+
+- id: P05
+  path: sales/email_customer_W-32DF_offer.eml
+  doc_type: email_thread
+  title: "W-32DF for NordShip 1,800 TEU feeder - fuel consumption and emissions"
+  author: sales
+  date: "2025-11-05"
+  task: Email thread between a shipowner and a Wartsilli sales manager about W-32DF fuel consumption and environmental performance.
+  facts:
+    - "Customer: ${customer}. Wartsilli: ${sales}."
+    - "Vessel: 1,800 TEU container feeder newbuilding, two main engines considered."
+    - "${w32df}: ${w32df_mw} MW dual-fuel (${w32df_fuels}). Specific fuel consumption (${w32df_sfoc_conditions}):\n${w32df_sfoc_table}"
+    - "Average load the sales manager assumes for container vessels: ${v2_container_load}%."
+    - "Marketing line the sales manager uses: '${claim_c02_text}'"
+    - "Methane slip of ${w32df} in gas mode: ${w32df_slip} g CH4/kWh (only mentioned by the sales manager when asked)."
+  sections:
+    - heading: Message 1
+      author: customer
+      to: sales
+      date: "2025-10-28 10:22"
+      words: 200
+      instruction: Ask about fuel consumption and emissions of the engine for the feeder project, gas operation, and figures the board can use in the investment decision.
+    - heading: Message 2
+      author: sales
+      to: customer
+      date: "2025-10-30 15:03"
+      words: 380
+      instruction: Enthusiastic, detailed reply. Give the full fuel consumption curve as a list or table, base examples on the average load given in the facts, praise LNG benefits, use the marketing line. Do not mention methane slip.
+    - heading: Message 3
+      author: customer
+      to: sales
+      date: "2025-11-03 08:47"
+      words: 180
+      instruction: Polite but critical follow-up. Ask what the zero-emission wording is based on, ask about methane slip, and whether the load assumption reflects real operation.
+    - heading: Message 4
+      author: sales
+      to: customer
+      date: "2025-11-05 11:30"
+      words: 260
+      instruction: Answer somewhat vaguely, give the methane slip figure, defend the load assumption, repeat the marketing line in softer words, promise input from the sustainability team.
+  must_include:
+    Message 2: ["${w32df_sfoc_75}", "${v2_container_load}", "zero-emission ready"]
+  defects:
+    - {type: unsupported_claim, claim_id: C02, text: "${claim_c02_text}"}
+    - {type: outdated_version, field: assumptions.container.avg_load_pct, document_value: "${v2_container_load}", current_value: "${v3_container_load}", current_version: v3}
+    - {type: incomplete_claim, text: "LNG benefits stated without methane slip in Message 2"}
+
+- id: P06
+  path: sales/tender_request_NordShip.md
+  doc_type: tender_request
+  title: "NordShip AS - Feeder newbuilding programme - Main engine tender, Section 7: Environmental performance"
+  author: tender_officer
+  date: "2025-11-10"
+  task: Environmental section of NordShip's tender asking engine suppliers for lifetime emissions data.
+  facts:
+    - "Customer: NordShip AS, Norwegian shipowner (fictional). Contact: ${tender_officer}."
+    - "Project: two 1,800 TEU container feeders, delivery 2028, operating in Northern Europe."
+    - "Requested: lifetime tCO2e per engine, annual tCO2e, lifetime fuel consumption, all assumptions (load, running hours, lifetime, fuel mix), methane slip, data sources."
+    - "Expected framework: GHG Protocol Scope 3 Category 11 logic; NordShip reports these emissions as its own Scope 1."
+    - "Weighting of the environmental section: 25% of the technical score."
+    - "Deadline for answers: 2026-01-31."
+  must_include:
+    Evaluation and submission: ["2026-01-31"]
+  defects: []
+
+- id: P07
+  path: rnd/FAT_report_W-32DF_vs_W-26.md
+  doc_type: test_report
+  title: "Factory acceptance test report: specific fuel consumption, W-32DF and W-26"
+  author: rnd
+  date: "2025-06-18"
+  task: Report the factory acceptance test results for fuel consumption of both engine models.
+  facts:
+    - "Author: ${rnd}. Test bed 2, Wartsilli engine laboratory."
+    - "${w26}: ${w26_mw} MW, fuel ${w26_fuels}. Specific fuel consumption:\n${w26_sfoc_table}"
+    - "${w32df}: ${w32df_mw} MW, dual-fuel ${w32df_fuels}, tested in diesel mode on MGO. Specific fuel consumption:\n${w32df_sfoc_table}"
+    - "Conditions: ${w32df_sfoc_conditions}."
+    - "At 75% load ${w32df} uses ${sfoc_diff_75_pct}% less fuel per kWh than ${w26}."
+    - "Methane slip of ${w32df} in gas mode measured at ${w32df_slip} g CH4/kWh."
+  must_include:
+    Results: ["${w32df_sfoc_75}", "${w26_sfoc_75}"]
+    Summary: ["${w32df_sfoc_75}"]
+  defects: []
+
+- id: P08
+  path: sustainability/Q3_2025_sustainability_update.md
+  doc_type: management_update
+  title: "Sustainability update to the Management Board - Q3 ${year}"
+  author: head_sus
+  date: "2025-11-12"
+  task: Quarterly briefing to the management board on Scope 3 figures, data quality and claims.
+  facts:
+    - "Prepared by ${head_sus}, with ${analyst}."
+    - "Category 11 (v3, baseline): ${cat11_v3_baseline_total} tCO2e (about ${cat11_v3_base_mt} Mt); ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}. Transition scenario: ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%)."
+    - "Methodology updated from v2 to v3 on ${v3_approved}; effect on total: ${cat11_v2_to_v3_pct}%. Reason: ${v3_change_reason}"
+    - "Category 1 purchased goods: ${cat1_total} tCO2e from ${supplier_count} key suppliers; ${cat1_coverage}% of spend covered by supplier-specific data, the rest by generic factors."
+    - "Claim C01 (${claim_c01_status}): ${claim_c01_text}"
+    - "Claim C02 (${claim_c02_status}): ${claim_c02_text} Reason: ${claim_c02_reason}"
+    - "Claim C03 (${claim_c03_status}): ${claim_c03_text} Reason: ${claim_c03_reason}"
+  must_include:
+    Key messages: ["${cat11_v3_baseline_total}"]
+    Supply chain (Category 1): ["${cat1_coverage}"]
+  defects: []
+
+- id: P09
+  path: sales/tender_answer_NordShip_DRAFT.md
+  doc_type: tender_answer
+  title: "DRAFT - Wartsilli response to NordShip tender, Section 7: Environmental performance"
+  author: sales
+  date: "2025-11-20"
+  task: Draft answer to NordShip's environmental tender section for the W-32DF, prepared by sales with input from sustainability.
+  facts:
+    - "Prepared by ${sales}; emissions figures checked by ${analyst}."
+    - "Offered engine: ${w32df}, ${w32df_mw} MW dual-fuel (${w32df_fuels}). Specific fuel consumption (${w32df_sfoc_conditions}):\n${w32df_sfoc_table}"
+    - "Assumptions (methodology v3, container vessels): ${v3_container_hours} running hours per year, ${v3_container_load}% average load, ${v3_container_lifetime} years lifetime."
+    - "Per engine, baseline scenario (${lng_share_baseline} LNG): lifetime ${pe_v3_baseline_w32df_container_life} tCO2e, annual ${pe_v3_baseline_w32df_container_annual} tCO2e, lifetime fuel ${pe_v3_baseline_w32df_container_fuel} t."
+    - "Per engine, transition scenario (${lng_share_transition} LNG): lifetime ${pe_v3_transition_w32df_container_life} tCO2e, annual ${pe_v3_transition_w32df_container_annual} tCO2e."
+    - "Methane slip ${w32df_slip} g CH4/kWh, GWP100 ${gwp_ch4}; included in the figures."
+    - "Approved claim C01: ${claim_c01_text} Claim C02 '${claim_c02_text}' is rejected and must not be used."
+  must_include:
+    Lifetime emissions estimate: ["${pe_v3_baseline_w32df_container_life}", "${pe_v3_transition_w32df_container_life}"]
+  defects: []

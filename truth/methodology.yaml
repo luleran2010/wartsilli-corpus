@@ -1,0 +1,5 @@
+category_11:
+  current: v3
+  boundary: direct use-phase, tank-to-wake + methane slip
+  gwp_source: IPCC AR6
+  assumptions_ref: assumptions.yaml

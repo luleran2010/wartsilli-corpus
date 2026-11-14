@@ -1,0 +1,40 @@
+[
+  {
+    "job": "P02",
+    "path": "meetings/2025-08-21_assumptions_workshop.txt",
+    "type": "tacit_only",
+    "fact": "Telemetry covers 14 of 30 W-32DF engines delivered in 2025",
+    "note": "Appears in no official document; only in these notes."
+  },
+  {
+    "job": "P04",
+    "path": "procurement/email_S02_footprint.eml",
+    "type": "conflicting_value",
+    "field": "suppliers.S02.pcf.value",
+    "true_value": "1.16",
+    "document_value": "1.37",
+    "authoritative_source": "procurement/EPD_summary_S02.md"
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "type": "unsupported_claim",
+    "claim_id": "C02",
+    "text": "W-32DF is a zero-emission ready engine."
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "type": "outdated_version",
+    "field": "assumptions.container.avg_load_pct",
+    "document_value": "70",
+    "current_value": "65",
+    "current_version": "v3"
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "type": "incomplete_claim",
+    "text": "LNG benefits stated without methane slip in Message 2"
+  }
+]

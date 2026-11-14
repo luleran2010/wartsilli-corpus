@@ -1,0 +1,22 @@
+label: Informal meeting notes
+format: txt
+tone: Informal, fast, abbreviated. Bullet points, first names, half sentences, occasional side remarks and open questions, like real notes typed during a meeting.
+sections:
+  - heading: Header and attendees
+    words: 80
+    instruction: Date, meeting title, location or Teams, attendees with roles, note taker, agenda as a short list.
+  - heading: "1. Container load assumption"
+    words: 250
+    instruction: Capture the discussion on lowering the container average load, who argued what, what fleet data showed, doubts raised.
+  - heading: "2. Power plant lifetime"
+    words: 220
+    instruction: Capture the discussion on extending power plant lifetime and the link to service agreements, with any objections.
+  - heading: "3. Telemetry coverage and data gaps"
+    words: 250
+    instruction: Capture the discussion of how many delivered engines actually send telemetry, why the rest do not, and what that means for confidence in the figures.
+  - heading: "4. Sales questions about claims"
+    words: 200
+    instruction: Sales asks what they can say to customers about the dual-fuel engine; sustainability warns about unapproved wording. Capture the back and forth.
+  - heading: Decisions and action items
+    words: 180
+    instruction: List the decisions and action items with owner and deadline. Add one or two open questions for next time.

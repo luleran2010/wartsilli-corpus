@@ -1,0 +1,4 @@
+label: Email thread
+format: eml
+tone: Natural business email. Each message has a greeting, body and signature with name and title.
+sections: []   # email threads define their own messages in the job file

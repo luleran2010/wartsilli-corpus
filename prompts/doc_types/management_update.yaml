@@ -1,0 +1,19 @@
+label: Quarterly sustainability update to management
+format: md
+tone: Concise but complete management briefing. Headline numbers first, then explanation, risks and asks.
+sections:
+  - heading: Key messages
+    words: 160
+    instruction: Three to five key messages as bullets, restating the headline totals.
+  - heading: Scope 3 use phase (Category 11)
+    words: 300
+    instruction: Report totals by product and scenario, the effect of the methodology update, and what drives the result.
+  - heading: Supply chain (Category 1)
+    words: 220
+    instruction: Report the purchased-goods total, number of suppliers, share of spend covered by supplier-specific data, and plans to improve it.
+  - heading: Claims and communication
+    words: 220
+    instruction: Status of each sustainability claim (approved, rejected, pending) with the reason, and guidance for sales.
+  - heading: Risks and decisions needed
+    words: 200
+    instruction: Risks to report quality and credibility, and decisions requested from management.

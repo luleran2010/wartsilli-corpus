@@ -1,0 +1,19 @@
+label: Factory acceptance test report (R&D)
+format: md
+tone: Technical and factual, written by a test engineer. Precise about conditions and measurement.
+sections:
+  - heading: Summary
+    words: 180
+    instruction: Summarise what was tested, the main result at 75% load, and the conclusion, restating the key figure.
+  - heading: Test object and setup
+    words: 250
+    instruction: Describe both engine models, rated power, fuel, test bed, measurement standard and instrumentation in general terms.
+  - heading: Results
+    words: 300
+    instruction: Present the full specific fuel consumption curve of both engines in one Markdown table, then describe the curve shapes and the comparison at 75% load.
+  - heading: Discussion
+    words: 250
+    instruction: Discuss how test-bed figures differ from real operation, what affects in-service consumption, and why figures should always be quoted with load point and standard.
+  - heading: Conclusions and distribution
+    words: 150
+    instruction: Conclusions, recommended use of the figures, and a distribution list of departments.
