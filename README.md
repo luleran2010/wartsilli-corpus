@@ -1,33 +1,38 @@
 # Wartsilli synthetic corpus
 
 Fictional OEM test data for the Sustainability Storyteller project. Every file is synthetic.
+Current scale: 4 engine models, 15 suppliers, 8 vessels, 3 factories -> ~46 files (24 tables, 22 documents), ~12 planted defects.
 
 ## Run (Windows, from this folder)
 ```
 pip install -r requirements.txt
-python generators/gen_truth.py        # ground truth + computed totals   -> truth/
-python generators/render_tables.py    # CSV/XLSX department exports        -> corpus/
-python generators/render_prose.py     # long prose via Ollama, by section  -> corpus/
-python generators/make_eval.py        # questions + answers                -> eval/
+python generators/run_all.py              # full pipeline (prose via Ollama, model in config/generation.yaml)
+python generators/run_all.py --only P05   # regenerate selected documents (job ids: P01.., FAT-W-20, EPD-S03, ...)
+python generators/run_all.py --mock       # test without an LLM
 ```
-`render_prose.py` flags: `--only P05 P07`, `--model qwen3.5:9b`, `--dry-run` (print prompts), `--mock` (no LLM).
+Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `render_prose.py` -> `make_eval.py`.
+`python generators/postprocess.py` re-cleans existing documents (duplicate headings, look-alike Unicode).
 
 ## Where to change what
-| To change...                         | Edit                              |
-|--------------------------------------|-----------------------------------|
-| Model, temperature, retries, host    | `config/generation.yaml`          |
-| Global writing rules                 | `prompts/system.md`               |
-| Per-section prompt wrapper           | `prompts/section.md`              |
-| Outline, tone, length of a doc type  | `prompts/doc_types/<type>.yaml`   |
-| Which documents exist, facts, defects| `jobs/prose_jobs.yaml`            |
-| People and roles                     | `config/people.yaml`              |
-| Named values available as `${var}`   | `generators/facts.py` (`python generators/facts.py` lists them) |
-| Base numbers (product data etc.)     | `config/anchors.yaml`, `generators/gen_truth.py` |
+| To change...                                | Edit                              |
+|---------------------------------------------|-----------------------------------|
+| Products, suppliers, vessels, factories, scale | `config/anchors.yaml`          |
+| Which defects and how many                  | `config/defects.yaml`             |
+| Model, temperature, retries, host           | `config/generation.yaml`          |
+| Global writing rules / section prompt       | `prompts/system.md`, `prompts/section.md` |
+| Outline, tone, length of a document type    | `prompts/doc_types/<type>.yaml`   |
+| One-off documents (facts, defects)          | `jobs/prose_jobs.yaml`            |
+| Per-entity documents (one per product, supplier...) | `jobs/templates.yaml`     |
+| People and roles                            | `config/people.yaml`              |
+| Named values `${var}` / per-item `${item_*}` | `generators/facts.py` (`python generators/facts.py` lists them) |
 
 ## Layout
-- `truth/`: answer key (never give it to the system under test)
+- `truth/`: answer key incl. `defect_plan.json` (never give it to the system under test)
 - `corpus/`: the fractured documents the system must work from
-- `eval/defects.json`: injected problems; `eval/questions.jsonl`: test questions; `eval/prose_report.json`: generation log
+- `eval/defects.json`: all planted defects; `eval/questions.jsonl`: 13 test questions; `eval/prose_report.json`: generation log
 
-## Injected defects
-tacit-only fact (P02), conflicting supplier footprint (P04 vs P03), rejected claim + outdated assumption + incomplete LNG claim (P05).
+## Planted defects
+Rule-based (`config/defects.yaml`): conflicting supplier questionnaires, unit mismatch, superseded EPD in archive,
+test-bench export without conditions, telemetry with missing months.
+Hand-placed (`jobs/prose_jobs.yaml`): tacit-only fact (P02), supplier email conflict (P04), rejected claim + outdated
+assumption + incomplete LNG claim (P05), archived v2 methodology still marked approved (P10).

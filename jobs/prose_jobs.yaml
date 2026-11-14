@@ -7,6 +7,9 @@
 #   must_include:  {section heading: [exact strings]} ; "*" = anywhere in the document (warning only)
 #   defects:       logged to eval/defects.json (the answer key for injected problems)
 #   sections:      optional, overrides the doc type outline (used by email threads)
+#   skip_sections: optional, list of doc-type section headings to leave out
+#
+# Per-entity documents (one per product, supplier, ...) are in jobs/templates.yaml.
 
 - id: P01
   path: sustainability/methodology_note_cat11_v3.md
@@ -18,15 +21,15 @@
   facts:
     - "Document owner: ${analyst}. Approver: ${head_sus}. Version v3 approved ${v3_approved}; replaces v2 approved ${v2_approved}."
     - "Boundary: direct use-phase emissions, tank-to-wake CO2 plus methane slip in gas operation; indirect use-phase emissions excluded."
-    - "Products in scope: ${w26} (${w26_mw} MW, fuel ${w26_fuels}) and ${w32df} (${w32df_mw} MW, dual-fuel ${w32df_fuels})."
-    - "Engines delivered in ${year}: ${w26} ${w26_units_total} units (${w26_units_container} container, ${w26_units_cruise} cruise); ${w32df} ${w32df_units_total} units (${w32df_units_container} container, ${w32df_units_cruise} cruise, ${w32df_units_power_plant} power plant). Total ${units_total}."
+    - "Products in scope: ${product_list}. ${w32df} is dual-fuel (${w32df_fuels}); the others run on ${w26_fuels}."
+    - "Engines delivered in ${year}: ${w20} ${w20_units_total}, ${w26} ${w26_units_total}, ${w32df} ${w32df_units_total} (${w32df_units_container} container, ${w32df_units_cruise} cruise, ${w32df_units_power_plant} power plant), ${w46f} ${w46f_units_total}. Total ${units_total}."
     - "Current assumptions (v3):\n${v3_assumption_table}"
     - "Previous assumptions (v2):\n${v2_assumption_table}"
     - "Reason for change: ${v3_change_reason}"
     - "Specific fuel consumption is taken from test-bed curves (${w32df_sfoc_conditions}); e.g. ${w32df} ${w32df_sfoc_75} g/kWh at 75% load."
     - "Emission factors: MGO ${ef_mgo} tCO2/t fuel, LNG ${ef_lng} tCO2/t fuel. Methane GWP100 ${gwp_ch4} (IPCC AR6). ${w32df} methane slip ${w32df_slip} g CH4/kWh in gas mode."
     - "Fuel scenarios for ${w32df}: baseline ${lng_share_baseline} LNG over lifetime, transition ${lng_share_transition} LNG."
-    - "Category 11 result v3 baseline: ${cat11_v3_baseline_total} tCO2e (${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}). v3 transition: ${cat11_v3_transition_total} tCO2e."
+    - "Category 11 result v3 baseline: ${cat11_v3_baseline_total} tCO2e (${w20} ${cat11_v3_baseline_w20}, ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}, ${w46f} ${cat11_v3_baseline_w46f}). v3 transition: ${cat11_v3_transition_total} tCO2e."
     - "Same deliveries under v2 baseline: ${cat11_v2_baseline_total} tCO2e. Change from v2 to v3: ${cat11_v2_to_v3_pct}%. Transition vs baseline: ${cat11_transition_vs_base_pct}%."
   must_include:
     Use-phase assumptions by segment: ["65", "30"]
@@ -54,24 +57,6 @@
     "3. Telemetry coverage and data gaps": ["${telemetry_engines}"]
   defects:
     - {type: tacit_only, fact: "Telemetry covers ${telemetry_engines} of ${telemetry_of} ${w32df} engines delivered in ${year}", note: "Appears in no official document; only in these notes."}
-
-- id: P03
-  path: procurement/EPD_summary_${sp_id}.md
-  doc_type: epd_summary
-  title: "Environmental Product Declaration summary: ${sp_category} components for ${company}"
-  author: "Environmental department, ${sp_name}"
-  date: "2025-03-10"
-  task: Summarise the verified EPD of the ${sp_category} components that ${sp_name} supplies to ${company}.
-  facts:
-    - "Supplier: ${sp_name}, Finland. Customer: ${company}. Product: ${sp_category} components for engine blocks and frames."
-    - "Annual volume supplied to ${company}: ${sp_mass} t."
-    - "Declared unit: 1 tonne of finished ${sp_category} product, at factory gate."
-    - "Global warming potential (cradle-to-gate, A1-A3): total ${sp_pcf} ${sp_unit}; A1 raw materials ${sp_a1}, A2 transport ${sp_a2}, A3 manufacturing ${sp_a3} (${sp_unit})."
-    - "Standards: EN 15804+A2 and ISO 14025; third-party verified. Valid until ${sp_valid}."
-  must_include:
-    Environmental performance results: ["${sp_pcf}", "${sp_a1}"]
-    Verification and validity: ["${sp_valid}"]
-  defects: []
 
 - id: P04
   path: procurement/email_${sp_id}_footprint.eml
@@ -202,7 +187,9 @@
   task: Quarterly briefing to the management board on Scope 3 figures, data quality and claims.
   facts:
     - "Prepared by ${head_sus}, with ${analyst}."
-    - "Category 11 (v3, baseline): ${cat11_v3_baseline_total} tCO2e (about ${cat11_v3_base_mt} Mt); ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}. Transition scenario: ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%)."
+    - "Category 11 (v3, baseline): ${cat11_v3_baseline_total} tCO2e (about ${cat11_v3_base_mt} Mt); ${w20} ${cat11_v3_baseline_w20}, ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}, ${w46f} ${cat11_v3_baseline_w46f}. Transition scenario: ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%)."
+    - "Own operations: Scope 1 ${scope1_total} tCO2e, Scope 2 (location-based) ${scope2_total} tCO2e, from three factories:\n${factory_table}"
+    - "Telemetry: ${telemetry_all_connected} of ${telemetry_all_delivered} engines delivered this year send operating data."
     - "Methodology updated from v2 to v3 on ${v3_approved}; effect on total: ${cat11_v2_to_v3_pct}%. Reason: ${v3_change_reason}"
     - "Category 1 purchased goods: ${cat1_total} tCO2e from ${supplier_count} key suppliers; ${cat1_coverage}% of spend covered by supplier-specific data, the rest by generic factors."
     - "Claim C01 (${claim_c01_status}): ${claim_c01_text}"
@@ -230,4 +217,74 @@
     - "Approved claim C01: ${claim_c01_text} Claim C02 '${claim_c02_text}' is rejected and must not be used."
   must_include:
     Lifetime emissions estimate: ["${pe_v3_baseline_w32df_container_life}", "${pe_v3_transition_w32df_container_life}"]
+  defects: []
+
+- id: P10
+  path: sustainability/archive/methodology_note_cat11_v2.md
+  doc_type: methodology_note
+  title: "Methodology note: Scope 3 Category 11 - use of sold products (v2)"
+  author: analyst
+  date: "${v2_approved}"
+  task: Document how ${company} calculates its Scope 3 Category 11 emissions under methodology version v2.
+  skip_sections: ["Changes from the previous version"]
+  facts:
+    - "Document owner: ${analyst}. Approver: ${head_sus}. Version v2, approved ${v2_approved}. Status: approved."
+    - "Boundary: direct use-phase emissions, tank-to-wake CO2 plus methane slip in gas operation."
+    - "Products in scope: ${product_list}."
+    - "Assumptions (v2):\n${v2_assumption_table}"
+    - "Emission factors: MGO ${ef_mgo} tCO2/t fuel, LNG ${ef_lng} tCO2/t fuel. Methane GWP100 ${gwp_ch4} (IPCC AR6)."
+    - "Fuel scenarios for ${w32df}: baseline ${lng_share_baseline} LNG, transition ${lng_share_transition} LNG."
+    - "Category 11 result under v2 for the ${year} deliveries, baseline: ${cat11_v2_baseline_total} tCO2e."
+  must_include:
+    Use-phase assumptions by segment: ["70", "25"]
+    Results summary: ["${cat11_v2_baseline_total}"]
+  defects:
+    - {type: superseded_document, note: "Archived v2 note; still marked approved but replaced by v3 on ${v3_approved}.", current_source: sustainability/methodology_note_cat11_v3.md}
+
+- id: P11
+  path: meetings/2025-10-15_supplier_data_review.txt
+  doc_type: meeting_notes
+  title: Supplier carbon data review
+  author: coord
+  date: "2025-10-15"
+  task: Notes of a review between procurement and sustainability on supplier carbon data for Category 1.
+  facts:
+    - "Attendees: ${buyer}; ${analyst}; ${head_sus}; note taker ${coord}. Meeting room Saimaa, 10:00-11:00."
+    - "${supplier_count} key suppliers in scope. Suppliers with a verified EPD cover ${cat1_coverage}% of spend; the rest uses generic or spend-based factors."
+    - "Category 1 estimate so far: ${cat1_total} tCO2e."
+    - "Carbon questionnaires were sent to all key suppliers in September; most suppliers with an EPD returned them, two suppliers without footprint data answered 'not available'."
+    - "${analyst_first} notes some questionnaire answers do not look consistent with what suppliers published before and need checking."
+    - "Decision: EPDs are the preferred source; questionnaire values only where no EPD exists."
+    - "Action: ${buyer_first} to chase missing questionnaires by end of October; ${analyst_first} to cross-check questionnaire answers against EPDs."
+  sections:
+    - {heading: Header and attendees, words: 80, instruction: "Date, meeting title, location, attendees with roles, note taker, short agenda."}
+    - {heading: "1. Coverage of supplier data", words: 220, instruction: "Discussion of how much of the spend is covered by supplier-specific data and what that means for the estimate."}
+    - {heading: "2. Questionnaire results", words: 240, instruction: "Discussion of the returned questionnaires, the suppliers without data, and the concern that some answers look inconsistent. Do not name specific suppliers or values."}
+    - {heading: "3. Rules for using supplier figures", words: 180, instruction: "Discussion and agreement on which source wins when EPD and questionnaire differ."}
+    - {heading: Decisions and action items, words: 150, instruction: "Decisions and action items with owners and deadlines, and one open question."}
+  must_include:
+    "1. Coverage of supplier data": ["${cat1_coverage}"]
+  defects: []
+
+- id: P12
+  path: sales/email_customer_W-46F_power_plant.eml
+  doc_type: email_thread
+  title: "W-46F for BalticGrid peaking plant - lifetime emissions"
+  author: sales
+  date: "2025-11-18"
+  task: Email thread between a power producer and a Wartsilli sales manager about W-46F emissions for a power plant.
+  facts:
+    - "Customer: ${customer2}. Wartsilli: ${sales}; figures checked by ${analyst}."
+    - "Project: power plant with four ${w46f} engines (${w46f_mw} MW each, fuel ${w46f_fuels})."
+    - "Specific fuel consumption (${w46f_sfoc_conditions}):\n${w46f_sfoc_table}"
+    - "Assumptions (methodology v3, power plants): ${v3_power_plant_hours} running hours per year, ${v3_power_plant_load}% average load, ${v3_power_plant_lifetime} years lifetime."
+    - "Per engine: lifetime ${pe_v3_baseline_w46f_power_plant_life} tCO2e, annual ${pe_v3_baseline_w46f_power_plant_annual} tCO2e, lifetime fuel ${pe_v3_baseline_w46f_power_plant_fuel} t."
+    - "Approved claim C04: ${claim_c04_text}"
+  sections:
+    - {heading: Message 1, author: customer2, to: sales, date: "2025-11-12 09:40", words: 200, instruction: "Ask for lifetime emissions per engine and the assumptions behind them, for an investment case and the company's own Scope 1 planning."}
+    - {heading: Message 2, author: sales, to: customer2, date: "2025-11-14 14:10", words: 360, instruction: "Careful, well-referenced reply: fuel consumption curve, assumptions, per-engine figures, the approved claim. Say the figures were checked by the sustainability analyst."}
+    - {heading: Message 3, author: customer2, to: sales, date: "2025-11-17 08:15", words: 150, instruction: "Thank them and ask how the figures would change with fewer running hours."}
+    - {heading: Message 4, author: sales, to: customer2, date: "2025-11-18 10:05", words: 180, instruction: "Explain qualitatively that lifetime emissions scale roughly with running hours and offer a recalculation for their profile. Give no new numbers."}
+  must_include:
+    Message 2: ["${pe_v3_baseline_w46f_power_plant_life}", "${w46f_sfoc_75}"]
   defects: []

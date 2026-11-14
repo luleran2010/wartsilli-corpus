@@ -4,19 +4,50 @@
 perturbation_pct: 8          # max +/- shift applied to anchored values
 reporting_year: 2025
 company: Wartsilli Oyj
+
+scale:
+  suppliers: 15
+  supplier_pcf_share: 0.4     # share of suppliers with a verified EPD
+  vessels: 8                  # vessels in the fleet sample
+  vessels_with_telemetry: 6
+
 products:
+  W-20:
+    rated_mw: 1.6
+    fuels: [MGO]
+    sfoc_g_per_kwh: {25: 214, 50: 199, 75: 192, 100: 195}
+    units_sold: {container: 14, cruise: 10, power_plant: 0}
+    anchor_source: "TODO"
   W-26:
     rated_mw: 4.0
     fuels: [MGO]
-    sfoc_g_per_kwh: {25: 206, 50: 191, 75: 184, 100: 187}   # MGO, ISO 3046
+    sfoc_g_per_kwh: {25: 206, 50: 191, 75: 184, 100: 187}
+    units_sold: {container: 18, cruise: 6, power_plant: 0}
     anchor_source: "TODO"
   W-32DF:
     rated_mw: 9.0
     fuels: [MGO, LNG]
-    sfoc_g_per_kwh: {25: 201, 50: 186, 75: 177, 100: 180}   # diesel-equivalent
+    sfoc_g_per_kwh: {25: 201, 50: 186, 75: 177, 100: 180}
     methane_slip_g_per_kwh: 3.0
+    units_sold: {container: 10, cruise: 8, power_plant: 12}
     anchor_source: "TODO"
+  W-46F:
+    rated_mw: 14.0
+    fuels: [MGO]
+    sfoc_g_per_kwh: {25: 197, 50: 181, 75: 172, 100: 175}
+    units_sold: {container: 6, cruise: 0, power_plant: 4}
+    anchor_source: "TODO"
+
+telemetry_connected: {W-20: 5, W-26: 9, W-32DF: 14, W-46F: 6}   # engines delivered this year that send data
+
+factories:
+  - {id: F1, name: Ostrobothnia Engine Works, country: FI, electricity_mwh: 41000, renewable_share: 0.62, natural_gas_mwh: 18500, testbed_fuel_t: 2900}
+  - {id: F2, name: Saimaa Components, country: FI, electricity_mwh: 12800, renewable_share: 0.45, natural_gas_mwh: 6200, testbed_fuel_t: 0}
+  - {id: F3, name: Gdansk Assembly, country: PL, electricity_mwh: 9600, renewable_share: 0.18, natural_gas_mwh: 4100, testbed_fuel_t: 650}
+
 emission_factors:            # tCO2 per t fuel (IMO-style values)
   MGO: 3.206
   LNG: 2.750
+grid_tco2_per_mwh: {FI: 0.072, PL: 0.660}   # location-based, illustrative
+natural_gas_tco2_per_mwh: 0.202
 gwp100_ch4: 29.8             # IPCC AR6, fossil methane

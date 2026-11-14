@@ -1,22 +1,42 @@
-W-26:
-  rated_mw: 3.8
+W-20:
+  rated_mw: 1.6
   fuels:
   - MGO
   sfoc_g_per_kwh:
-    25: 209
-    50: 193
-    75: 186
-    100: 189
+    25: 217
+    50: 202
+    75: 194
+    100: 197
+  sfoc_conditions: ISO 3046, MGO / diesel-equivalent, test bed
+W-26:
+  rated_mw: 4.3
+  fuels:
+  - MGO
+  sfoc_g_per_kwh:
+    25: 210
+    50: 194
+    75: 187
+    100: 190
   sfoc_conditions: ISO 3046, MGO / diesel-equivalent, test bed
 W-32DF:
-  rated_mw: 9.3
+  rated_mw: 8.4
   fuels:
   - MGO
   - LNG
   sfoc_g_per_kwh:
-    25: 205
+    25: 204
     50: 189
     75: 180
     100: 183
   sfoc_conditions: ISO 3046, MGO / diesel-equivalent, test bed
-  methane_slip_g_per_kwh: 3.1
+  methane_slip_g_per_kwh: 3.0
+W-46F:
+  rated_mw: 12.9
+  fuels:
+  - MGO
+  sfoc_g_per_kwh:
+    25: 202
+    50: 186
+    75: 177
+    100: 180
+  sfoc_conditions: ISO 3046, MGO / diesel-equivalent, test bed

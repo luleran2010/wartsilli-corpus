@@ -1,0 +1,428 @@
+- id: V01
+  name: Nordic Tern
+  product: W-32DF
+  segment: container
+  engines: 2
+  delivered: '2018'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 438
+    avg_load_pct: 64.4
+    fuel_mgo_t: 604.0
+    fuel_lng_t: 267.1
+  - month: 2025-02
+    running_hours: 435
+    avg_load_pct: 66.1
+    fuel_mgo_t: 498.9
+    fuel_lng_t: 386.1
+  - month: 2025-03
+    running_hours: 439
+    avg_load_pct: 65.4
+    fuel_mgo_t: 440.4
+    fuel_lng_t: 444.5
+  - month: 2025-04
+    running_hours: 401
+    avg_load_pct: 67.9
+    fuel_mgo_t: 438.8
+    fuel_lng_t: 396.3
+  - month: 2025-05
+    running_hours: 460
+    avg_load_pct: 60.3
+    fuel_mgo_t: 397.8
+    fuel_lng_t: 465.7
+  - month: 2025-06
+    running_hours: 459
+    avg_load_pct: 59.6
+    fuel_mgo_t: 576.3
+    fuel_lng_t: 276.4
+  - month: 2025-07
+    running_hours: 548
+    avg_load_pct: 65.6
+    fuel_mgo_t: 551.8
+    fuel_lng_t: 555.7
+  - month: 2025-08
+    running_hours: 528
+    avg_load_pct: 64.8
+    fuel_mgo_t: 482.2
+    fuel_lng_t: 573.6
+  - month: 2025-09
+    running_hours: 466
+    avg_load_pct: 65.0
+    fuel_mgo_t: 460.3
+    fuel_lng_t: 474.0
+  - month: 2025-10
+    running_hours: 508
+    avg_load_pct: 68.6
+    fuel_mgo_t: 593.1
+    fuel_lng_t: 474.2
+  - month: 2025-11
+    running_hours: 523
+    avg_load_pct: 59.0
+    fuel_mgo_t: 619.2
+    fuel_lng_t: 343.8
+  - month: 2025-12
+    running_hours: 451
+    avg_load_pct: 59.4
+    fuel_mgo_t: 536.2
+    fuel_lng_t: 299.2
+  avg_load_2025_pct: 63.8
+- id: V02
+  name: Baltic Swift
+  product: W-32DF
+  segment: cruise
+  engines: 2
+  delivered: '2019'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 383
+    avg_load_pct: 57.0
+    fuel_mgo_t: 370.1
+    fuel_lng_t: 313.9
+  - month: 2025-02
+    running_hours: 425
+    avg_load_pct: 58.0
+    fuel_mgo_t: 499.2
+    fuel_lng_t: 271.6
+  - month: 2025-03
+    running_hours: 409
+    avg_load_pct: 64.1
+    fuel_mgo_t: 435.8
+    fuel_lng_t: 374.3
+  - month: 2025-04
+    running_hours: 464
+    avg_load_pct: 55.8
+    fuel_mgo_t: 420.9
+    fuel_lng_t: 392.1
+  - month: 2025-05
+    running_hours: 393
+    avg_load_pct: 58.1
+    fuel_mgo_t: 323.1
+    fuel_lng_t: 390.7
+  - month: 2025-06
+    running_hours: 469
+    avg_load_pct: 60.0
+    fuel_mgo_t: 463.5
+    fuel_lng_t: 413.0
+  - month: 2025-07
+    running_hours: 502
+    avg_load_pct: 62.4
+    fuel_mgo_t: 624.2
+    fuel_lng_t: 346.9
+  - month: 2025-08
+    running_hours: 372
+    avg_load_pct: 57.4
+    fuel_mgo_t: 423.2
+    fuel_lng_t: 245.3
+  - month: 2025-09
+    running_hours: 401
+    avg_load_pct: 64.2
+    fuel_mgo_t: 382.5
+    fuel_lng_t: 412.8
+  - month: 2025-10
+    running_hours: 417
+    avg_load_pct: 61.1
+    fuel_mgo_t: 476.0
+    fuel_lng_t: 315.9
+  - month: 2025-11
+    running_hours: 513
+    avg_load_pct: 59.0
+    fuel_mgo_t: 598.6
+    fuel_lng_t: 345.9
+  - month: 2025-12
+    running_hours: 406
+    avg_load_pct: 60.1
+    fuel_mgo_t: 482.0
+    fuel_lng_t: 277.9
+  avg_load_2025_pct: 59.8
+- id: V03
+  name: Aurora Spirit
+  product: W-26
+  segment: container
+  engines: 2
+  delivered: '2020'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 502
+    avg_load_pct: 69.0
+    fuel_mgo_t: 562.1
+    fuel_lng_t: 0.0
+  - month: 2025-02
+    running_hours: 470
+    avg_load_pct: 61.1
+    fuel_mgo_t: 471.4
+    fuel_lng_t: 0.0
+  - month: 2025-03
+    running_hours: 575
+    avg_load_pct: 64.5
+    fuel_mgo_t: 605.8
+    fuel_lng_t: 0.0
+  - month: 2025-04
+    running_hours: 416
+    avg_load_pct: 59.1
+    fuel_mgo_t: 404.8
+    fuel_lng_t: 0.0
+  - month: 2025-05
+    running_hours: 419
+    avg_load_pct: 65.8
+    fuel_mgo_t: 449.5
+    fuel_lng_t: 0.0
+  - month: 2025-06
+    running_hours: 539
+    avg_load_pct: 63.4
+    fuel_mgo_t: 559.1
+    fuel_lng_t: 0.0
+  - month: 2025-07
+    running_hours: 411
+    avg_load_pct: 63.0
+    fuel_mgo_t: 423.9
+    fuel_lng_t: 0.0
+  - month: 2025-08
+    running_hours: 574
+    avg_load_pct: 64.7
+    fuel_mgo_t: 606.5
+    fuel_lng_t: 0.0
+  - month: 2025-09
+    running_hours: 570
+    avg_load_pct: 68.6
+    fuel_mgo_t: 634.9
+    fuel_lng_t: 0.0
+  - month: 2025-10
+    running_hours: 402
+    avg_load_pct: 66.9
+    fuel_mgo_t: 437.8
+    fuel_lng_t: 0.0
+  - month: 2025-11
+    running_hours: 519
+    avg_load_pct: 64.8
+    fuel_mgo_t: 549.1
+    fuel_lng_t: 0.0
+  - month: 2025-12
+    running_hours: 447
+    avg_load_pct: 66.0
+    fuel_mgo_t: 480.8
+    fuel_lng_t: 0.0
+  avg_load_2025_pct: 64.8
+- id: V04
+  name: Kvarken Star
+  product: W-32DF
+  segment: container
+  engines: 2
+  delivered: '2021'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 420
+    avg_load_pct: 63.6
+    fuel_mgo_t: 484.6
+    fuel_lng_t: 341.6
+  - month: 2025-02
+    running_hours: 567
+    avg_load_pct: 68.7
+    fuel_mgo_t: 756.4
+    fuel_lng_t: 436.4
+  - month: 2025-03
+    running_hours: 488
+    avg_load_pct: 60.6
+    fuel_mgo_t: 434.1
+    fuel_lng_t: 485.9
+  - month: 2025-04
+    running_hours: 552
+    avg_load_pct: 62.0
+    fuel_mgo_t: 573.7
+    fuel_lng_t: 488.2
+  - month: 2025-05
+    running_hours: 507
+    avg_load_pct: 60.3
+    fuel_mgo_t: 484.8
+    fuel_lng_t: 466.9
+  - month: 2025-06
+    running_hours: 494
+    avg_load_pct: 67.6
+    fuel_mgo_t: 581.5
+    fuel_lng_t: 443.3
+  - month: 2025-07
+    running_hours: 400
+    avg_load_pct: 62.3
+    fuel_mgo_t: 537.1
+    fuel_lng_t: 235.6
+  - month: 2025-08
+    running_hours: 563
+    avg_load_pct: 68.8
+    fuel_mgo_t: 583.5
+    fuel_lng_t: 602.3
+  - month: 2025-09
+    running_hours: 454
+    avg_load_pct: 59.2
+    fuel_mgo_t: 402.9
+    fuel_lng_t: 435.6
+  - month: 2025-10
+    running_hours: 566
+    avg_load_pct: 59.5
+    fuel_mgo_t: 607.4
+    fuel_lng_t: 442.6
+  - month: 2025-11
+    running_hours: 412
+    avg_load_pct: 67.4
+    fuel_mgo_t: 433.5
+    fuel_lng_t: 419.0
+  - month: 2025-12
+    running_hours: 422
+    avg_load_pct: 64.1
+    fuel_mgo_t: 470.2
+    fuel_lng_t: 365.6
+  avg_load_2025_pct: 63.7
+- id: V05
+  name: Hanse Feeder
+  product: W-20
+  segment: cruise
+  engines: 2
+  delivered: '2022'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 409
+    avg_load_pct: 63.4
+    fuel_mgo_t: 164.1
+    fuel_lng_t: 0.0
+  - month: 2025-02
+    running_hours: 435
+    avg_load_pct: 56.3
+    fuel_mgo_t: 156.7
+    fuel_lng_t: 0.0
+  - month: 2025-03
+    running_hours: 453
+    avg_load_pct: 61.9
+    fuel_mgo_t: 177.8
+    fuel_lng_t: 0.0
+  - month: 2025-04
+    running_hours: 399
+    avg_load_pct: 57.4
+    fuel_mgo_t: 146.3
+    fuel_lng_t: 0.0
+  - month: 2025-05
+    running_hours: 526
+    avg_load_pct: 61.0
+    fuel_mgo_t: 203.8
+    fuel_lng_t: 0.0
+  - month: 2025-06
+    running_hours: 437
+    avg_load_pct: 59.6
+    fuel_mgo_t: 165.8
+    fuel_lng_t: 0.0
+  - month: 2025-07
+    running_hours: 386
+    avg_load_pct: 56.4
+    fuel_mgo_t: 139.3
+    fuel_lng_t: 0.0
+  - month: 2025-08
+    running_hours: 421
+    avg_load_pct: 60.4
+    fuel_mgo_t: 161.7
+    fuel_lng_t: 0.0
+  - month: 2025-09
+    running_hours: 404
+    avg_load_pct: 56.4
+    fuel_mgo_t: 145.8
+    fuel_lng_t: 0.0
+  - month: 2025-10
+    running_hours: 378
+    avg_load_pct: 60.8
+    fuel_mgo_t: 146.0
+    fuel_lng_t: 0.0
+  - month: 2025-11
+    running_hours: 403
+    avg_load_pct: 63.8
+    fuel_mgo_t: 162.6
+    fuel_lng_t: 0.0
+  - month: 2025-12
+    running_hours: 505
+    avg_load_pct: 54.8
+    fuel_mgo_t: 177.5
+    fuel_lng_t: 0.0
+  avg_load_2025_pct: 59.3
+- id: V06
+  name: Celtic Breeze
+  product: W-46F
+  segment: container
+  engines: 2
+  delivered: '2023'
+  telemetry: true
+  monthly:
+  - month: 2025-01
+    running_hours: 442
+    avg_load_pct: 66.3
+    fuel_mgo_t: 1361.9
+    fuel_lng_t: 0.0
+  - month: 2025-02
+    running_hours: 437
+    avg_load_pct: 60.0
+    fuel_mgo_t: 1233.9
+    fuel_lng_t: 0.0
+  - month: 2025-03
+    running_hours: 564
+    avg_load_pct: 65.2
+    fuel_mgo_t: 1712.7
+    fuel_lng_t: 0.0
+  - month: 2025-04
+    running_hours: 483
+    avg_load_pct: 67.7
+    fuel_mgo_t: 1515.4
+    fuel_lng_t: 0.0
+  - month: 2025-05
+    running_hours: 541
+    avg_load_pct: 60.7
+    fuel_mgo_t: 1543.2
+    fuel_lng_t: 0.0
+  - month: 2025-06
+    running_hours: 417
+    avg_load_pct: 63.5
+    fuel_mgo_t: 1237.5
+    fuel_lng_t: 0.0
+  - month: 2025-07
+    running_hours: 474
+    avg_load_pct: 64.0
+    fuel_mgo_t: 1416.3
+    fuel_lng_t: 0.0
+  - month: 2025-08
+    running_hours: 528
+    avg_load_pct: 66.4
+    fuel_mgo_t: 1629.0
+    fuel_lng_t: 0.0
+  - month: 2025-09
+    running_hours: 572
+    avg_load_pct: 59.7
+    fuel_mgo_t: 1607.9
+    fuel_lng_t: 0.0
+  - month: 2025-10
+    running_hours: 470
+    avg_load_pct: 62.5
+    fuel_mgo_t: 1375.5
+    fuel_lng_t: 0.0
+  - month: 2025-11
+    running_hours: 551
+    avg_load_pct: 61.4
+    fuel_mgo_t: 1587.7
+    fuel_lng_t: 0.0
+  - month: 2025-12
+    running_hours: 433
+    avg_load_pct: 63.7
+    fuel_mgo_t: 1288.5
+    fuel_lng_t: 0.0
+  avg_load_2025_pct: 63.4
+- id: V07
+  name: Polar Wren
+  product: W-26
+  segment: container
+  engines: 2
+  delivered: '2024'
+  telemetry: false
+- id: V08
+  name: Biscay Trader
+  product: W-32DF
+  segment: power_plant
+  engines: 3
+  delivered: '2018'
+  telemetry: false

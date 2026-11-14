@@ -1,0 +1,18 @@
+# Rule-based defects planted in the corpus. Counts are per corpus; targets are picked with the seed.
+# Hand-placed defects in jobs/prose_jobs.yaml (P02, P04, P05) come on top of these.
+seed: 7
+conflicting_questionnaire:      # supplier questionnaire value differs from the supplier's EPD
+  count: 2
+  factor_range: [1.12, 1.30]
+unit_mismatch_questionnaire:    # value given in kg but labelled per tonne (1000x too large)
+  count: 1
+superseded_epd:                 # an expired older EPD with a different value sits next to the current one
+  count: 1
+  old_factor: 1.25
+  old_valid_until: "2024-06-30"
+missing_context_testbed:        # test-bench export without fuel and test standard
+  count: 1
+  exclude: [W-32DF]             # keep W-32DF complete (used by eval Q02)
+telemetry_gap:                  # telemetry export with missing months
+  count: 1
+  missing_months: 3

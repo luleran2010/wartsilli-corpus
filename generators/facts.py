@@ -116,8 +116,58 @@ def build_context():
             V[f"claim_{c['id'].lower()}_reason"] = c["reason"]
 
     # fleet / telemetry (tacit fact: only used in meeting notes)
-    V["telemetry_engines"], V["telemetry_of"] = "14", V["w32df_units_total"]
+    tel = _t("telemetry")
+    V["telemetry_engines"] = str(tel["W-32DF"]["connected"])
+    V["telemetry_of"] = str(tel["W-32DF"]["delivered"])
+    V["telemetry_all_connected"] = str(sum(t["connected"] for t in tel.values()))
+    V["telemetry_all_delivered"] = str(sum(t["delivered"] for t in tel.values()))
+
+    # own operations
+    s12 = tot["scope_1_2"]
+    V["scope1_total"], V["scope2_total"] = n(s12["scope1_total"]), n(s12["scope2_total"])
+    V["factory_table"] = "\n".join(
+        f"  - {f['name']} ({f['country']}): electricity {n(f['electricity_mwh'])} MWh, {int(f['renewable_share'] * 100)}% renewable, "
+        f"natural gas {n(f['natural_gas_mwh'])} MWh, test-bed fuel {n(f['testbed_fuel_t'])} t"
+        for f in _t("factories"))
+    V["product_list"] = ", ".join(f"{k} ({v['rated_mw']} MW)" for k, v in prod.items())
     return V
+
+
+def build_entities():
+    """Lists of per-item variables for job templates (jobs/templates.yaml, `foreach`).
+    Each item is a dict of display strings; templates reference them as ${item_...}."""
+    prod, sup, ves, fac = _t("products"), _t("suppliers"), _t("vessels"), _t("factories")
+    units = _t("units_sold")
+    tot = json.loads((ROOT / "truth/computed_totals.json").read_text(encoding="utf-8"))
+    ent = {"products": [], "suppliers_pcf": [], "vessels_telemetry": [], "factories": []}
+    for name, p in prod.items():
+        pe = tot["per_engine"]["v3_baseline"][name]
+        ent["products"].append({
+            "item": name, "item_key": name.replace("-", "").lower(), "item_mw": str(p["rated_mw"]),
+            "item_fuels": " and ".join(p["fuels"]), "item_conditions": p["sfoc_conditions"],
+            "item_sfoc_table": "\n".join(f"  - {l}% load: {v} g/kWh" for l, v in p["sfoc_g_per_kwh"].items()),
+            "item_sfoc_75": str(p["sfoc_g_per_kwh"][75]), "item_sfoc_25": str(p["sfoc_g_per_kwh"][25]),
+            "item_units": str(sum(units[name].values())),
+            "item_slip": f"{p['methane_slip_g_per_kwh']} g CH4/kWh in gas mode" if "methane_slip_g_per_kwh" in p else "not applicable (diesel only)",
+            "item_life_container": n(pe["container"]["lifetime_tco2e"])})
+    for s in sup:
+        if "pcf" not in s:
+            continue
+        v = s["pcf"]["value"]
+        a1, a2 = round(v * 0.78, 2), round(v * 0.06, 2)
+        ent["suppliers_pcf"].append({
+            "item_id": s["id"], "item_name": s["name"], "item_category": s["category"].replace("_", " "),
+            "item_pcf": str(v), "item_unit": s["pcf"]["unit"], "item_valid": s["pcf"]["valid_until"],
+            "item_mass": n(s.get("mass_t", 0)), "item_spend": n(s["spend_eur"]),
+            "item_a1": str(a1), "item_a2": str(a2), "item_a3": str(round(v - a1 - a2, 2))})
+    for v in ves:
+        if v["telemetry"]:
+            ent["vessels_telemetry"].append({"item_id": v["id"], "item_name": v["name"], "item_product": v["product"],
+                                             "item_segment": v["segment"].replace("_", " "), "item_engines": str(v["engines"]),
+                                             "item_load": str(v["avg_load_2025_pct"])})
+    for f in fac:
+        ent["factories"].append({"item_id": f["id"], "item_name": f["name"], "item_country": f["country"]})
+    return ent
 
 
 if __name__ == "__main__":

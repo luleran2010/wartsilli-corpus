@@ -9,3 +9,4 @@ coord:     {name: Sanna Heikkinen, title: Project Coordinator}
 supplier_kam: {name: Tomas Lindqvist, title: Key Account Manager}
 customer:  {name: Erik Solberg,    title: "Technical Superintendent, NordShip AS"}
 tender_officer: {name: Ingrid Halvorsen, title: "Procurement Officer, NordShip AS"}
+customer2: {name: Marta Kowalczyk, title: "Energy Projects Manager, BalticGrid S.A."}

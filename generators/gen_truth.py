@@ -12,6 +12,8 @@ SEED = 42
 rng = random.Random(SEED)
 anchors = yaml.safe_load((ROOT / "config/anchors.yaml").read_text(encoding="utf-8"))
 P = anchors["perturbation_pct"] / 100
+SCALE = anchors["scale"]
+SEGMENTS = ("container", "cruise", "power_plant")
 
 
 def perturb(x, nd=0):
@@ -28,19 +30,20 @@ def sfoc_at(curve, load_pct):
 
 
 # ---------- Products ----------
-CURVE_SHIFT = 1 + rng.uniform(-P, P)
-prod_shift = {k: rng.uniform(-0.01, 0.01) for k in anchors['products']}
-products = {}
+CURVE_SHIFT = 1 + rng.uniform(-P, P)                        # company-wide shift keeps relative order
+prod_shift = {k: rng.uniform(-0.01, 0.01) for k in anchors["products"]}
+products, units_sold = {}, {}
 for name, a in anchors["products"].items():
     products[name] = {
         "rated_mw": perturb(a["rated_mw"], 1),
         "fuels": a["fuels"],
-        # shift the whole curve (company-wide factor + small per-product factor) to keep its U-shape
+        # shift the whole curve to keep its U-shape
         "sfoc_g_per_kwh": {k: int(round(v * CURVE_SHIFT * (1 + prod_shift[name]))) for k, v in a["sfoc_g_per_kwh"].items()},
         "sfoc_conditions": "ISO 3046, MGO / diesel-equivalent, test bed",
         **({"methane_slip_g_per_kwh": perturb(a["methane_slip_g_per_kwh"], 1)}
            if "methane_slip_g_per_kwh" in a else {}),
     }
+    units_sold[name] = {s: a["units_sold"].get(s, 0) for s in SEGMENTS}
 
 # ---------- Group 1: downstream assumptions (versioned) ----------
 assumptions = {
@@ -58,72 +61,92 @@ assumptions = {
             "power_plant": {"hours_per_year": 4000, "avg_load_pct": 80, "lifetime_years": 30}}},
     },
 }
-units_sold = {
-    "W-26":   {"container": 18, "cruise": 6, "power_plant": 0},
-    "W-32DF": {"container": 10, "cruise": 8, "power_plant": 12},
-}
 fuel_scenarios = {  # share of LNG over lifetime for dual-fuel engines
     "baseline":   {"W-32DF": {"LNG": 0.40, "MGO": 0.60}},
     "transition": {"W-32DF": {"LNG": 0.70, "MGO": 0.30}},
 }
+telemetry = {p: {"connected": anchors["telemetry_connected"][p], "delivered": sum(units_sold[p].values())}
+             for p in products}
+
+
+def engine_lifetime(pname, seg_assump, mix):
+    """Lifetime fuel (t) and tCO2e of one engine for one segment."""
+    p, a = products[pname], seg_assump
+    ef, gwp = anchors["emission_factors"], anchors["gwp100_ch4"]
+    kwh = p["rated_mw"] * 1000 * a["avg_load_pct"] / 100 * a["hours_per_year"] * a["lifetime_years"]
+    fuel_t = kwh * sfoc_at(p["sfoc_g_per_kwh"], a["avg_load_pct"]) / 1e6
+    co2 = sum(fuel_t * share * ef[f] for f, share in mix.items())
+    ch4 = kwh * mix.get("LNG", 0) * p.get("methane_slip_g_per_kwh", 0) / 1e6 * gwp
+    return fuel_t, co2 + ch4
 
 
 def cat11(version, scenario):
     seg = assumptions["versions"][version]["segments"]
-    ef, gwp = anchors["emission_factors"], anchors["gwp100_ch4"]
     out = {}
     for pname, segs in units_sold.items():
-        p = products[pname]
-        total = 0.0
-        for s, n in segs.items():
-            if not n:
-                continue
-            a = seg[s]
-            kwh = n * p["rated_mw"] * 1000 * a["avg_load_pct"] / 100 * a["hours_per_year"] * a["lifetime_years"]
-            fuel_t = kwh * sfoc_at(p["sfoc_g_per_kwh"], a["avg_load_pct"]) / 1e6
-            mix = fuel_scenarios[scenario].get(pname, {"MGO": 1.0})
-            co2 = sum(fuel_t * share * ef[f] for f, share in mix.items())
-            ch4 = kwh * mix.get("LNG", 0) * p.get("methane_slip_g_per_kwh", 0) / 1e6 * gwp
-            total += co2 + ch4
-        out[pname] = round(total)
+        mix = fuel_scenarios[scenario].get(pname, {"MGO": 1.0})
+        out[pname] = round(sum(n * engine_lifetime(pname, seg[s], mix)[1] for s, n in segs.items() if n))
     out["total"] = sum(out.values())
     return out
 
 
 def per_engine(version, scenario):
-    """Lifetime tCO2e of ONE engine per product and segment (for tender answers)."""
     seg = assumptions["versions"][version]["segments"]
-    ef, gwp = anchors["emission_factors"], anchors["gwp100_ch4"]
     out = {}
-    for pname, p in products.items():
+    for pname in products:
         mix = fuel_scenarios[scenario].get(pname, {"MGO": 1.0})
         out[pname] = {}
         for s, a in seg.items():
-            kwh = p["rated_mw"] * 1000 * a["avg_load_pct"] / 100 * a["hours_per_year"] * a["lifetime_years"]
-            fuel_t = kwh * sfoc_at(p["sfoc_g_per_kwh"], a["avg_load_pct"]) / 1e6
-            co2 = sum(fuel_t * sh * ef[f] for f, sh in mix.items())
-            ch4 = kwh * mix.get("LNG", 0) * p.get("methane_slip_g_per_kwh", 0) / 1e6 * gwp
-            out[pname][s] = {"lifetime_tco2e": round(co2 + ch4), "lifetime_fuel_t": round(fuel_t),
-                             "annual_tco2e": round((co2 + ch4) / a["lifetime_years"])}
+            fuel_t, t = engine_lifetime(pname, a, mix)
+            out[pname][s] = {"lifetime_tco2e": round(t), "lifetime_fuel_t": round(fuel_t),
+                             "annual_tco2e": round(t / a["lifetime_years"])}
     return out
 
 
+# ---------- Fleet sample with telemetry ----------
+ship_names = ["Nordic Tern", "Baltic Swift", "Aurora Spirit", "Kvarken Star", "Hanse Feeder",
+              "Celtic Breeze", "Polar Wren", "Biscay Trader", "Skagen Light", "Oresund Pearl"]
+fleet_products = [("W-32DF", "container"), ("W-32DF", "cruise"), ("W-26", "container"), ("W-32DF", "container"),
+                  ("W-20", "cruise"), ("W-46F", "container"), ("W-26", "container"), ("W-32DF", "power_plant")]
+v3 = assumptions["versions"]["v3"]["segments"]
+vessels = []
+for i in range(SCALE["vessels"]):
+    pname, seg = fleet_products[i % len(fleet_products)]
+    has_tel = i < SCALE["vessels_with_telemetry"]
+    v = {"id": f"V{i+1:02d}", "name": ship_names[i], "product": pname, "segment": seg,
+         "engines": 2 if seg != "power_plant" else 3, "delivered": f"20{18 + i % 7}", "telemetry": has_tel}
+    if has_tel:
+        months = []
+        for m in range(1, 13):
+            hrs = round(v3[seg]["hours_per_year"] / 12 * rng.uniform(0.8, 1.15))
+            load = round(v3[seg]["avg_load_pct"] * rng.uniform(0.9, 1.08), 1)
+            kwh = v["engines"] * products[pname]["rated_mw"] * 1000 * load / 100 * hrs
+            fuel = kwh * sfoc_at(products[pname]["sfoc_g_per_kwh"], min(max(load, 25), 100)) / 1e6
+            lng = rng.uniform(0.3, 0.55) if "LNG" in products[pname]["fuels"] else 0
+            months.append({"month": f"2025-{m:02d}", "running_hours": hrs, "avg_load_pct": load,
+                           "fuel_mgo_t": round(fuel * (1 - lng), 1), "fuel_lng_t": round(fuel * lng, 1)})
+        v["monthly"] = months
+        v["avg_load_2025_pct"] = round(sum(x["avg_load_pct"] * x["running_hours"] for x in months) /
+                                       sum(x["running_hours"] for x in months), 1)
+    vessels.append(v)
+
 # ---------- Group 2: suppliers ----------
 categories = [("castings", "mass", 2.0), ("steel", "mass", 2.0), ("turbochargers", "mass", 6.5),
-              ("electronics", "spend", 0.35), ("fuel_injection", "mass", 5.0)]
+              ("electronics", "spend", 0.35), ("fuel_injection", "mass", 5.0), ("crankshafts", "mass", 2.4),
+              ("piping", "mass", 2.2), ("automation_software", "spend", 0.12)]
 suppliers = []
-for i in range(10):
+for i in range(SCALE["suppliers"]):
     cat, basis, generic = categories[i % len(categories)]
-    has_pcf = rng.random() < 0.35
+    has_pcf = rng.random() < SCALE["supplier_pcf_share"]
     s = {"id": f"S{i+1:02d}", "name": f"Supplier {chr(65+i)} Oy", "category": cat,
          "spend_eur": rng.randrange(1_000_000, 20_000_000, 50_000), "basis": basis,
          "generic_factor": generic,
          "generic_factor_unit": "tCO2e/t" if basis == "mass" else "kgCO2e/EUR"}
     if basis == "mass":
         s["mass_t"] = rng.randrange(200, 6000, 10)
-    if has_pcf:
+    if has_pcf and basis == "mass":
         s["pcf"] = {"value": round(generic * rng.uniform(0.5, 0.85), 2), "unit": s["generic_factor_unit"],
-                    "document": "EPD", "valid_until": "2027-12-31"}
+                    "document": "EPD", "valid_until": rng.choice(["2026-12-31", "2027-12-31", "2028-06-30"])}
     suppliers.append(s)
 
 
@@ -139,11 +162,23 @@ def cat1():
     return {"by_supplier": rows, "total": round(total), "primary_data_coverage_pct": round(100 * primary_spend / spend, 1)}
 
 
+# ---------- Own operations (Scope 1 and 2) ----------
+def scope12():
+    out, s1, s2 = [], 0.0, 0.0
+    for f in anchors["factories"]:
+        gas = f["natural_gas_mwh"] * anchors["natural_gas_tco2_per_mwh"]
+        tb = f["testbed_fuel_t"] * anchors["emission_factors"]["MGO"]
+        el = f["electricity_mwh"] * (1 - f["renewable_share"]) * anchors["grid_tco2_per_mwh"][f["country"]]
+        out.append({"id": f["id"], "scope1_tco2e": round(gas + tb), "scope2_location_tco2e": round(el)})
+        s1 += gas + tb; s2 += el
+    return {"by_factory": out, "scope1_total": round(s1), "scope2_total": round(s2)}
+
+
 # ---------- Group 3: internal claims & methodology ----------
-p32 = products["W-32DF"]
+p32, p26, p46 = products["W-32DF"], products["W-26"], products["W-46F"]
 claims = [
     {"id": "C01", "status": "approved", "approved_by": "Head of Sustainability", "date": "2025-10-14",
-     "text": f"At 75% load, W-32DF uses {round(100*(1-p32['sfoc_g_per_kwh'][75]/products['W-26']['sfoc_g_per_kwh'][75]),1)}% less fuel per kWh than W-26.",
+     "text": f"At 75% load, W-32DF uses {100 * (1 - p32['sfoc_g_per_kwh'][75] / p26['sfoc_g_per_kwh'][75]):.1f}% less fuel per kWh than W-26.",
      "basis": "Test-bed SFOC, ISO 3046, MGO", "type": "product comparison"},
     {"id": "C02", "status": "rejected", "date": "2025-10-20",
      "text": "W-32DF is a zero-emission ready engine.",
@@ -151,6 +186,9 @@ claims = [
     {"id": "C03", "status": "pending", "date": "2025-11-03",
      "text": "Switching to LNG cuts lifecycle GHG emissions by 20%.",
      "reason": "Methane slip not yet included in calculation."},
+    {"id": "C04", "status": "approved", "approved_by": "Head of Sustainability", "date": "2025-10-14",
+     "text": f"W-46F has the lowest specific fuel consumption in the Wartsilli portfolio: {p46['sfoc_g_per_kwh'][75]} g/kWh at 75% load.",
+     "basis": "Test-bed SFOC, ISO 3046, MGO", "type": "product claim"},
 ]
 methodology = {"category_11": {"current": "v3", "boundary": "direct use-phase, tank-to-wake + methane slip",
                                "gwp_source": "IPCC AR6", "assumptions_ref": "assumptions.yaml"}}
@@ -159,14 +197,21 @@ computed = {
     "category_11_tco2e": {f"{v}_{sc}": cat11(v, sc) for v in ("v2", "v3") for sc in fuel_scenarios},
     "category_1_tco2e": cat1(),
     "per_engine": {f"{v}_{sc}": per_engine(v, sc) for v in ("v2", "v3") for sc in fuel_scenarios},
+    "scope_1_2": scope12(),
 }
 
 out = ROOT / "truth"
 out.mkdir(exist_ok=True)
 for name, obj in [("products", products), ("assumptions", assumptions), ("units_sold", units_sold),
                   ("fuel_scenarios", fuel_scenarios), ("suppliers", suppliers), ("claims", claims),
-                  ("methodology", methodology)]:
+                  ("methodology", methodology), ("vessels", vessels), ("telemetry", telemetry),
+                  ("factories", anchors["factories"])]:
     (out / f"{name}.yaml").write_text(yaml.safe_dump(obj, sort_keys=False, allow_unicode=True), encoding="utf-8")
 (out / "computed_totals.json").write_text(json.dumps(computed, indent=2), encoding="utf-8")
-print(json.dumps({k: v for k, v in computed["category_11_tco2e"].items()}, indent=1))
-print("Cat1 total:", computed["category_1_tco2e"]["total"], "coverage %:", computed["category_1_tco2e"]["primary_data_coverage_pct"])
+
+c11 = computed["category_11_tco2e"]
+print("Cat11 v3 baseline:", f"{c11['v3_baseline']['total']:,}", "| transition:", f"{c11['v3_transition']['total']:,}")
+print("Cat1:", f"{computed['category_1_tco2e']['total']:,}", "| primary coverage %:", computed["category_1_tco2e"]["primary_data_coverage_pct"])
+print("Scope 1:", f"{computed['scope_1_2']['scope1_total']:,}", "| Scope 2:", f"{computed['scope_1_2']['scope2_total']:,}")
+print("Products:", {k: v["sfoc_g_per_kwh"][75] for k, v in products.items()}, "| PCF suppliers:", [s["id"] for s in suppliers if "pcf" in s])
+print("Vessels with telemetry:", [(v["id"], v["product"], v.get("avg_load_2025_pct")) for v in vessels if v["telemetry"]])

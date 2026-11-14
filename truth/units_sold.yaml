@@ -1,3 +1,7 @@
+W-20:
+  container: 14
+  cruise: 10
+  power_plant: 0
 W-26:
   container: 18
   cruise: 6
@@ -6,3 +10,7 @@ W-32DF:
   container: 10
   cruise: 8
   power_plant: 12
+W-46F:
+  container: 6
+  cruise: 0
+  power_plant: 4

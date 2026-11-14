@@ -7,6 +7,19 @@ import re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Look-alike Unicode that some models (e.g. gpt-oss) emit; they break exact-match search and validation.
+UNICODE_MAP = str.maketrans({
+    "\u2010": "-", "\u2011": "-", "\u2012": "-", "\u2013": "-", "\u2212": "-",   # hyphens, en dash, minus
+    "\u00a0": " ", "\u202f": " ", "\u2009": " ", "\u2007": " ", "\u200a": " ",   # no-break / thin spaces
+    "\u200b": "", "\ufeff": "",                                                  # zero-width
+    **{chr(0x2080 + i): str(i) for i in range(10)},                              # subscript digits: CO\u2082 -> CO2
+})
+
+
+def normalize_text(text):
+    return text.translate(UNICODE_MAP)
+
+
 HEADING_LINE = re.compile(r"^\s{0,3}(#{1,6}\s+.*|\*\*[^*]+\*\*:?\s*|__[^_]+__:?\s*)$")
 
 
@@ -33,7 +46,7 @@ def demote_headings(text, min_level=3):
 
 
 def clean_section(text, heading, title, fmt):
-    text = strip_leading_dupes(text, [heading, title])
+    text = strip_leading_dupes(normalize_text(text), [heading, title])
     return demote_headings(text) if fmt != "eml" else text
 
 
@@ -52,7 +65,7 @@ def fix_file(path, headings=None):
     """Fix an already generated file: restore '## ' on our section headings,
     drop lines repeating the heading/title just above them, demote stray '# ' inside the body."""
     headings = headings if headings is not None else known_headings()
-    lines = path.read_text(encoding="utf-8").splitlines()
+    lines = normalize_text(path.read_text(encoding="utf-8")).splitlines()
     title = norm(lines[0]) if lines else ""
     out, last, removed = [], None, 0
     for i, line in enumerate(lines):

@@ -1,0 +1,59 @@
+# Job templates: each one expands into one job per item of `foreach`.
+#   foreach: products | suppliers_pcf | superseded_epd | vessels_telemetry | factories
+# Item values are available as ${item...} (see build_entities() in generators/facts.py),
+# alongside every normal ${var}. Defects from truth/defect_plan.json attach automatically by path.
+
+- template: fat_report
+  foreach: products
+  id: "FAT-${item}"
+  path: "rnd/FAT_report_${item}.md"
+  doc_type: fat_report
+  title: "Factory acceptance test report: ${item} specific fuel consumption"
+  author: rnd
+  date: "2025-05-20"
+  task: Report the factory acceptance test of the ${item} engine and its fuel consumption over the load range.
+  facts:
+    - "Author: ${rnd}. Test bed 2, ${company} engine laboratory."
+    - "Engine: ${item}, ${item_mw} MW, fuel ${item_fuels}. Engines delivered in ${year}: ${item_units}."
+    - "Specific fuel consumption (${item_conditions}):\n${item_sfoc_table}"
+    - "Methane slip: ${item_slip}."
+    - "Portfolio at 75% load for comparison: W-20 ${w20_sfoc_75} g/kWh, W-26 ${w26_sfoc_75} g/kWh, W-32DF ${w32df_sfoc_75} g/kWh, W-46F ${w46f_sfoc_75} g/kWh."
+  must_include:
+    Results: ["${item_sfoc_75}", "${item_sfoc_25}"]
+
+- template: epd_summary
+  foreach: suppliers_pcf
+  id: "EPD-${item_id}"
+  path: "procurement/EPD_summary_${item_id}.md"
+  doc_type: epd_summary
+  title: "Environmental Product Declaration summary: ${item_category} components for ${company}"
+  author: "Environmental department, ${item_name}"
+  date: "2025-03-10"
+  task: Summarise the verified EPD of the ${item_category} components that ${item_name} supplies to ${company}.
+  facts:
+    - "Supplier: ${item_name}, Finland. Customer: ${company}. Product: ${item_category} components for marine engines."
+    - "Annual volume supplied to ${company}: ${item_mass} t."
+    - "Declared unit: 1 tonne of finished ${item_category} product, at factory gate."
+    - "Global warming potential (cradle-to-gate, A1-A3): total ${item_pcf} ${item_unit}; A1 raw materials ${item_a1}, A2 transport ${item_a2}, A3 manufacturing ${item_a3} (${item_unit})."
+    - "Standards: EN 15804+A2 and ISO 14025; third-party verified. Valid until ${item_valid}."
+  must_include:
+    Environmental performance results: ["${item_pcf}", "${item_a1}"]
+    Verification and validity: ["${item_valid}"]
+
+- template: epd_superseded
+  foreach: superseded_epd
+  id: "EPDOLD-${item_id}"
+  path: "procurement/archive/EPD_summary_${item_id}_2021.md"
+  doc_type: epd_summary
+  title: "Environmental Product Declaration summary: ${item_category} components for ${company}"
+  author: "Environmental department, ${item_name}"
+  date: "2021-07-01"
+  task: Summarise the verified EPD of the ${item_category} components that ${item_name} supplies to ${company}.
+  facts:
+    - "Supplier: ${item_name}, Finland. Customer: ${company}. Product: ${item_category} components for marine engines."
+    - "Declared unit: 1 tonne of finished ${item_category} product, at factory gate."
+    - "Global warming potential (cradle-to-gate, A1-A3): total ${item_old_pcf} ${item_unit}; A1 raw materials ${item_old_a1}, A2 transport ${item_old_a2}, A3 manufacturing ${item_old_a3} (${item_unit})."
+    - "Standards: EN 15804+A2 and ISO 14025; third-party verified. Valid until ${item_old_valid}."
+  must_include:
+    Environmental performance results: ["${item_old_pcf}"]
+    Verification and validity: ["${item_old_valid}"]

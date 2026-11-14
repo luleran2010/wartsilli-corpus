@@ -1,6 +1,6 @@
 # LLM settings for render_prose.py (CLI flags override these)
 ollama_host: http://localhost:11434
-model: qwen3.5:9b
+model: gemma4:12b
 temperature: 0.8
 seed: 42
 num_ctx: 8192

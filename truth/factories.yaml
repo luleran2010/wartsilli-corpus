@@ -1,0 +1,21 @@
+- id: F1
+  name: Ostrobothnia Engine Works
+  country: FI
+  electricity_mwh: 41000
+  renewable_share: 0.62
+  natural_gas_mwh: 18500
+  testbed_fuel_t: 2900
+- id: F2
+  name: Saimaa Components
+  country: FI
+  electricity_mwh: 12800
+  renewable_share: 0.45
+  natural_gas_mwh: 6200
+  testbed_fuel_t: 0
+- id: F3
+  name: Gdansk Assembly
+  country: PL
+  electricity_mwh: 9600
+  renewable_share: 0.18
+  natural_gas_mwh: 4100
+  testbed_fuel_t: 650

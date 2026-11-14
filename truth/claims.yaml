@@ -2,7 +2,7 @@
   status: approved
   approved_by: Head of Sustainability
   date: '2025-10-14'
-  text: At 75% load, W-32DF uses 3.2% less fuel per kWh than W-26.
+  text: At 75% load, W-32DF uses 3.7% less fuel per kWh than W-26.
   basis: Test-bed SFOC, ISO 3046, MGO
   type: product comparison
 - id: C02
@@ -15,3 +15,11 @@
   date: '2025-11-03'
   text: Switching to LNG cuts lifecycle GHG emissions by 20%.
   reason: Methane slip not yet included in calculation.
+- id: C04
+  status: approved
+  approved_by: Head of Sustainability
+  date: '2025-10-14'
+  text: 'W-46F has the lowest specific fuel consumption in the Wartsilli portfolio:
+    177 g/kWh at 75% load.'
+  basis: Test-bed SFOC, ISO 3046, MGO
+  type: product claim

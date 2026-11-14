@@ -1,93 +1,147 @@
 - id: S01
   name: Supplier A Oy
   category: castings
-  spend_eur: 3200000
+  spend_eur: 8100000
   basis: mass
   generic_factor: 2.0
   generic_factor_unit: tCO2e/t
-  mass_t: 4520
+  mass_t: 4930
 - id: S02
   name: Supplier B Oy
   category: steel
-  spend_eur: 3350000
+  spend_eur: 2900000
   basis: mass
   generic_factor: 2.0
   generic_factor_unit: tCO2e/t
-  mass_t: 2430
+  mass_t: 4730
   pcf:
-    value: 1.16
+    value: 1.57
     unit: tCO2e/t
     document: EPD
-    valid_until: '2027-12-31'
+    valid_until: '2028-06-30'
 - id: S03
   name: Supplier C Oy
   category: turbochargers
-  spend_eur: 15350000
+  spend_eur: 17650000
   basis: mass
   generic_factor: 6.5
   generic_factor_unit: tCO2e/t
-  mass_t: 2230
+  mass_t: 5730
+  pcf:
+    value: 5.15
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2026-12-31'
 - id: S04
   name: Supplier D Oy
   category: electronics
-  spend_eur: 18950000
+  spend_eur: 7050000
   basis: spend
   generic_factor: 0.35
   generic_factor_unit: kgCO2e/EUR
 - id: S05
   name: Supplier E Oy
   category: fuel_injection
-  spend_eur: 6600000
+  spend_eur: 13400000
   basis: mass
   generic_factor: 5.0
   generic_factor_unit: tCO2e/t
-  mass_t: 4790
-- id: S06
-  name: Supplier F Oy
-  category: castings
-  spend_eur: 1150000
-  basis: mass
-  generic_factor: 2.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 1830
-- id: S07
-  name: Supplier G Oy
-  category: steel
-  spend_eur: 9700000
-  basis: mass
-  generic_factor: 2.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 3040
-- id: S08
-  name: Supplier H Oy
-  category: turbochargers
-  spend_eur: 9600000
-  basis: mass
-  generic_factor: 6.5
-  generic_factor_unit: tCO2e/t
-  mass_t: 1240
+  mass_t: 5120
   pcf:
-    value: 3.46
+    value: 2.87
     unit: tCO2e/t
     document: EPD
     valid_until: '2027-12-31'
+- id: S06
+  name: Supplier F Oy
+  category: crankshafts
+  spend_eur: 5200000
+  basis: mass
+  generic_factor: 2.4
+  generic_factor_unit: tCO2e/t
+  mass_t: 4080
+- id: S07
+  name: Supplier G Oy
+  category: piping
+  spend_eur: 10950000
+  basis: mass
+  generic_factor: 2.2
+  generic_factor_unit: tCO2e/t
+  mass_t: 2910
+  pcf:
+    value: 1.81
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S08
+  name: Supplier H Oy
+  category: automation_software
+  spend_eur: 18800000
+  basis: spend
+  generic_factor: 0.12
+  generic_factor_unit: kgCO2e/EUR
 - id: S09
   name: Supplier I Oy
+  category: castings
+  spend_eur: 15200000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  mass_t: 5180
+- id: S10
+  name: Supplier J Oy
+  category: steel
+  spend_eur: 8550000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  mass_t: 2420
+  pcf:
+    value: 1.68
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2028-06-30'
+- id: S11
+  name: Supplier K Oy
+  category: turbochargers
+  spend_eur: 2550000
+  basis: mass
+  generic_factor: 6.5
+  generic_factor_unit: tCO2e/t
+  mass_t: 3410
+- id: S12
+  name: Supplier L Oy
   category: electronics
-  spend_eur: 9800000
+  spend_eur: 15950000
   basis: spend
   generic_factor: 0.35
   generic_factor_unit: kgCO2e/EUR
-  pcf:
-    value: 0.25
-    unit: kgCO2e/EUR
-    document: EPD
-    valid_until: '2027-12-31'
-- id: S10
-  name: Supplier J Oy
+- id: S13
+  name: Supplier M Oy
   category: fuel_injection
-  spend_eur: 19650000
+  spend_eur: 14550000
   basis: mass
   generic_factor: 5.0
   generic_factor_unit: tCO2e/t
-  mass_t: 4900
+  mass_t: 1810
+- id: S14
+  name: Supplier N Oy
+  category: crankshafts
+  spend_eur: 14000000
+  basis: mass
+  generic_factor: 2.4
+  generic_factor_unit: tCO2e/t
+  mass_t: 1020
+  pcf:
+    value: 1.92
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2026-12-31'
+- id: S15
+  name: Supplier O Oy
+  category: piping
+  spend_eur: 18250000
+  basis: mass
+  generic_factor: 2.2
+  generic_factor_unit: tCO2e/t
+  mass_t: 2600

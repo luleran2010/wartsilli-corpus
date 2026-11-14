@@ -1,0 +1,10 @@
+Vessel,EngineType,Engines,Month,RunHrs,AvgLoad_%,MGO_t,LNG_t
+Hanse Feeder,W-20,2,2025-01,409,63.4,164.1,0.0
+Hanse Feeder,W-20,2,2025-05,526,61.0,203.8,0.0
+Hanse Feeder,W-20,2,2025-06,437,59.6,165.8,0.0
+Hanse Feeder,W-20,2,2025-07,386,56.4,139.3,0.0
+Hanse Feeder,W-20,2,2025-08,421,60.4,161.7,0.0
+Hanse Feeder,W-20,2,2025-09,404,56.4,145.8,0.0
+Hanse Feeder,W-20,2,2025-10,378,60.8,146.0,0.0
+Hanse Feeder,W-20,2,2025-11,403,63.8,162.6,0.0
+Hanse Feeder,W-20,2,2025-12,505,54.8,177.5,0.0

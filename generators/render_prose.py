@@ -22,6 +22,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).parent))
 from facts import build_context
 from postprocess import clean_section
+from jobs import load_jobs
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAK = re.compile(r"\$\{|\{\{|\b[a-z]+_[a-z0-9]+(?:_[a-z0-9]+)*\b")
@@ -79,7 +80,7 @@ def assemble(job, dtype, parts, ctx, model):
 
 
 def render_job(job, dtype, cfg, prompts, ctx, mode):
-    sections = job.get("sections") or dtype["sections"]
+    sections = [s for s in (job.get("sections") or dtype["sections"]) if s["heading"] not in job.get("skip_sections", [])]
     outline = "\n".join(f"- {s['heading']}" for s in sections)
     facts = "\n".join(f"- {f}" for f in job["facts"])
     must = job.get("must_include", {})
@@ -139,11 +140,11 @@ def main():
         cfg["ollama_host"] = h if h.startswith("http") else f"http://{h}"
     prompts = {k: (ROOT / f"prompts/{k}.md").read_text(encoding="utf-8") for k in ("system", "section")}
     ctx = build_context()
-    jobs = fill(load_yaml("jobs/prose_jobs.yaml"), ctx)
+    jobs = load_jobs(ctx)
 
     (ROOT / "eval").mkdir(exist_ok=True)
     defects = [{"job": j["id"], "path": j["path"], **d} for j in jobs for d in j.get("defects", [])]
-    (ROOT / "eval/defects.json").write_text(json.dumps(defects, indent=2, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "eval/defects_prose.json").write_text(json.dumps(defects, indent=2, ensure_ascii=False), encoding="utf-8")
 
     mode = "dry" if a.dry_run else "mock" if a.mock else "llm"
     report = []
