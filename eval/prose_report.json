@@ -2,7 +2,409 @@
   {
     "job": "P13",
     "path": "sustainability/methodology_note_scope12_operations.md",
-    "words": 1578,
+    "words": 1833,
+    "problems": []
+  },
+  {
+    "job": "P01",
+    "path": "sustainability/methodology_note_cat11_v3.md",
+    "words": 2354,
+    "problems": []
+  },
+  {
+    "job": "P02",
+    "path": "meetings/2025-08-21_assumptions_workshop.txt",
+    "words": 1306,
+    "problems": []
+  },
+  {
+    "job": "P04",
+    "path": "procurement/email_S01_footprint.eml",
+    "words": 693,
+    "problems": []
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "words": 1092,
+    "problems": []
+  },
+  {
+    "job": "P06",
+    "path": "sales/tender_request_NordShip.md",
+    "words": 1104,
+    "problems": []
+  },
+  {
+    "job": "P07",
+    "path": "rnd/FAT_report_W-32DF_vs_W-26.md",
+    "words": 1468,
+    "problems": []
+  },
+  {
+    "job": "P08",
+    "path": "sustainability/Q3_2025_sustainability_update.md",
+    "words": 1415,
+    "problems": []
+  },
+  {
+    "job": "P09",
+    "path": "sales/tender_answer_NordShip_DRAFT.md",
+    "words": 1291,
+    "problems": []
+  },
+  {
+    "job": "P10",
+    "path": "sustainability/archive/methodology_note_cat11_v2.md",
+    "words": 1922,
+    "problems": []
+  },
+  {
+    "job": "P11",
+    "path": "meetings/2025-10-15_supplier_data_review.txt",
+    "words": 956,
+    "problems": []
+  },
+  {
+    "job": "P12",
+    "path": "sales/email_customer_W-46F_power_plant.eml",
+    "words": 963,
+    "problems": []
+  },
+  {
+    "job": "P14",
+    "path": "sustainability/FY2025_sustainability_summary.md",
+    "words": 1478,
+    "problems": []
+  },
+  {
+    "job": "P15",
+    "path": "meetings/2025-10-20_claims_review.txt",
+    "words": 838,
+    "problems": []
+  },
+  {
+    "job": "P16",
+    "path": "meetings/2025-11-26_fleet_data_review.txt",
+    "words": 861,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-14",
+    "path": "rnd/FAT_report_W-14.md",
+    "words": 1245,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-20",
+    "path": "rnd/FAT_report_W-20.md",
+    "words": 1145,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-26",
+    "path": "rnd/FAT_report_W-26.md",
+    "words": 1168,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-31",
+    "path": "rnd/FAT_report_W-31.md",
+    "words": 1180,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-32DF",
+    "path": "rnd/FAT_report_W-32DF.md",
+    "words": 1182,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-34DF",
+    "path": "rnd/FAT_report_W-34DF.md",
+    "words": 1174,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-38",
+    "path": "rnd/FAT_report_W-38.md",
+    "words": 1196,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-46F",
+    "path": "rnd/FAT_report_W-46F.md",
+    "words": 1181,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-50DF",
+    "path": "rnd/FAT_report_W-50DF.md",
+    "words": 1210,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-25SG",
+    "path": "rnd/FAT_report_W-25SG.md",
+    "words": 1166,
+    "problems": []
+  },
+  {
+    "job": "EPD-S01",
+    "path": "procurement/EPD_summary_S01.md",
+    "words": 1076,
+    "problems": []
+  },
+  {
+    "job": "EPD-S02",
+    "path": "procurement/EPD_summary_S02.md",
+    "words": 1025,
+    "problems": []
+  },
+  {
+    "job": "EPD-S03",
+    "path": "procurement/EPD_summary_S03.md",
+    "words": 1049,
+    "problems": []
+  },
+  {
+    "job": "EPD-S05",
+    "path": "procurement/EPD_summary_S05.md",
+    "words": 1024,
+    "problems": []
+  },
+  {
+    "job": "EPD-S06",
+    "path": "procurement/EPD_summary_S06.md",
+    "words": 1140,
+    "problems": []
+  },
+  {
+    "job": "EPD-S12",
+    "path": "procurement/EPD_summary_S12.md",
+    "words": 1070,
+    "problems": []
+  },
+  {
+    "job": "EPD-S18",
+    "path": "procurement/EPD_summary_S18.md",
+    "words": 1190,
+    "problems": []
+  },
+  {
+    "job": "EPD-S19",
+    "path": "procurement/EPD_summary_S19.md",
+    "words": 1054,
+    "problems": []
+  },
+  {
+    "job": "EPD-S21",
+    "path": "procurement/EPD_summary_S21.md",
+    "words": 1057,
+    "problems": []
+  },
+  {
+    "job": "EPD-S24",
+    "path": "procurement/EPD_summary_S24.md",
+    "words": 1101,
+    "problems": []
+  },
+  {
+    "job": "EPD-S25",
+    "path": "procurement/EPD_summary_S25.md",
+    "words": 1062,
+    "problems": []
+  },
+  {
+    "job": "EPD-S30",
+    "path": "procurement/EPD_summary_S30.md",
+    "words": 1058,
+    "problems": []
+  },
+  {
+    "job": "EPD-S31",
+    "path": "procurement/EPD_summary_S31.md",
+    "words": 1073,
+    "problems": []
+  },
+  {
+    "job": "EPD-S37",
+    "path": "procurement/EPD_summary_S37.md",
+    "words": 1006,
+    "problems": []
+  },
+  {
+    "job": "EPDOLD-S31",
+    "path": "procurement/archive/EPD_summary_S31_2021.md",
+    "words": 1019,
+    "problems": []
+  },
+  {
+    "job": "EPDOLD-S24",
+    "path": "procurement/archive/EPD_summary_S24_2021.md",
+    "words": 1065,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S03",
+    "path": "procurement/email_S03_footprint.eml",
+    "words": 627,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S02",
+    "path": "procurement/email_S02_footprint.eml",
+    "words": 625,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S05",
+    "path": "procurement/email_S05_footprint.eml",
+    "words": 625,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S19",
+    "path": "procurement/email_S19_footprint.eml",
+    "words": 619,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S18",
+    "path": "procurement/email_S18_footprint.eml",
+    "words": 646,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S36",
+    "path": "procurement/email_S36_footprint.eml",
+    "words": 657,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S09",
+    "path": "procurement/email_S09_footprint.eml",
+    "words": 661,
+    "problems": []
+  },
+  {
+    "job": "SUPMAIL-S32",
+    "path": "procurement/email_S32_footprint.eml",
+    "words": 643,
+    "problems": []
+  },
+  {
+    "job": "CUSTMAIL-K3",
+    "path": "sales/email_customer_K3_W-32DF.eml",
+    "words": 1024,
+    "problems": []
+  },
+  {
+    "job": "CUSTMAIL-K4",
+    "path": "sales/email_customer_K4_W-26.eml",
+    "words": 1001,
+    "problems": []
+  },
+  {
+    "job": "CUSTMAIL-K5",
+    "path": "sales/email_customer_K5_W-20.eml",
+    "words": 969,
+    "problems": []
+  },
+  {
+    "job": "CUSTMAIL-K6",
+    "path": "sales/email_customer_K6_W-32DF.eml",
+    "words": 968,
+    "problems": []
+  },
+  {
+    "job": "TREQ-T2",
+    "path": "sales/tender_request_Aurora.md",
+    "words": 1124,
+    "problems": []
+  },
+  {
+    "job": "TREQ-T3",
+    "path": "sales/tender_request_Kvarken.md",
+    "words": 1094,
+    "problems": []
+  },
+  {
+    "job": "TANS-T2",
+    "path": "sales/tender_answer_Aurora_DRAFT.md",
+    "words": 1338,
+    "problems": []
+  },
+  {
+    "job": "TANS-T3",
+    "path": "sales/tender_answer_Kvarken_DRAFT.md",
+    "words": 1317,
+    "problems": []
+  },
+  {
+    "job": "KICK-T1",
+    "path": "meetings/2025-11-13_tender_kickoff_NordShip.txt",
+    "words": 806,
+    "problems": []
+  },
+  {
+    "job": "KICK-T2",
+    "path": "meetings/2025-11-27_tender_kickoff_Aurora.txt",
+    "words": 825,
+    "problems": []
+  },
+  {
+    "job": "KICK-T3",
+    "path": "meetings/2025-12-08_tender_kickoff_Kvarken.txt",
+    "words": 844,
+    "problems": []
+  },
+  {
+    "job": "SERV-V04",
+    "path": "fleet/service_reports/V04_service_report_2025.md",
+    "words": 876,
+    "problems": []
+  },
+  {
+    "job": "SERV-V11",
+    "path": "fleet/service_reports/V11_service_report_2025.md",
+    "words": 876,
+    "problems": []
+  },
+  {
+    "job": "SERV-V15",
+    "path": "fleet/service_reports/V15_service_report_2025.md",
+    "words": 847,
+    "problems": []
+  },
+  {
+    "job": "SERV-V18",
+    "path": "fleet/service_reports/V18_service_report_2025.md",
+    "words": 848,
+    "problems": []
+  },
+  {
+    "job": "SERV-V19",
+    "path": "fleet/service_reports/V19_service_report_2025.md",
+    "words": 820,
+    "problems": []
+  },
+  {
+    "job": "SERV-V20",
+    "path": "fleet/service_reports/V20_service_report_2025.md",
+    "words": 836,
+    "problems": []
+  },
+  {
+    "job": "QUPD-Q1",
+    "path": "sustainability/Q1_2025_sustainability_update.md",
+    "words": 984,
+    "problems": []
+  },
+  {
+    "job": "QUPD-Q2",
+    "path": "sustainability/Q2_2025_sustainability_update.md",
+    "words": 941,
     "problems": []
   }
 ]

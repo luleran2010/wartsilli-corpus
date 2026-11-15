@@ -19,3 +19,24 @@
   renewable_share: 0.18
   natural_gas_mwh: 4100
   testbed_fuel_t: 650
+- id: F4
+  name: Trieste Service Centre
+  country: IT
+  electricity_mwh: 5400
+  renewable_share: 0.35
+  natural_gas_mwh: 2300
+  testbed_fuel_t: 120
+- id: F5
+  name: Turku Propulsion
+  country: FI
+  electricity_mwh: 7700
+  renewable_share: 0.7
+  natural_gas_mwh: 1900
+  testbed_fuel_t: 0
+- id: F6
+  name: Rotterdam Parts Hub
+  country: NL
+  electricity_mwh: 3100
+  renewable_share: 0.5
+  natural_gas_mwh: 800
+  testbed_fuel_t: 0

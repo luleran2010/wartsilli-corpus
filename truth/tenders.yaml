@@ -1,0 +1,21 @@
+- id: T1
+  customer: K1
+  product: W-32DF
+  segment: container
+  vessel_type: 1,800 TEU container feeder
+  deadline: '2026-01-31'
+  engines: 2
+- id: T2
+  customer: K3
+  product: W-34DF
+  segment: cruise
+  vessel_type: 3,200-passenger cruise ship
+  deadline: '2026-02-27'
+  engines: 4
+- id: T3
+  customer: K4
+  product: W-31
+  segment: container
+  vessel_type: ro-pax container vessel
+  deadline: '2026-03-13'
+  engines: 2

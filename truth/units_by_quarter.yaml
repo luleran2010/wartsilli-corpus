@@ -1,0 +1,160 @@
+W-14:
+  container:
+  - 0
+  - 0
+  - 0
+  - 0
+  cruise:
+  - 3
+  - 3
+  - 3
+  - 3
+  power_plant:
+  - 0
+  - 0
+  - 0
+  - 0
+W-20:
+  container:
+  - 3
+  - 3
+  - 4
+  - 4
+  cruise:
+  - 2
+  - 2
+  - 3
+  - 3
+  power_plant:
+  - 0
+  - 0
+  - 0
+  - 0
+W-26:
+  container:
+  - 4
+  - 4
+  - 5
+  - 5
+  cruise:
+  - 1
+  - 1
+  - 2
+  - 2
+  power_plant:
+  - 0
+  - 0
+  - 0
+  - 0
+W-31:
+  container:
+  - 2
+  - 2
+  - 2
+  - 2
+  cruise:
+  - 1
+  - 1
+  - 1
+  - 1
+  power_plant:
+  - 0
+  - 0
+  - 0
+  - 0
+W-32DF:
+  container:
+  - 2
+  - 2
+  - 3
+  - 3
+  cruise:
+  - 2
+  - 2
+  - 2
+  - 2
+  power_plant:
+  - 3
+  - 3
+  - 3
+  - 3
+W-34DF:
+  container:
+  - 1
+  - 1
+  - 2
+  - 2
+  cruise:
+  - 1
+  - 1
+  - 2
+  - 2
+  power_plant:
+  - 2
+  - 2
+  - 2
+  - 2
+W-38:
+  container:
+  - 1
+  - 1
+  - 2
+  - 2
+  cruise:
+  - 0
+  - 0
+  - 1
+  - 1
+  power_plant:
+  - 0
+  - 0
+  - 0
+  - 0
+W-46F:
+  container:
+  - 1
+  - 1
+  - 2
+  - 2
+  cruise:
+  - 0
+  - 0
+  - 0
+  - 0
+  power_plant:
+  - 1
+  - 1
+  - 1
+  - 1
+W-50DF:
+  container:
+  - 1
+  - 1
+  - 1
+  - 1
+  cruise:
+  - 0
+  - 0
+  - 0
+  - 0
+  power_plant:
+  - 1
+  - 1
+  - 2
+  - 2
+W-25SG:
+  container:
+  - 0
+  - 0
+  - 0
+  - 0
+  cruise:
+  - 0
+  - 0
+  - 0
+  - 0
+  power_plant:
+  - 2
+  - 2
+  - 3
+  - 3

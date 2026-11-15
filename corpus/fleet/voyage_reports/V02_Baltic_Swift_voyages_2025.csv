@@ -1,39 +1,39 @@
 Vessel,Voyage No,Departure,Port of departure,Port of arrival,MRV scope,MGO consumed (t),LNG consumed (t)
-Baltic Swift,V02-001,2025-01-02,Helsinki,Felixstowe,EU-to-non-EU,132.2,112.1
-Baltic Swift,V02-002,2025-01-16,Felixstowe,Bremerhaven,non-EU-to-EU,237.9,201.8
-Baltic Swift,V02-003,2025-02-01,Bremerhaven,Hamburg,intra-EU,236.3,128.6
-Baltic Swift,V02-004,2025-02-16,Hamburg,Southampton,EU-to-non-EU,262.9,143.0
-Baltic Swift,V02-005,2025-03-01,Southampton,Gdansk,non-EU-to-EU,111.6,95.8
-Baltic Swift,V02-006,2025-03-09,Gdansk,Rotterdam,intra-EU,102.2,87.8
-Baltic Swift,V02-007,2025-03-18,Rotterdam,Gothenburg,intra-EU,113.2,97.2
-Baltic Swift,V02-008,2025-03-25,Gothenburg,Antwerp,intra-EU,108.8,93.5
-Baltic Swift,V02-009,2025-04-01,Antwerp,Felixstowe,EU-to-non-EU,152.1,141.7
-Baltic Swift,V02-010,2025-04-11,Felixstowe,Halifax,non-EU,130.4,121.5
-Baltic Swift,V02-011,2025-04-22,Halifax,Hamburg,non-EU-to-EU,138.4,128.9
-Baltic Swift,V02-012,2025-05-01,Hamburg,Gdansk,intra-EU,183.4,221.7
-Baltic Swift,V02-013,2025-05-18,Gdansk,Hamburg,intra-EU,139.7,169.0
-Baltic Swift,V02-014,2025-06-03,Hamburg,Southampton,EU-to-non-EU,121.8,108.5
-Baltic Swift,V02-015,2025-06-10,Southampton,Rotterdam,non-EU-to-EU,125.5,111.9
-Baltic Swift,V02-016,2025-06-21,Rotterdam,Southampton,EU-to-non-EU,216.2,192.6
-Baltic Swift,V02-017,2025-07-03,Southampton,Le Havre,non-EU-to-EU,160.6,89.3
-Baltic Swift,V02-018,2025-07-08,Le Havre,Rotterdam,intra-EU,156.8,87.1
-Baltic Swift,V02-019,2025-07-18,Rotterdam,Bremerhaven,intra-EU,146.5,81.4
-Baltic Swift,V02-020,2025-07-24,Bremerhaven,Helsinki,intra-EU,160.3,89.1
-Baltic Swift,V02-021,2025-08-01,Helsinki,Hamburg,intra-EU,118.4,68.6
-Baltic Swift,V02-022,2025-08-08,Hamburg,Antwerp,intra-EU,104.4,60.5
-Baltic Swift,V02-023,2025-08-15,Antwerp,Southampton,EU-to-non-EU,100.3,58.1
-Baltic Swift,V02-024,2025-08-23,Southampton,Helsinki,non-EU-to-EU,100.1,58.1
-Baltic Swift,V02-025,2025-09-03,Helsinki,Gothenburg,intra-EU,145.4,156.9
-Baltic Swift,V02-026,2025-09-11,Gothenburg,Antwerp,intra-EU,109.4,118.1
-Baltic Swift,V02-027,2025-09-21,Antwerp,Helsinki,intra-EU,127.7,137.8
-Baltic Swift,V02-028,2025-10-01,Helsinki,Hamburg,intra-EU,91.8,60.9
-Baltic Swift,V02-029,2025-10-11,Hamburg,Halifax,EU-to-non-EU,146.5,97.2
-Baltic Swift,V02-030,2025-10-18,Halifax,Gothenburg,non-EU-to-EU,86.3,57.3
-Baltic Swift,V02-031,2025-10-23,Gothenburg,Helsinki,intra-EU,151.4,100.5
-Baltic Swift,V02-032,2025-11-04,Helsinki,Felixstowe,EU-to-non-EU,122.1,70.5
-Baltic Swift,V02-033,2025-11-11,Felixstowe,Gdansk,non-EU-to-EU,160.6,92.8
-Baltic Swift,V02-034,2025-11-17,Gdansk,Le Havre,intra-EU,140.1,81.0
-Baltic Swift,V02-035,2025-11-22,Le Havre,Hamburg,intra-EU,175.8,101.6
-Baltic Swift,V02-036,2025-12-03,Hamburg,Southampton,EU-to-non-EU,170.8,98.5
-Baltic Swift,V02-037,2025-12-10,Southampton,Halifax,non-EU,142.5,82.2
-Baltic Swift,V02-038,2025-12-22,Halifax,Bremerhaven,non-EU-to-EU,168.7,97.2
+Baltic Swift,V02-001,2025-01-01,Bremerhaven,Helsinki,intra-EU,225.1,201.9
+Baltic Swift,V02-002,2025-01-15,Helsinki,Gdansk,intra-EU,257.7,231.2
+Baltic Swift,V02-003,2025-02-01,Gdansk,Hamburg,intra-EU,197.0,131.3
+Baltic Swift,V02-004,2025-02-13,Hamburg,Felixstowe,EU-to-non-EU,207.1,138.0
+Baltic Swift,V02-005,2025-02-20,Felixstowe,Antwerp,non-EU-to-EU,209.9,139.9
+Baltic Swift,V02-006,2025-03-02,Antwerp,Le Havre,intra-EU,316.5,300.5
+Baltic Swift,V02-007,2025-03-15,Le Havre,Bremerhaven,intra-EU,163.9,155.6
+Baltic Swift,V02-008,2025-04-01,Bremerhaven,Rotterdam,intra-EU,109.4,68.7
+Baltic Swift,V02-009,2025-04-10,Rotterdam,Hamburg,intra-EU,109.8,69.0
+Baltic Swift,V02-010,2025-04-15,Hamburg,Antwerp,intra-EU,203.9,128.1
+Baltic Swift,V02-011,2025-04-23,Antwerp,Felixstowe,EU-to-non-EU,123.0,77.3
+Baltic Swift,V02-012,2025-05-03,Felixstowe,Antwerp,non-EU-to-EU,88.0,48.7
+Baltic Swift,V02-013,2025-05-08,Antwerp,Gdansk,intra-EU,104.0,57.5
+Baltic Swift,V02-014,2025-05-17,Gdansk,Helsinki,intra-EU,151.1,83.6
+Baltic Swift,V02-015,2025-05-25,Helsinki,Le Havre,intra-EU,104.9,58.0
+Baltic Swift,V02-016,2025-06-04,Le Havre,Hamburg,intra-EU,331.7,169.5
+Baltic Swift,V02-017,2025-06-17,Hamburg,Le Havre,intra-EU,348.7,178.2
+Baltic Swift,V02-018,2025-07-03,Le Havre,Rotterdam,intra-EU,227.0,183.4
+Baltic Swift,V02-019,2025-07-17,Rotterdam,Le Havre,intra-EU,323.9,261.7
+Baltic Swift,V02-020,2025-08-04,Le Havre,Gothenburg,intra-EU,144.7,109.8
+Baltic Swift,V02-021,2025-08-10,Gothenburg,Felixstowe,EU-to-non-EU,115.3,87.5
+Baltic Swift,V02-022,2025-08-17,Felixstowe,Hamburg,non-EU-to-EU,109.8,83.3
+Baltic Swift,V02-023,2025-08-22,Hamburg,Antwerp,intra-EU,150.2,114.1
+Baltic Swift,V02-024,2025-09-04,Antwerp,Gdansk,intra-EU,150.3,97.5
+Baltic Swift,V02-025,2025-09-13,Gdansk,Gothenburg,intra-EU,241.4,156.6
+Baltic Swift,V02-026,2025-09-20,Gothenburg,Rotterdam,intra-EU,197.3,128.0
+Baltic Swift,V02-027,2025-10-01,Rotterdam,Southampton,EU-to-non-EU,127.6,86.9
+Baltic Swift,V02-028,2025-10-08,Southampton,Halifax,non-EU,127.0,86.5
+Baltic Swift,V02-029,2025-10-16,Halifax,Le Havre,non-EU-to-EU,139.3,94.8
+Baltic Swift,V02-030,2025-10-24,Le Havre,Gdansk,intra-EU,152.7,103.9
+Baltic Swift,V02-031,2025-11-02,Gdansk,Southampton,EU-to-non-EU,105.8,102.0
+Baltic Swift,V02-032,2025-11-08,Southampton,Gothenburg,non-EU-to-EU,108.5,104.7
+Baltic Swift,V02-033,2025-11-16,Gothenburg,Halifax,EU-to-non-EU,65.5,63.2
+Baltic Swift,V02-034,2025-11-25,Halifax,Gothenburg,non-EU-to-EU,116.2,112.1
+Baltic Swift,V02-035,2025-12-03,Gothenburg,Felixstowe,EU-to-non-EU,107.8,121.4
+Baltic Swift,V02-036,2025-12-11,Felixstowe,Halifax,non-EU,132.5,149.2
+Baltic Swift,V02-037,2025-12-15,Halifax,Le Havre,non-EU-to-EU,118.5,133.5
+Baltic Swift,V02-038,2025-12-25,Le Havre,Helsinki,intra-EU,63.1,71.0

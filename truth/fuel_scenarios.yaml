@@ -2,7 +2,19 @@ baseline:
   W-32DF:
     LNG: 0.4
     MGO: 0.6
+  W-34DF:
+    LNG: 0.4
+    MGO: 0.6
+  W-50DF:
+    LNG: 0.4
+    MGO: 0.6
 transition:
   W-32DF:
+    LNG: 0.7
+    MGO: 0.3
+  W-34DF:
+    LNG: 0.7
+    MGO: 0.3
+  W-50DF:
     LNG: 0.7
     MGO: 0.3

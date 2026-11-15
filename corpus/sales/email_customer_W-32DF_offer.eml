@@ -7,15 +7,13 @@ Subject: Re: W-32DF for NordShip 1,800 TEU feeder - fuel consumption and emissio
 
 Dear Erik,
 
-Thank you for your follow-up and for the probing questions regarding our technical specifications. I understand that the board requires a high degree of certainty before committing to the final selection for your 1,800 TEU container feeder.
+Thank you for your follow-up and for the opportunity to clarify these points. I appreciate the board's diligence in ensuring that all technical specifications align with NordShip AS's long-term sustainability goals for the 1,800 TEU container feeder project.
 
-To address your question regarding the "zero-emission ready" designation, I would describe it as our commitment to providing a platform that is fully compatible with the transition toward carbon-neutral fuels. It signifies that the W-32DF architecture is designed to accommodate the next generation of alternative fuels without requiring fundamental redesigns of the power plant. We are currently refining the specific documentation for this, and I will ensure our sustainability team provides a comprehensive briefing on the roadmap for future fuels to support your presentation.
+Regarding the "zero-emission ready" designation, this is a strategic positioning used to highlight the engine's inherent architecture. It signifies that the W-32DF is designed with the necessary hardware and fuel management systems to transition toward carbon-neutral fuels without requiring fundamental structural redesigns. While we are currently focused on the MGO and LNG configuration, the engine's design is forward-looking, aiming to accommodate various low-carbon pathways as the regulatory landscape evolves. I will coordinate with our internal sustainability team to provide a more comprehensive brief on the specific regulatory frameworks and emission standards this aligns with, which I will send over to you by the end of the week.
 
-Regarding the methane slip, for the W-32DF in gas mode, the figure is 3.0 g CH4/kWh. While we strive for the highest efficiency in the dual-fuel cycle, this is the current benchmark for this engine class.
+I would also like to clarify the load assumptions used in the previous data. For this specific vessel type, we have utilized a 70% average load as our baseline for calculating operational efficiency. This is a standard conservative estimate for feeder operations of this scale, ensuring that the figures provided are realistic for daily cycling. Furthermore, to address your technical team's query on gas mode performance, the W-32DF demonstrates a methane slip of 3.0 g CH4/kWh. We believe this remains highly competitive within the current dual-fuel technology bracket.
 
-Concerning the load assumptions, the figures provided in my previous email are based on the ISO 3046 standards to give you a full performance curve. However, for your internal modeling, we typically assume a 70% average load for container vessels of this size. This is a standard industry baseline that balances the need for consistent propulsion with the operational requirements of a feeder service.
-
-I will gather the additional sustainability inputs and get back to you as soon as possible.
+I look forward to our next meeting.
 
 Best regards,
 
@@ -31,11 +29,11 @@ Subject: Re: W-32DF for NordShip 1,800 TEU feeder - fuel consumption and emissio
 
 Dear Jussi,
 
-Thank you for providing the specific fuel consumption data for the W-32DF 8.4 MW dual-fuel engine. The figures you shared for the 25% load (204 g/kWh), 50% load (189 g/kWh), 75% load (180 g/kWh), and 100% load (183 g/kWh) are helpful for our internal modeling.
+Thank you for the detailed breakdown of the fuel consumption figures for the W-32DF. I have shared these numbers with our technical team, and while the data is helpful, we need to clarify a few points before I can present this to the board.
 
-However, I have a few points that require further clarification before I can present this to our board. Firstly, I noticed your marketing material describes the W-32DF as a "zero-emission ready engine." Could you clarify the exact technical basis for this wording? Specifically, I would like to know how this aligns with the methane slip figures you provided.
+Specifically, I would like to understand the basis for the marketing line stating that the W-32DF is a "zero-emission ready engine." Could you please clarify which specific regulatory frameworks or emission standards this claim is aligned with?
 
-Regarding the 3.0 g CH4/kWh methane slip in gas mode, does this figure remain consistent across the entire operating range? Furthermore, I noticed your calculations are based on an average load of 70%. While this is a standard benchmark, does this load assumption accurately reflect the real-world operational profile of a 1,800 TEU container feeder during typical port-to-port transit?
+Furthermore, we noticed the methane slip figure of 3.0 g CH4/kWh in gas mode. While we appreciate the transparency, we need to understand how this impacts the overall carbon footprint calculations. Additionally, you mentioned an average load assumption of 70% for these container vessels. Does this 70% figure reflect a realistic operational profile for an 1,800 TEU feeder, including common port maneuvering and varying sea states, or is it a simplified mean for the test bed results?
 
 I look forward to your clarification.
 
@@ -53,24 +51,23 @@ Subject: Re: W-32DF for NordShip 1,800 TEU feeder - fuel consumption and emissio
 
 Dear Erik,
 
-Thank you for your email and for the opportunity to clarify these technical specifications. It is great to hear that the project is moving into the final evaluation phase; we are very excited about the possibility of powering your new 1,800 TEU container feeder with our technology.
+Thank you for your email and for the opportunity to support NordShip AS in this important investment decision. It is a pleasure to see the project moving forward, and I completely understand the board's focus on environmental performance and long-term operational efficiency for the 1,800 TEU container feeder.
 
-Regarding your request for the fuel consumption profile, I have compiled the specific fuel consumption data for the W-32DF 8.4 MW dual-fuel engine. These figures are based on the ISO 3046 standards using MGO as the diesel-equivalent fuel on our test bed. Given the operational profile of a container feeder, we typically see the most consistent performance at the mid-to-high range.
+The W-32DF is perfectly suited for this application, balancing high power density with a very sophisticated fuel management system. Regarding your request for fuel consumption data, I have outlined the specific fuel consumption (SFC) figures below. These figures are based on ISO 3046 standards using MGO (diesel-equivalent) on the test bed.
 
-Here is the breakdown of the specific fuel consumption for the W-32DF:
+Specific Fuel Consumption (SFC):
+- 25% load: 211 g/kWh
+- 50% load: 195 g/kWh
+- 75% load: 183 g/kWh
+- 100% load: 188 g/kWh
 
-- 25% load: 204 g/kWh
-- 50% load: 189 g/kWh
-- 75% load: 180 g/kWh
-- 100% load: 183 g/kWh
+For a container vessel of this class, we typically see an average operational load of approximately 70%. Based on these calculations, the W-32DF maintains excellent efficiency across the power curve, ensuring that your operational costs remain competitive even when navigating varying sea conditions.
 
-For your internal calculations and board review, we assume an average load of 70% for this specific vessel type. Based on this, the W-32DF offers an incredibly competitive profile, balancing high power output with optimized fuel efficiency.
+One of the primary advantages of the W-32DF is its ability to seamlessly transition between MGO and LNG. By utilizing LNG, NordShip can significantly reduce its carbon footprint and sulfur oxide emissions compared to traditional heavy fuel oil setups. This transition is key to meeting the increasingly stringent maritime environmental regulations we are seeing globally.
 
-One of the strongest selling points for the W-32DF is the transition to LNG. By utilizing our dual-fuel system, NordShip can significantly reduce its carbon footprint and sulfur oxide emissions compared to traditional heavy fuel oil. The efficiency of the W-32DF ensures that your operational costs remain manageable while meeting increasingly stringent international maritime regulations. It is an ideal solution for a fleet looking to balance immediate performance with future-proof sustainability.
+I would like to emphasize that our engineering team has optimized the combustion process to ensure that the engine provides maximum reliability while maintaining these efficiency levels. We believe that the W-32DF is the ideal choice for your newbuilding project because W-32DF is a zero-emission ready engine.
 
-Ultimately, we believe this engine provides the perfect equilibrium between reliability and environmental stewardship. As we always say, the W-32DF is a zero-emission ready engine.
-
-I have attached the full technical data sheets and the performance curves for your engineering team to review. Please let me know if you require a more granular breakdown of the thermal efficiency or if you would like to schedule a technical call with our applications engineers next week.
+I have attached a more comprehensive technical datasheet which includes the full performance curves and thermal efficiency ratings for both fuel types. Please let me know if your board requires any additional projections or if you would like to schedule a brief technical call to discuss these figures in more detail.
 
 Best regards,
 
@@ -88,13 +85,13 @@ Dear Jussi,
 
 I hope this email finds you well.
 
-As we move into the final stages of our technical evaluation for the upcoming 1,800 TEU container feeder newbuilding project, I would like to request some specific data regarding the W-32DF engine. As you know, our board is currently reviewing the investment decision, and they are putting a high priority on the environmental performance and long-term operational costs of the power plant.
+As we move into the final stages of our technical evaluation for the upcoming 1,800 TEU container feeder newbuilding project, I would like to request some specific data regarding the W-32DF engine. As you know, our board is currently reviewing the investment decision, and they are putting a high priority on the environmental performance and long-term operational costs of our fleet.
 
-Could you please provide a detailed breakdown of the fuel consumption and emissions profiles for the W-32DF in gas mode? Specifically, I need the figures that will support our sustainability reporting. We are looking for concrete data that we can present to our stakeholders to justify the selection of this dual-fuel unit over traditional alternatives.
+Could you please provide a detailed breakdown of the fuel consumption and emissions profile for the W-32DF? Specifically, we need the figures for both MGO and LNG operation. It would be very helpful if you could provide the specific fuel consumption figures (ISO 3046, MGO / diesel-equivalent, test bed) across the different load points. Our internal projections suggest an average load of 70% for this specific feeder route, so having the numbers centered around that performance level would be ideal for our feasibility study.
 
-In particular, could you provide the specific fuel consumption figures across the load range? We are particularly interested in how the engine performs in gas operation. Additionally, if you have any verified data regarding methane slip, that would be very helpful for our internal carbon footprint projections.
+Furthermore, since our sustainability targets are quite aggressive, please include any data regarding methane slip during gas mode. We need to ensure we have a complete picture of the carbon footprint to present to the board.
 
-I look forward to your response so we can finalize our recommendation to the board.
+I look forward to your response.
 
 Best regards,
 

@@ -5,98 +5,102 @@ Date: 2025-05-20
 
 ## Summary
 
-This report summarizes the factory acceptance test conducted on the W-46F engine, a 12.9 MW unit, performed on 2025-05-20 at the Wartsilli Oyj engine laboratory. The primary objective of the test was to verify the specific fuel consumption (SFC) characteristics of the W-46F engine using MGO fuel under standard test bed conditions. The evaluation focused on the fuel efficiency across the full load range to ensure compliance with internal performance benchmarks and customer specifications for the 10 units scheduled for delivery in 2025.
+This report details the factory acceptance testing conducted on the W-46F marine engine, a 14.3 MW unit, at the Wartsilli Oyj engine laboratory. The primary objective of the test was to verify the specific fuel consumption (SFC) characteristics of the engine when fueled with Marine Gas Oil (MGO) across a standardized load range. Testing was performed on Test bed 2 to ensure compliance with ISO 3046 standards for diesel-equivalent fuel consumption.
 
-The test results confirm that the W-46F achieves its peak efficiency at 75% load, yielding a specific fuel consumption of 177 g/kWh. This performance is superior to the current product portfolio, where the W-32DF achieves 180 g/kWh and the W-26 reaches 187 g/kWh at the same load point.
+The testing confirmed that the W-46F achieves high efficiency across the operational spectrum. Notably, the engine reached its peak efficiency at 75% load, recording a specific fuel consumption of 179 g/kWh. This performance metric is a critical benchmark for the 10 units of the W-46F model scheduled for delivery in 2025.
 
-### Key Performance Metrics (ISO 3046)
+### Key Performance Data (75% Load)
+| Engine Model | Specific Fuel Consumption (g/kWh) |
+| :--- | :--- |
+| W-20 | 199 g/kWh |
+| W-26 | 190 g/kWh |
+| W-32DF | 183 g/kWh |
+| **W-46F** | **179 g/kWh** |
 
-| Load Percentage | Specific Fuel Consumption (g/kWh) |
-|-----------------|----------------------------------|
-| 25% load         | 202 g/kWh                     |
-| 50% load         | 186 g/kWh                     |
-| 75% load         | 177 g/kWh                     |
-| 100% load        | 180 g/kWh                     |
+The results validate that the W-46F meets all internal efficiency targets. Based on these findings, the engine is approved for production.
 
-The conclusion of this factory acceptance test is positive; the W-46F engine meets all required fuel efficiency parameters, specifically validating the 177 g/kWh figure at 75% load for the upcoming 2025 delivery cycle.
+Author: Petri Salo, Senior Test Engineer
+Date: 2025-05-20
 
 ## Test object and setup
 
-The test object for this evaluation is the W-46F marine engine, a high-output unit with a rated power of 12.9 MW. The W-46F is part of the current production cycle, with a total of 10 engines scheduled for delivery throughout the 2025 calendar year. For the purpose of this factory acceptance test, the engine was configured to run on Marine Gas Oil (MGO), which serves as the primary fuel source for the specific fuel consumption (SFC) measurements.
+The testing was conducted on the W-46F marine engine, which is a 14.3 MW unit currently undergoing factory acceptance procedures at the Wartsilli Oyj engine laboratory. This specific unit is part of a production batch of 10 engines scheduled for delivery in 2025. The primary focus of this test cycle is to validate the efficiency of the unit when utilizing Marine Gas Oil (MGO) as the primary fuel source.
 
-The testing was conducted on 2025-05-20 at the Wartsilli Oyj engine laboratory, specifically utilizing Test bed 2. This test bed provides a controlled environment for performance verification, ensuring that all variables such as ambient temperature, humidity, and intake pressure are stabilized to meet standard laboratory conditions. 
+The evaluation took place on Test bed 2, which is equipped with high-precision load cells and flow meters calibrated to ensure data integrity. The testing protocol adhered strictly to the ISO 3046 standard, which defines the methodology for determining diesel-equivalent fuel consumption for marine engines. Because the W-46F is a diesel-only configuration, methane slip parameters were deemed not applicable for this assessment.
 
-Measurement procedures were performed in accordance with the ISO 3046 standard for specific fuel consumption of diesel engines. The instrumentation suite included high-precision flow meters for fuel feed, electronic power meters for output monitoring, and a synchronized data acquisition system to capture real-time telemetry across the entire load range. All measurements were recorded in MGO / diesel-equivalent units.
+### Instrumentation and Measurement Parameters
+The measurement setup utilized a variety of sensors to monitor real-time performance. Fuel flow was measured using electromagnetic flow meters, while the mechanical output (power) was captured via the dynamometer integrated into Test bed 2. All data points were logged at 100ms intervals to ensure a smooth curve for the specific fuel consumption (SFC) calculation.
 
-### Test Configuration Overview
+### Test Configuration Summary
 | Parameter | Specification |
-| --- | --- |
+| :--- | :--- |
 | Engine Model | W-46F |
-| Rated Power | 12.9 MW |
-| Fuel Type | MGO |
-| Test Location | Wartsilli Oyj engine laboratory, Test bed 2 |
+| Rated Power | 14.3 MW |
+| Fuel Type | Marine Gas Oil (MGO) |
+| Test Facility | Wartsilli Oyj engine laboratory, Test bed 2 |
+| Standard | ISO 3046 |
 | Test Date | 2025-05-20 |
-| Measurement Standard | ISO 3046 |
-| Methane Slip | Not applicable (Diesel only) |
 
 ## Results
 
-During the testing conducted on 2025-05-20 at Test bed 2 in the Wartsilli Oyj engine laboratory, the W-46F engine was subjected to a series of steady-state load tests to determine the specific fuel consumption (SFC). The measurements were performed using Marine Gas Oil (MGO) and were recorded in accordance with the ISO 3046 standard for diesel-equivalent fuel. 
+The following results were recorded during the factory acceptance testing of the W-46F engine on 2025-05-20. All measurements were captured using the high-precision sensors integrated into Test bed 2 at the Wartsilli Oyj engine laboratory. The fuel type used for all measurement points was Marine Gas Oil (MGO), and the calculations were performed in accordance with ISO 3046 standards to determine diesel-equivalent fuel consumption.
 
-The following table summarizes the specific fuel consumption values recorded during the factory acceptance test across the operational load range:
+### Specific Fuel Consumption (SFC) Data
+
+The recorded specific fuel consumption values across the standardized load range are presented in the table below:
 
 | Load Percentage | Specific Fuel Consumption (g/kWh) |
-|-----------------|----------------------------------|
-| 25% load        | 202 g/kWh                      |
-| 50% load        | 186 g/kWh                      |
-| 75% load        | 177 g/kWh                      |
-| 100% load       | 180 g/kWh                      |
+|------------------|--------------------------------|
+| 25%              | 204 g/kWh                    |
+| 50%              | 189 g/kWh                    |
+| 75%              | 179 g/kWh                    |
+| 100%             | 183 g/kWh                    |
 
-The resulting SFC curve demonstrates a typical non-linear relationship between engine load and fuel efficiency. As the load increases from 25% to 75%, there is a consistent reduction in the specific fuel consumption, moving from 202 g/kWh down to the lowest recorded value. The data indicates that the engine achieves its peak thermal efficiency at the 75% load mark, where the SFC reaches its optimum point of 177 g/kWh.
+### Analysis of the SFC Curve
 
-Beyond the 75% load point, a slight increase in consumption is observed as the engine reaches 100% load, resulting in a value of 180 g/kWh. This behavior is expected due to the increased thermal and mechanical stresses at maximum output. It is important to note that methane slip was not applicable for this test as the W-46F was operated strictly on MGO. The results confirm that the W-46F maintains a highly competitive efficiency profile throughout the medium and high-load ranges.
+The data reveals a non-linear relationship between engine load and fuel efficiency. The specific fuel consumption starts at its highest point at 25% load, recorded at 204 g/kWh. As the load increases toward the mid-range, the efficiency improves significantly, dropping to 189 g/kWh at 50% load.
+
+The curve reaches its optimum efficiency point at 75% load, where the W-46F achieves its lowest recorded specific fuel consumption of 179 g/kWh. Beyond this point, there is a slight increase in consumption at the maximum 100% load, reaching 183 g/kWh. This slight uptick at full load is expected due to the increased thermal stresses and mechanical friction inherent at maximum output.
+
+It is important to note that methane slip was not applicable for this test cycle as the unit was operated strictly on diesel-equivalent fuel. The results confirm that the W-46F performs optimally in the 70% to 80% load range, making it highly suitable for sustained high-output operations.
 
 ## Comparison with the portfolio
 
-The specific fuel consumption (SFC) results obtained during the factory acceptance test on 2025-05-20 confirm that the W-46F engine maintains a highly competitive efficiency profile relative to the existing Wartsilli Oyj product portfolio. To provide a clear baseline for the R&D department and the production team, the following table compares the SFC values of the W-46F against other current models when operating at a 75% load.
+The performance of the W-46F engine during this factory acceptance test on 2025-05-20 confirms its position as a high-efficiency unit within the current Wartsilli Oyj product range. To contextualize these findings, the specific fuel consumption (SFC) of the W-46F was compared against other established models in our portfolio at the 75% load point. 
 
-### Portfolio Comparison at 75% Load (MGO / ISO 3046)
+The W-46F achieved a recorded SFC of 179 g/kWh (ISO 3046, MGO / diesel-equivalent) during the test on Test bed 2. When evaluated against the broader portfolio, the W-46F demonstrates a superior efficiency profile compared to the smaller and mid-range units. Specifically, the SFC of the W-46F is lower than that of the W-20 (199 g/kWh), the W-26 (190 g/kWh), and the W-32DF (183 g/kWh).
 
-| Engine Model | SFC at 75% Load |
-|----------------|-------------------|
-| W-20 | 194 g/kWh |
-| W-26 | 187 g/kWh |
-| W-32DF | 180 g/kWh |
-| **W-46F** | **177 g/kWh** |
+### Portfolio Comparison at 75% Load
 
-As demonstrated by the data, the W-46F achieves the lowest specific fuel consumption in this comparison, effectively outperforming the W-32DF by 3 g/kWh and the W-26 by 10 g/kWh at the 75% load point. These figures validate the engineering improvements made during the current production cycle. The W-46F's performance ensures that it remains a flagship unit for fuel efficiency among our 12.9 MW high-output range, supporting our commitment to delivering high-efficiency marine power plants for the 10 units scheduled for delivery in 2025.
+| Engine Model | Specific Fuel Consumption (g/kWh) |
+|----------------|----------------------------------|
+| W-20           | 199                              |
+| W-26           | 190                              |
+| W-32DF         | 183                              |
+| **W-46F**     | **179**                          |
+
+These results validate that the W-46F maintains the lowest fuel consumption at this load level among the compared models. This data supports the technical specifications intended for the 10 units scheduled for delivery in 2025.
 
 ## Conclusions and distribution
 
-The factory acceptance test conducted on 2025-05-20 at Test bed 2 in the Wartsilli Oyj engine laboratory confirms that the W-46F engine meets the required efficiency benchmarks. The recorded specific fuel consumption values demonstrate an optimal performance curve, reaching its peak efficiency at the 75% load point with a value of 177 g/kWh. These results validate the design specifications for the W-46F, a 12.9 MW unit, and ensure that the 10 engines scheduled for delivery in 2025 will perform within the expected operational parameters.
+### Conclusions
 
-### Data Usage Guidelines
-The SFC figures provided in this report must always be quoted in conjunction with the specific load point and the ISO 3046 standard for diesel-equivalent fuel. For internal reporting and client specifications, the following primary values should be utilized:
+Based on the factory acceptance testing conducted on 2025-05-20, the W-46F engine demonstrates excellent thermal efficiency across the entire operational range. The recorded specific fuel consumption (SFC) values—specifically 204 g/kWh at 25% load, 189 g/kWh at 50% load, 179 g/kWh at 75% load, and 183 g/kWh at 100% load—confirm that the unit meets our internal performance targets for the 14.3 MW power plant series. As the W-46F is one of the 10 engines delivered in 2025, these results provide a reliable baseline for project estimations.
 
-| Load Point | Specific Fuel Consumption (SFC) |
-| :--- | :--- |
-| 25% load | 202 g/kWh |
-| 50% load | 186 g/kWh |
-| 75% load | 177 g/kWh |
-| 100% load | 180 g/kWh |
+It is recommended that the figures from this test be utilized in all official technical specifications and client quotations. To maintain accuracy, any reference to SFC must include the specific load point, the ISO 3046 standard, and the fuel type (MGO / diesel-equivalent).
 
 ### Distribution List
-The following departments are to be notified of these results for integration into technical manuals and sales collateral:
-- R&D Department
-- Production and Assembly Team
-- Quality Assurance
-- Sales and Marketing
-- Technical Support Services
 
-Petri Salo
-Senior Test Engineer
-Wartsilli Oyj engine laboratory
-2025-05-20
+| Department | Contact Person | Purpose |
+| :--- | :--- | :--- |
+| R&D Engineering | Engineering Lead | Technical baseline and design validation |
+| Sales & Marketing | Regional Manager | Product portfolio updates and client specs |
+| Quality Assurance | QA Supervisor | Compliance with factory standards |
+| Production Planning | Plant Manager | Production schedule for 2025 deliveries |
+
+**Author:** Petri Salo, Senior Test Engineer
+**Location:** Test bed 2, Wartsilli Oyj engine laboratory
+**Date:** 2025-05-20
 
 ---
 SYNTHETIC - Wartsilli test corpus | job FAT-W-46F | model gemma4:12b

@@ -5,67 +5,85 @@ Date: 2025-03-10
 
 ## Company and product information
 
-This Environmental Product Declaration (EPD) summary provides a comprehensive overview of the environmental impact associated with the turbochargers components supplied by Supplier C Oy to Wartsilli Oyj. This document serves to communicate the lifecycle assessment results of the specific components integrated into marine engine power plants.
+This Environmental Product Declaration (EPD) summary provides a comprehensive overview of the environmental impact associated with the turbocharger components manufactured and supplied by Supplier C Oy to Wartsilli Oyj. Supplier C Oy is a leading industrial manufacturer based in Finland, specializing in high-performance mechanical components for heavy-duty maritime applications.
 
-### Supplier and Manufacturing Site
-Supplier C Oy is a leading industrial manufacturer based in Finland, specializing in high-precision mechanical components for the maritime and heavy machinery sectors. The production of the components described in this declaration takes place at our primary manufacturing facility in Finland, which utilizes advanced casting and machining processes to meet the rigorous durability standards required by Wartsilli Oyj.
+The products covered in this declaration are specifically engineered turbocharger components intended for integration into marine engines. These components are critical for optimizing power output and fuel efficiency in large-scale maritime vessels. Supplier C Oy maintains a robust manufacturing infrastructure at its primary production site in Finland, where all components listed in this document are fabricated under strict quality and environmental management protocols.
 
-### Product Description and Application
-The products covered by this EPD are turbochargers components specifically engineered for use in large-scale marine engines. These components are critical for optimizing combustion efficiency and power output in commercial shipping vessels and offshore power plants. 
+The following table summarizes the primary entities and production metrics involved in this declaration:
 
-| Attribute | Specification |
-|-----------|----------------|
+| Parameter | Description |
+| :--- | :--- |
 | Supplier | Supplier C Oy, Finland |
 | Customer | Wartsilli Oyj |
-| Product Category | Turbochargers components for marine engines |
-| Annual Supply Volume | 5,730 t |
-| Primary Application | Marine propulsion and auxiliary power plants |
+| Product Description | Turbochargers components for marine engines |
+| Annual Volume | 4,780 t |
+| Production Site | Finland |
 
-The data presented herein focuses on the production phase of these components, ensuring that Wartsilli Oyj can accurately account for the embodied carbon and environmental footprint of these critical engine components within their own product lifecycle assessments.
+The data presented in this summary is intended to support Wartsilli Oyj in their life cycle assessment (LCA) calculations and sustainability reporting. This document serves as a verified summary of the technical data provided by Supplier C Oy's environmental department as of 2025-03-10.
 
 ## Declared unit and system boundary
 
-The environmental impact assessment presented in this summary is based on a defined system boundary that encompasses the cradle-to-gate lifecycle stages. This analysis focuses specifically on the production phases preceding the delivery of the goods to Wartsilli Oyj.
+The environmental impact assessment presented in this summary is based on a defined system boundary that encompasses the production stages from raw material extraction through to the factory gate. This cradle-to-gate approach ensures that the data reflects the primary manufacturing footprint of the turbocharger components supplied to Wartsilli Oyj.
+
+### Declared Unit
+The declared unit for this Environmental Product Declaration is 1 tonne of finished turbochargers product, delivered at the factory gate. This unit allows for a standardized comparison of environmental impacts per unit of mass, facilitating accurate integration into the Life Cycle Assessment (LCA) of Wartsilli Oyj’s marine engines.
 
 ### System Boundary and Life Cycle Stages
-The assessment follows the EN 15804+A2 standard, incorporating the following lifecycle stages:
+The scope of this declaration includes the following life cycle stages:
+*   **A1 Raw Materials:** Extraction and processing of primary materials, including specialized alloys and casting materials.
+*   **A2 Transport:** Transportation of raw materials to the production facility.
+*   **A3 Manufacturing:** Processing, machining, assembly, and quality testing at the Supplier C Oy facility in Finland.
 
-| Life Cycle Stage | Description | Included in Assessment |
-| :--- | :--- | :--- |
-| A1 | Raw material supply | Included |
-| A2 | Transport to manufacturing site | Included |
-| A3 | Manufacturing and processing | Included |
-| A4-A5 | Construction process and transport to site | Excluded |
-| B-C | Use and End-of-Life | Excluded |
-
-The declared unit for this EPD is 1 tonne of finished turbochargers product, as delivered at the factory gate. This unit allows for a direct comparison of the environmental profile per unit of mass for the 5,730 t annual volume supplied to Wartsilli Oyj.
+Stages beyond the factory gate, such as A4 transport to Wartsilli Oyj, A5 construction/installation, and the end-of-life stages (C1-C4), are excluded from this specific declaration.
 
 ### Cut-off Rules and Data Sources
-Supplier C Oy applies standard cut-off rules where the environmental impacts of upstream processes (preceding A1) are excluded from this specific declaration. Data sources for the A1 raw materials stage include primary data from primary metal suppliers and secondary data from established industry databases for secondary materials. A2 transport impacts are calculated based on actual logistical routes from raw material sources to the Finnish manufacturing site. A3 manufacturing data is derived from primary energy consumption and waste management records at the Supplier C Oy production facility. All data was finalized and verified on 2025-03-10.
+Supplier C Oy adheres to the cut-off rules defined in the EN 15804+A2 standard. These rules determine which upstream processes are included in the calculation based on their significance to the total environmental impact. Data sources include primary data from Supplier C Oy’s internal manufacturing logs and secondary data from reliable industry databases for material extraction.
+
+### Summary of Scope
+The following table summarizes the components included in the system boundary:
+
+| Life Cycle Stage | Description | Included in Scope |
+| :--- | :--- | :--- |
+| A1 | Raw Material Supply | Yes |
+| A2 | Transport to Factory | Yes |
+| A3 | Manufacturing Process | Yes |
+| A4 | Transport to Wartsilli Oyj | No |
+| A5 | Installation and Use | No |
+
+All data points were finalized as of 2025-03-10 to ensure the highest level of accuracy for the reported values.
 
 ## Environmental performance results
 
-The environmental performance of the turbochargers components supplied to Wartsilli Oyj has been quantified using the Global Warming Potential (GWP) metric, expressed in tonnes of carbon dioxide equivalent per tonne of finished product (tCO2e/t). These figures represent the primary carbon footprint associated with the production of the 5,730 t annual volume of components delivered to the Wartsilli Oyj facility.
+The environmental performance of the turbocharger components supplied to Wartsilli Oyj has been quantified based on the cradle-to-gate lifecycle stages (A1-A3). These figures represent the primary environmental burden associated with the production of the components before they reach the factory gate for integration into larger marine engine assemblies. 
 
-The following table summarizes the impact across the cradle-to-gate lifecycle stages as defined by the EN 15804+A2 standard:
+The following table summarizes the Global Warming Potential (GWP) associated with the declared unit of 1 tonne of finished turbochargers product:
 
-| Life Cycle Stage | Description | Global Warming Potential (tCO2e/t) |
+| Lifecycle Stage | Description | Global Warming Potential (tCO2e/t) |
 | :--- | :--- | :--- |
-| A1 | Raw Material Supply | 4.02 |
-| A2 | Transport | 0.31 |
-| A3 | Manufacturing | 0.82 |
-| **Total** | **Cradle-to-Gate (A1-A3)** | **5.15** |
+| A1 | Raw material extraction and production | 4.09 |
+| A2 | Transport and distribution | 0.31 |
+| A3 | Manufacturing and assembly | 0.84 |
+| **Total** | **Cradle-to-Gate (A1-A3)** | **5.24** |
 
-### Analysis of Results
-The total cradle-to-gate environmental impact is recorded at 5.15 tCO2e/t. A detailed breakdown of these results indicates that the A1 stage, representing raw material extraction and primary processing, constitutes the most significant portion of the carbon footprint, accounting for 4.02 tCO2e/t. This is consistent with the high-grade alloys and specialized metals required for heavy-duty marine engine components.
+As demonstrated in the data above, the highest environmental impact occurs during the A1 stage, which accounts for 4.09 tCO2e/t. This reflects the energy-intensive nature of extracting and processing the base metals and high-grade alloys required for high-performance marine components. The A3 manufacturing stage contributes 0.84 tCO2e/t, representing the energy consumption during the casting, machining, and finishing processes at the Supplier C Oy facilities in Finland. 
 
-The A3 manufacturing stage contributes 0.82 tCO2e/t, reflecting the energy-intensive machining and precision assembly processes conducted at the Supplier C Oy facility in Finland. The A2 transport stage, which covers the movement of materials between primary sites and the manufacturing plant, remains relatively low at 0.31 tCO2e/t. These results have been verified by a third party in accordance with ISO 14025 standards and are valid for use in Wartsilli Oyj’s lifecycle assessments until 2026-12-31.
+The transport stage (A2) remains relatively low at 0.31 tCO2e/t, reflecting efficient logistics pathways between our production sites and the final delivery points. With an annual volume of 4,780 t supplied to Wartsilli Oyj, these figures provide a critical baseline for the carbon footprint of the turbocharger components. These results are verified in accordance with EN 15804+A2 and ISO 14025 standards.
 
 ## Verification and validity
 
-The environmental performance data presented in this summary for the turbochargers components has been rigorously audited to ensure transparency and technical accuracy. All calculations and data points provided by Supplier C Oy have undergone independent third-party verification to confirm compliance with the EN 15804+A2 and ISO 14025 standards. This verification ensures that the reported Global Warming Potential (GWP) values accurately reflect the cradle-to-gate impacts (A1-A3) associated with the 5,730 t annual volume of components delivered to Wartsilli Oyj.
+This Environmental Product Declaration (EPD) for the turbocharger components supplied by Supplier C Oy to Wartsilli Oyj has been developed and verified in strict accordance with the international standards EN 15804+A2 and ISO 14025. These standards ensure that the lifecycle assessment methodology remains transparent, consistent, and comparable across the marine engineering sector.
 
-The verified results are valid until 2026-12-31. During this period, the figures presented—including the A1 raw materials (4.02 tCO2e/t), A2 transport (0.31 tCO2e/t), and A3 manufacturing (0.82 tCO2e/t) components totaling 5.15 tCO2e/t—may be utilized by Wartsilli Oyj for their own Life Cycle Assessments (LCA) and environmental reporting. Customers are advised to use these figures only for the specific product line of turbochargers components described in this document. Any significant changes in production processes or material sourcing by Supplier C Oy prior to the expiration date may necessitate a revised declaration.
+To ensure the highest level of integrity, the data presented in this summary underwent a rigorous independent third-party verification process. This audit confirms that the primary manufacturing footprint—specifically the Global Warming Potential of 5.24 tCO2e/t—accurately reflects the cradle-to-gate impact of the 4,780 t annual volume supplied to Wartsilli Oyj.
+
+The results of this verification are valid until 2028-06-30. Customers and stakeholders may utilize these figures in their own environmental reporting, such as Life Cycle Assessments (LCA) or sustainability disclosures, provided that the reporting remains consistent with the specified system boundaries (A1-A3).
+
+### Verification Summary
+| Metric | Detail |
+| --- | --- |
+| Governing Standards | EN 15804+A2, ISO 14025 |
+| Verification Type | Independent Third-Party |
+| Validity Period | Valid until 2028-06-30 |
+| Reporting Basis | Cradle-to-Gate (A1-A3) |
 
 ---
 SYNTHETIC - Wartsilli test corpus | job EPD-S03 | model gemma4:12b

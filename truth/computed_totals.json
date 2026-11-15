@@ -1,393 +1,950 @@
 {
   "category_11_tco2e": {
     "v2_baseline": {
-      "W-20": 2316230,
-      "W-26": 6213536,
-      "W-32DF": 13161571,
-      "W-46F": 7009087,
-      "total": 28700424
+      "W-14": 602731,
+      "W-20": 2222854,
+      "W-26": 5733434,
+      "W-31": 5083480,
+      "W-32DF": 13740484,
+      "W-34DF": 10140026,
+      "W-38": 4115855,
+      "W-46F": 7865581,
+      "W-50DF": 9321662,
+      "W-25SG": 5349862,
+      "total": 64175969
     },
     "v2_transition": {
-      "W-20": 2316230,
-      "W-26": 6213536,
-      "W-32DF": 13203894,
-      "W-46F": 7009087,
-      "total": 28742747
+      "W-14": 602731,
+      "W-20": 2222854,
+      "W-26": 5733434,
+      "W-31": 5083480,
+      "W-32DF": 13771800,
+      "W-34DF": 10114917,
+      "W-38": 4115855,
+      "W-46F": 7865581,
+      "W-50DF": 9217023,
+      "W-25SG": 5349862,
+      "total": 64077537
     },
     "v3_baseline": {
-      "W-20": 2222081,
-      "W-26": 5896779,
-      "W-32DF": 13775674,
-      "W-46F": 7189959,
-      "total": 29084493
+      "W-14": 602731,
+      "W-20": 2130853,
+      "W-26": 5445131,
+      "W-31": 4845019,
+      "W-32DF": 14394374,
+      "W-34DF": 10640167,
+      "W-38": 3905913,
+      "W-46F": 8073363,
+      "W-50DF": 10042439,
+      "W-25SG": 6419835,
+      "total": 66499825
     },
     "v3_transition": {
-      "W-20": 2222081,
-      "W-26": 5896779,
-      "W-32DF": 13818161,
-      "W-46F": 7189959,
-      "total": 29126980
+      "W-14": 602731,
+      "W-20": 2130853,
+      "W-26": 5445131,
+      "W-31": 4845019,
+      "W-32DF": 14424720,
+      "W-34DF": 10612823,
+      "W-38": 3905913,
+      "W-46F": 8073363,
+      "W-50DF": 9928444,
+      "W-25SG": 6419835,
+      "total": 66388832
     }
   },
   "category_1_tco2e": {
     "by_supplier": [
       {
         "id": "S01",
-        "tco2e": 9860,
-        "data_type": "secondary"
+        "tco2e": 5960,
+        "data_type": "primary"
       },
       {
         "id": "S02",
-        "tco2e": 7426,
+        "tco2e": 5242,
         "data_type": "primary"
       },
       {
         "id": "S03",
-        "tco2e": 29510,
+        "tco2e": 25047,
         "data_type": "primary"
       },
       {
         "id": "S04",
-        "tco2e": 2468,
+        "tco2e": 3692,
         "data_type": "secondary"
       },
       {
         "id": "S05",
-        "tco2e": 14694,
+        "tco2e": 8232,
         "data_type": "primary"
       },
       {
         "id": "S06",
-        "tco2e": 9792,
-        "data_type": "secondary"
-      },
-      {
-        "id": "S07",
-        "tco2e": 5267,
+        "tco2e": 5421,
         "data_type": "primary"
       },
       {
+        "id": "S07",
+        "tco2e": 8976,
+        "data_type": "secondary"
+      },
+      {
         "id": "S08",
-        "tco2e": 2256,
+        "tco2e": 2232,
         "data_type": "secondary"
       },
       {
         "id": "S09",
-        "tco2e": 10360,
+        "tco2e": 14477,
         "data_type": "secondary"
       },
       {
         "id": "S10",
-        "tco2e": 4066,
-        "data_type": "primary"
+        "tco2e": 4116,
+        "data_type": "secondary"
       },
       {
         "id": "S11",
-        "tco2e": 22165,
+        "tco2e": 1820,
         "data_type": "secondary"
       },
       {
         "id": "S12",
-        "tco2e": 5582,
-        "data_type": "secondary"
+        "tco2e": 1166,
+        "data_type": "primary"
       },
       {
         "id": "S13",
-        "tco2e": 9050,
+        "tco2e": 6760,
         "data_type": "secondary"
       },
       {
         "id": "S14",
-        "tco2e": 1958,
-        "data_type": "primary"
+        "tco2e": 8860,
+        "data_type": "secondary"
       },
       {
         "id": "S15",
-        "tco2e": 5720,
+        "tco2e": 13195,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S16",
+        "tco2e": 1050,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S17",
+        "tco2e": 20150,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S18",
+        "tco2e": 5599,
+        "data_type": "primary"
+      },
+      {
+        "id": "S19",
+        "tco2e": 5918,
+        "data_type": "primary"
+      },
+      {
+        "id": "S20",
+        "tco2e": 1428,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S21",
+        "tco2e": 1802,
+        "data_type": "primary"
+      },
+      {
+        "id": "S22",
+        "tco2e": 4452,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S23",
+        "tco2e": 3444,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S24",
+        "tco2e": 8178,
+        "data_type": "primary"
+      },
+      {
+        "id": "S25",
+        "tco2e": 792,
+        "data_type": "primary"
+      },
+      {
+        "id": "S26",
+        "tco2e": 1080,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S27",
+        "tco2e": 34710,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S28",
+        "tco2e": 1138,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S29",
+        "tco2e": 8300,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S30",
+        "tco2e": 1973,
+        "data_type": "primary"
+      },
+      {
+        "id": "S31",
+        "tco2e": 6643,
+        "data_type": "primary"
+      },
+      {
+        "id": "S32",
+        "tco2e": 1860,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S33",
+        "tco2e": 16151,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S34",
+        "tco2e": 8022,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S35",
+        "tco2e": 1722,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S36",
+        "tco2e": 1430,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S37",
+        "tco2e": 2975,
+        "data_type": "primary"
+      },
+      {
+        "id": "S38",
+        "tco2e": 1420,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S39",
+        "tco2e": 32370,
+        "data_type": "secondary"
+      },
+      {
+        "id": "S40",
+        "tco2e": 5268,
         "data_type": "secondary"
       }
     ],
-    "total": 140174,
-    "primary_data_coverage_pct": 39.0
+    "total": 293070,
+    "primary_data_coverage_pct": 33.5
   },
   "per_engine": {
     "v2_baseline": {
-      "W-20": {
+      "W-14": {
         "container": {
-          "lifetime_tco2e": 105352,
-          "lifetime_fuel_t": 32861,
-          "annual_tco2e": 4214
+          "lifetime_tco2e": 63320,
+          "lifetime_fuel_t": 19750,
+          "annual_tco2e": 2533
         },
         "cruise": {
-          "lifetime_tco2e": 84131,
-          "lifetime_fuel_t": 26242,
-          "annual_tco2e": 3365
+          "lifetime_tco2e": 50228,
+          "lifetime_fuel_t": 15667,
+          "annual_tco2e": 2009
         },
         "power_plant": {
-          "lifetime_tco2e": 79858,
-          "lifetime_fuel_t": 24909,
-          "annual_tco2e": 3194
+          "lifetime_tco2e": 48013,
+          "lifetime_fuel_t": 14976,
+          "annual_tco2e": 1921
+        }
+      },
+      "W-20": {
+        "container": {
+          "lifetime_tco2e": 101191,
+          "lifetime_fuel_t": 31563,
+          "annual_tco2e": 4048
+        },
+        "cruise": {
+          "lifetime_tco2e": 80618,
+          "lifetime_fuel_t": 25146,
+          "annual_tco2e": 3225
+        },
+        "power_plant": {
+          "lifetime_tco2e": 77021,
+          "lifetime_fuel_t": 24024,
+          "annual_tco2e": 3081
         }
       },
       "W-26": {
         "container": {
-          "lifetime_tco2e": 272711,
-          "lifetime_fuel_t": 85063,
-          "annual_tco2e": 10908
+          "lifetime_tco2e": 251543,
+          "lifetime_fuel_t": 78460,
+          "annual_tco2e": 10062
         },
         "cruise": {
-          "lifetime_tco2e": 217457,
-          "lifetime_fuel_t": 67828,
-          "annual_tco2e": 8698
+          "lifetime_tco2e": 200942,
+          "lifetime_fuel_t": 62677,
+          "annual_tco2e": 8038
         },
         "power_plant": {
-          "lifetime_tco2e": 206897,
-          "lifetime_fuel_t": 64534,
-          "annual_tco2e": 8276
+          "lifetime_tco2e": 191452,
+          "lifetime_fuel_t": 59717,
+          "annual_tco2e": 7658
+        }
+      },
+      "W-31": {
+        "container": {
+          "lifetime_tco2e": 454592,
+          "lifetime_fuel_t": 141794,
+          "annual_tco2e": 18184
+        },
+        "cruise": {
+          "lifetime_tco2e": 361686,
+          "lifetime_fuel_t": 112815,
+          "annual_tco2e": 14467
+        },
+        "power_plant": {
+          "lifetime_tco2e": 345263,
+          "lifetime_fuel_t": 107693,
+          "annual_tco2e": 13811
         }
       },
       "W-32DF": {
         "container": {
-          "lifetime_tco2e": 516367,
-          "lifetime_fuel_t": 160348,
-          "annual_tco2e": 20655
+          "lifetime_tco2e": 538491,
+          "lifetime_fuel_t": 167416,
+          "annual_tco2e": 21540
         },
         "cruise": {
-          "lifetime_tco2e": 413260,
-          "lifetime_fuel_t": 128482,
-          "annual_tco2e": 16530
+          "lifetime_tco2e": 433397,
+          "lifetime_fuel_t": 134947,
+          "annual_tco2e": 17336
         },
         "power_plant": {
-          "lifetime_tco2e": 390984,
-          "lifetime_fuel_t": 121363,
-          "annual_tco2e": 15639
+          "lifetime_tco2e": 407366,
+          "lifetime_fuel_t": 126592,
+          "annual_tco2e": 16295
+        }
+      },
+      "W-34DF": {
+        "container": {
+          "lifetime_tco2e": 601159,
+          "lifetime_fuel_t": 188093,
+          "annual_tco2e": 24046
+        },
+        "cruise": {
+          "lifetime_tco2e": 480002,
+          "lifetime_fuel_t": 150322,
+          "annual_tco2e": 19200
+        },
+        "power_plant": {
+          "lifetime_tco2e": 456633,
+          "lifetime_fuel_t": 142848,
+          "annual_tco2e": 18265
+        }
+      },
+      "W-38": {
+        "container": {
+          "lifetime_tco2e": 541941,
+          "lifetime_fuel_t": 169040,
+          "annual_tco2e": 21678
+        },
+        "cruise": {
+          "lifetime_tco2e": 432105,
+          "lifetime_fuel_t": 134780,
+          "annual_tco2e": 17284
+        },
+        "power_plant": {
+          "lifetime_tco2e": 410291,
+          "lifetime_fuel_t": 127976,
+          "annual_tco2e": 16412
         }
       },
       "W-46F": {
         "container": {
-          "lifetime_tco2e": 776444,
-          "lifetime_fuel_t": 242185,
-          "annual_tco2e": 31058
+          "lifetime_tco2e": 871299,
+          "lifetime_fuel_t": 271772,
+          "annual_tco2e": 34852
         },
         "cruise": {
-          "lifetime_tco2e": 622346,
-          "lifetime_fuel_t": 194119,
-          "annual_tco2e": 24894
+          "lifetime_tco2e": 699722,
+          "lifetime_fuel_t": 218254,
+          "annual_tco2e": 27989
         },
         "power_plant": {
-          "lifetime_tco2e": 587606,
-          "lifetime_fuel_t": 183283,
-          "annual_tco2e": 23504
+          "lifetime_tco2e": 659446,
+          "lifetime_fuel_t": 205691,
+          "annual_tco2e": 26378
+        }
+      },
+      "W-50DF": {
+        "container": {
+          "lifetime_tco2e": 1091723,
+          "lifetime_fuel_t": 345681,
+          "annual_tco2e": 43669
+        },
+        "cruise": {
+          "lifetime_tco2e": 875443,
+          "lifetime_fuel_t": 277448,
+          "annual_tco2e": 35018
+        },
+        "power_plant": {
+          "lifetime_tco2e": 825795,
+          "lifetime_fuel_t": 261394,
+          "annual_tco2e": 33032
+        }
+      },
+      "W-25SG": {
+        "container": {
+          "lifetime_tco2e": 702782,
+          "lifetime_fuel_t": 212138,
+          "annual_tco2e": 28111
+        },
+        "cruise": {
+          "lifetime_tco2e": 559881,
+          "lifetime_fuel_t": 169478,
+          "annual_tco2e": 22395
+        },
+        "power_plant": {
+          "lifetime_tco2e": 534986,
+          "lifetime_fuel_t": 161459,
+          "annual_tco2e": 21399
         }
       }
     },
     "v2_transition": {
-      "W-20": {
+      "W-14": {
         "container": {
-          "lifetime_tco2e": 105352,
-          "lifetime_fuel_t": 32861,
-          "annual_tco2e": 4214
+          "lifetime_tco2e": 63320,
+          "lifetime_fuel_t": 19750,
+          "annual_tco2e": 2533
         },
         "cruise": {
-          "lifetime_tco2e": 84131,
-          "lifetime_fuel_t": 26242,
-          "annual_tco2e": 3365
+          "lifetime_tco2e": 50228,
+          "lifetime_fuel_t": 15667,
+          "annual_tco2e": 2009
         },
         "power_plant": {
-          "lifetime_tco2e": 79858,
-          "lifetime_fuel_t": 24909,
-          "annual_tco2e": 3194
+          "lifetime_tco2e": 48013,
+          "lifetime_fuel_t": 14976,
+          "annual_tco2e": 1921
+        }
+      },
+      "W-20": {
+        "container": {
+          "lifetime_tco2e": 101191,
+          "lifetime_fuel_t": 31563,
+          "annual_tco2e": 4048
+        },
+        "cruise": {
+          "lifetime_tco2e": 80618,
+          "lifetime_fuel_t": 25146,
+          "annual_tco2e": 3225
+        },
+        "power_plant": {
+          "lifetime_tco2e": 77021,
+          "lifetime_fuel_t": 24024,
+          "annual_tco2e": 3081
         }
       },
       "W-26": {
         "container": {
-          "lifetime_tco2e": 272711,
-          "lifetime_fuel_t": 85063,
-          "annual_tco2e": 10908
+          "lifetime_tco2e": 251543,
+          "lifetime_fuel_t": 78460,
+          "annual_tco2e": 10062
         },
         "cruise": {
-          "lifetime_tco2e": 217457,
-          "lifetime_fuel_t": 67828,
-          "annual_tco2e": 8698
+          "lifetime_tco2e": 200942,
+          "lifetime_fuel_t": 62677,
+          "annual_tco2e": 8038
         },
         "power_plant": {
-          "lifetime_tco2e": 206897,
-          "lifetime_fuel_t": 64534,
-          "annual_tco2e": 8276
+          "lifetime_tco2e": 191452,
+          "lifetime_fuel_t": 59717,
+          "annual_tco2e": 7658
+        }
+      },
+      "W-31": {
+        "container": {
+          "lifetime_tco2e": 454592,
+          "lifetime_fuel_t": 141794,
+          "annual_tco2e": 18184
+        },
+        "cruise": {
+          "lifetime_tco2e": 361686,
+          "lifetime_fuel_t": 112815,
+          "annual_tco2e": 14467
+        },
+        "power_plant": {
+          "lifetime_tco2e": 345263,
+          "lifetime_fuel_t": 107693,
+          "annual_tco2e": 13811
         }
       },
       "W-32DF": {
         "container": {
-          "lifetime_tco2e": 518087,
-          "lifetime_fuel_t": 160348,
-          "annual_tco2e": 20723
+          "lifetime_tco2e": 539807,
+          "lifetime_fuel_t": 167416,
+          "annual_tco2e": 21592
         },
         "cruise": {
-          "lifetime_tco2e": 414270,
-          "lifetime_fuel_t": 128482,
-          "annual_tco2e": 16571
+          "lifetime_tco2e": 433965,
+          "lifetime_fuel_t": 134947,
+          "annual_tco2e": 17359
         },
         "power_plant": {
-          "lifetime_tco2e": 392405,
-          "lifetime_fuel_t": 121363,
-          "annual_tco2e": 15696
+          "lifetime_tco2e": 408501,
+          "lifetime_fuel_t": 126592,
+          "annual_tco2e": 16340
+        }
+      },
+      "W-34DF": {
+        "container": {
+          "lifetime_tco2e": 599759,
+          "lifetime_fuel_t": 188093,
+          "annual_tco2e": 23990
+        },
+        "cruise": {
+          "lifetime_tco2e": 478555,
+          "lifetime_fuel_t": 150322,
+          "annual_tco2e": 19142
+        },
+        "power_plant": {
+          "lifetime_tco2e": 455629,
+          "lifetime_fuel_t": 142848,
+          "annual_tco2e": 18225
+        }
+      },
+      "W-38": {
+        "container": {
+          "lifetime_tco2e": 541941,
+          "lifetime_fuel_t": 169040,
+          "annual_tco2e": 21678
+        },
+        "cruise": {
+          "lifetime_tco2e": 432105,
+          "lifetime_fuel_t": 134780,
+          "annual_tco2e": 17284
+        },
+        "power_plant": {
+          "lifetime_tco2e": 410291,
+          "lifetime_fuel_t": 127976,
+          "annual_tco2e": 16412
         }
       },
       "W-46F": {
         "container": {
-          "lifetime_tco2e": 776444,
-          "lifetime_fuel_t": 242185,
-          "annual_tco2e": 31058
+          "lifetime_tco2e": 871299,
+          "lifetime_fuel_t": 271772,
+          "annual_tco2e": 34852
         },
         "cruise": {
-          "lifetime_tco2e": 622346,
-          "lifetime_fuel_t": 194119,
-          "annual_tco2e": 24894
+          "lifetime_tco2e": 699722,
+          "lifetime_fuel_t": 218254,
+          "annual_tco2e": 27989
         },
         "power_plant": {
-          "lifetime_tco2e": 587606,
-          "lifetime_fuel_t": 183283,
-          "annual_tco2e": 23504
+          "lifetime_tco2e": 659446,
+          "lifetime_fuel_t": 205691,
+          "annual_tco2e": 26378
+        }
+      },
+      "W-50DF": {
+        "container": {
+          "lifetime_tco2e": 1079325,
+          "lifetime_fuel_t": 345681,
+          "annual_tco2e": 43173
+        },
+        "cruise": {
+          "lifetime_tco2e": 864903,
+          "lifetime_fuel_t": 277448,
+          "annual_tco2e": 34596
+        },
+        "power_plant": {
+          "lifetime_tco2e": 816620,
+          "lifetime_fuel_t": 261394,
+          "annual_tco2e": 32665
+        }
+      },
+      "W-25SG": {
+        "container": {
+          "lifetime_tco2e": 702782,
+          "lifetime_fuel_t": 212138,
+          "annual_tco2e": 28111
+        },
+        "cruise": {
+          "lifetime_tco2e": 559881,
+          "lifetime_fuel_t": 169478,
+          "annual_tco2e": 22395
+        },
+        "power_plant": {
+          "lifetime_tco2e": 534986,
+          "lifetime_fuel_t": 161459,
+          "annual_tco2e": 21399
         }
       }
     },
     "v3_baseline": {
-      "W-20": {
+      "W-14": {
         "container": {
-          "lifetime_tco2e": 98627,
-          "lifetime_fuel_t": 30763,
-          "annual_tco2e": 3945
+          "lifetime_tco2e": 59079,
+          "lifetime_fuel_t": 18428,
+          "annual_tco2e": 2363
         },
         "cruise": {
-          "lifetime_tco2e": 84131,
-          "lifetime_fuel_t": 26242,
-          "annual_tco2e": 3365
+          "lifetime_tco2e": 50228,
+          "lifetime_fuel_t": 15667,
+          "annual_tco2e": 2009
         },
         "power_plant": {
-          "lifetime_tco2e": 95829,
-          "lifetime_fuel_t": 29891,
-          "annual_tco2e": 3194
+          "lifetime_tco2e": 57616,
+          "lifetime_fuel_t": 17971,
+          "annual_tco2e": 1921
+        }
+      },
+      "W-20": {
+        "container": {
+          "lifetime_tco2e": 94619,
+          "lifetime_fuel_t": 29513,
+          "annual_tco2e": 3785
+        },
+        "cruise": {
+          "lifetime_tco2e": 80618,
+          "lifetime_fuel_t": 25146,
+          "annual_tco2e": 3225
+        },
+        "power_plant": {
+          "lifetime_tco2e": 92425,
+          "lifetime_fuel_t": 28829,
+          "annual_tco2e": 3081
         }
       },
       "W-26": {
         "container": {
-          "lifetime_tco2e": 255113,
-          "lifetime_fuel_t": 79574,
-          "annual_tco2e": 10205
+          "lifetime_tco2e": 235527,
+          "lifetime_fuel_t": 73464,
+          "annual_tco2e": 9421
         },
         "cruise": {
-          "lifetime_tco2e": 217457,
-          "lifetime_fuel_t": 67828,
-          "annual_tco2e": 8698
+          "lifetime_tco2e": 200942,
+          "lifetime_fuel_t": 62677,
+          "annual_tco2e": 8038
         },
         "power_plant": {
-          "lifetime_tco2e": 248277,
-          "lifetime_fuel_t": 77441,
-          "annual_tco2e": 8276
+          "lifetime_tco2e": 229742,
+          "lifetime_fuel_t": 71660,
+          "annual_tco2e": 7658
+        }
+      },
+      "W-31": {
+        "container": {
+          "lifetime_tco2e": 424784,
+          "lifetime_fuel_t": 132497,
+          "annual_tco2e": 16991
+        },
+        "cruise": {
+          "lifetime_tco2e": 361686,
+          "lifetime_fuel_t": 112815,
+          "annual_tco2e": 14467
+        },
+        "power_plant": {
+          "lifetime_tco2e": 414316,
+          "lifetime_fuel_t": 129231,
+          "annual_tco2e": 13811
         }
       },
       "W-32DF": {
         "container": {
-          "lifetime_tco2e": 483941,
-          "lifetime_fuel_t": 150368,
-          "annual_tco2e": 19358
+          "lifetime_tco2e": 506112,
+          "lifetime_fuel_t": 157470,
+          "annual_tco2e": 20244
         },
         "cruise": {
-          "lifetime_tco2e": 413260,
-          "lifetime_fuel_t": 128482,
-          "annual_tco2e": 16530
+          "lifetime_tco2e": 433397,
+          "lifetime_fuel_t": 134947,
+          "annual_tco2e": 17336
         },
         "power_plant": {
-          "lifetime_tco2e": 469181,
-          "lifetime_fuel_t": 145636,
-          "annual_tco2e": 15639
+          "lifetime_tco2e": 488840,
+          "lifetime_fuel_t": 151910,
+          "annual_tco2e": 16295
+        }
+      },
+      "W-34DF": {
+        "container": {
+          "lifetime_tco2e": 562747,
+          "lifetime_fuel_t": 176155,
+          "annual_tco2e": 22510
+        },
+        "cruise": {
+          "lifetime_tco2e": 480002,
+          "lifetime_fuel_t": 150322,
+          "annual_tco2e": 19200
+        },
+        "power_plant": {
+          "lifetime_tco2e": 547959,
+          "lifetime_fuel_t": 171418,
+          "annual_tco2e": 18265
+        }
+      },
+      "W-38": {
+        "container": {
+          "lifetime_tco2e": 506950,
+          "lifetime_fuel_t": 158126,
+          "annual_tco2e": 20278
+        },
+        "cruise": {
+          "lifetime_tco2e": 432105,
+          "lifetime_fuel_t": 134780,
+          "annual_tco2e": 17284
+        },
+        "power_plant": {
+          "lifetime_tco2e": 492349,
+          "lifetime_fuel_t": 153571,
+          "annual_tco2e": 16412
         }
       },
       "W-46F": {
         "container": {
-          "lifetime_tco2e": 728242,
-          "lifetime_fuel_t": 227150,
-          "annual_tco2e": 29130
+          "lifetime_tco2e": 818004,
+          "lifetime_fuel_t": 255148,
+          "annual_tco2e": 32720
         },
         "cruise": {
-          "lifetime_tco2e": 622346,
-          "lifetime_fuel_t": 194119,
-          "annual_tco2e": 24894
+          "lifetime_tco2e": 699722,
+          "lifetime_fuel_t": 218254,
+          "annual_tco2e": 27989
         },
         "power_plant": {
-          "lifetime_tco2e": 705127,
-          "lifetime_fuel_t": 219940,
-          "annual_tco2e": 23504
+          "lifetime_tco2e": 791335,
+          "lifetime_fuel_t": 246829,
+          "annual_tco2e": 26378
+        }
+      },
+      "W-50DF": {
+        "container": {
+          "lifetime_tco2e": 1024179,
+          "lifetime_fuel_t": 324441,
+          "annual_tco2e": 40967
+        },
+        "cruise": {
+          "lifetime_tco2e": 875443,
+          "lifetime_fuel_t": 277448,
+          "annual_tco2e": 35018
+        },
+        "power_plant": {
+          "lifetime_tco2e": 990954,
+          "lifetime_fuel_t": 313672,
+          "annual_tco2e": 33032
+        }
+      },
+      "W-25SG": {
+        "container": {
+          "lifetime_tco2e": 657130,
+          "lifetime_fuel_t": 198639,
+          "annual_tco2e": 26285
+        },
+        "cruise": {
+          "lifetime_tco2e": 559881,
+          "lifetime_fuel_t": 169478,
+          "annual_tco2e": 22395
+        },
+        "power_plant": {
+          "lifetime_tco2e": 641983,
+          "lifetime_fuel_t": 193751,
+          "annual_tco2e": 21399
         }
       }
     },
     "v3_transition": {
-      "W-20": {
+      "W-14": {
         "container": {
-          "lifetime_tco2e": 98627,
-          "lifetime_fuel_t": 30763,
-          "annual_tco2e": 3945
+          "lifetime_tco2e": 59079,
+          "lifetime_fuel_t": 18428,
+          "annual_tco2e": 2363
         },
         "cruise": {
-          "lifetime_tco2e": 84131,
-          "lifetime_fuel_t": 26242,
-          "annual_tco2e": 3365
+          "lifetime_tco2e": 50228,
+          "lifetime_fuel_t": 15667,
+          "annual_tco2e": 2009
         },
         "power_plant": {
-          "lifetime_tco2e": 95829,
-          "lifetime_fuel_t": 29891,
-          "annual_tco2e": 3194
+          "lifetime_tco2e": 57616,
+          "lifetime_fuel_t": 17971,
+          "annual_tco2e": 1921
+        }
+      },
+      "W-20": {
+        "container": {
+          "lifetime_tco2e": 94619,
+          "lifetime_fuel_t": 29513,
+          "annual_tco2e": 3785
+        },
+        "cruise": {
+          "lifetime_tco2e": 80618,
+          "lifetime_fuel_t": 25146,
+          "annual_tco2e": 3225
+        },
+        "power_plant": {
+          "lifetime_tco2e": 92425,
+          "lifetime_fuel_t": 28829,
+          "annual_tco2e": 3081
         }
       },
       "W-26": {
         "container": {
-          "lifetime_tco2e": 255113,
-          "lifetime_fuel_t": 79574,
-          "annual_tco2e": 10205
+          "lifetime_tco2e": 235527,
+          "lifetime_fuel_t": 73464,
+          "annual_tco2e": 9421
         },
         "cruise": {
-          "lifetime_tco2e": 217457,
-          "lifetime_fuel_t": 67828,
-          "annual_tco2e": 8698
+          "lifetime_tco2e": 200942,
+          "lifetime_fuel_t": 62677,
+          "annual_tco2e": 8038
         },
         "power_plant": {
-          "lifetime_tco2e": 248277,
-          "lifetime_fuel_t": 77441,
-          "annual_tco2e": 8276
+          "lifetime_tco2e": 229742,
+          "lifetime_fuel_t": 71660,
+          "annual_tco2e": 7658
+        }
+      },
+      "W-31": {
+        "container": {
+          "lifetime_tco2e": 424784,
+          "lifetime_fuel_t": 132497,
+          "annual_tco2e": 16991
+        },
+        "cruise": {
+          "lifetime_tco2e": 361686,
+          "lifetime_fuel_t": 112815,
+          "annual_tco2e": 14467
+        },
+        "power_plant": {
+          "lifetime_tco2e": 414316,
+          "lifetime_fuel_t": 129231,
+          "annual_tco2e": 13811
         }
       },
       "W-32DF": {
         "container": {
-          "lifetime_tco2e": 485337,
-          "lifetime_fuel_t": 150368,
-          "annual_tco2e": 19413
+          "lifetime_tco2e": 507059,
+          "lifetime_fuel_t": 157470,
+          "annual_tco2e": 20282
         },
         "cruise": {
-          "lifetime_tco2e": 414270,
-          "lifetime_fuel_t": 128482,
-          "annual_tco2e": 16571
+          "lifetime_tco2e": 433965,
+          "lifetime_fuel_t": 134947,
+          "annual_tco2e": 17359
         },
         "power_plant": {
-          "lifetime_tco2e": 470886,
-          "lifetime_fuel_t": 145636,
-          "annual_tco2e": 15696
+          "lifetime_tco2e": 490201,
+          "lifetime_fuel_t": 151910,
+          "annual_tco2e": 16340
+        }
+      },
+      "W-34DF": {
+        "container": {
+          "lifetime_tco2e": 561242,
+          "lifetime_fuel_t": 176155,
+          "annual_tco2e": 22450
+        },
+        "cruise": {
+          "lifetime_tco2e": 478555,
+          "lifetime_fuel_t": 150322,
+          "annual_tco2e": 19142
+        },
+        "power_plant": {
+          "lifetime_tco2e": 546755,
+          "lifetime_fuel_t": 171418,
+          "annual_tco2e": 18225
+        }
+      },
+      "W-38": {
+        "container": {
+          "lifetime_tco2e": 506950,
+          "lifetime_fuel_t": 158126,
+          "annual_tco2e": 20278
+        },
+        "cruise": {
+          "lifetime_tco2e": 432105,
+          "lifetime_fuel_t": 134780,
+          "annual_tco2e": 17284
+        },
+        "power_plant": {
+          "lifetime_tco2e": 492349,
+          "lifetime_fuel_t": 153571,
+          "annual_tco2e": 16412
         }
       },
       "W-46F": {
         "container": {
-          "lifetime_tco2e": 728242,
-          "lifetime_fuel_t": 227150,
-          "annual_tco2e": 29130
+          "lifetime_tco2e": 818004,
+          "lifetime_fuel_t": 255148,
+          "annual_tco2e": 32720
         },
         "cruise": {
-          "lifetime_tco2e": 622346,
-          "lifetime_fuel_t": 194119,
-          "annual_tco2e": 24894
+          "lifetime_tco2e": 699722,
+          "lifetime_fuel_t": 218254,
+          "annual_tco2e": 27989
         },
         "power_plant": {
-          "lifetime_tco2e": 705127,
-          "lifetime_fuel_t": 219940,
-          "annual_tco2e": 23504
+          "lifetime_tco2e": 791335,
+          "lifetime_fuel_t": 246829,
+          "annual_tco2e": 26378
+        }
+      },
+      "W-50DF": {
+        "container": {
+          "lifetime_tco2e": 1012194,
+          "lifetime_fuel_t": 324441,
+          "annual_tco2e": 40488
+        },
+        "cruise": {
+          "lifetime_tco2e": 864903,
+          "lifetime_fuel_t": 277448,
+          "annual_tco2e": 34596
+        },
+        "power_plant": {
+          "lifetime_tco2e": 979944,
+          "lifetime_fuel_t": 313672,
+          "annual_tco2e": 32665
+        }
+      },
+      "W-25SG": {
+        "container": {
+          "lifetime_tco2e": 657130,
+          "lifetime_fuel_t": 198639,
+          "annual_tco2e": 26285
+        },
+        "cruise": {
+          "lifetime_tco2e": 559881,
+          "lifetime_fuel_t": 169478,
+          "annual_tco2e": 22395
+        },
+        "power_plant": {
+          "lifetime_tco2e": 641983,
+          "lifetime_fuel_t": 193751,
+          "annual_tco2e": 21399
         }
       }
     }
@@ -408,52 +965,391 @@
         "id": "F3",
         "scope1_tco2e": 2912,
         "scope2_location_tco2e": 5196
+      },
+      {
+        "id": "F4",
+        "scope1_tco2e": 849,
+        "scope2_location_tco2e": 878
+      },
+      {
+        "id": "F5",
+        "scope1_tco2e": 384,
+        "scope2_location_tco2e": 166
+      },
+      {
+        "id": "F6",
+        "scope1_tco2e": 162,
+        "scope2_location_tco2e": 512
       }
     ],
-    "scope1_total": 17199,
-    "scope2_total": 6824
+    "scope1_total": 18594,
+    "scope2_total": 8379
+  },
+  "quarters": {
+    "Q1": {
+      "report_date": "2025-04-15",
+      "method": "v2",
+      "units_ytd": {
+        "W-14": {
+          "container": 0,
+          "cruise": 3,
+          "power_plant": 0
+        },
+        "W-20": {
+          "container": 3,
+          "cruise": 2,
+          "power_plant": 0
+        },
+        "W-26": {
+          "container": 4,
+          "cruise": 1,
+          "power_plant": 0
+        },
+        "W-31": {
+          "container": 2,
+          "cruise": 1,
+          "power_plant": 0
+        },
+        "W-32DF": {
+          "container": 2,
+          "cruise": 2,
+          "power_plant": 3
+        },
+        "W-34DF": {
+          "container": 1,
+          "cruise": 1,
+          "power_plant": 2
+        },
+        "W-38": {
+          "container": 1,
+          "cruise": 0,
+          "power_plant": 0
+        },
+        "W-46F": {
+          "container": 1,
+          "cruise": 0,
+          "power_plant": 1
+        },
+        "W-50DF": {
+          "container": 1,
+          "cruise": 0,
+          "power_plant": 1
+        },
+        "W-25SG": {
+          "container": 0,
+          "cruise": 0,
+          "power_plant": 2
+        }
+      },
+      "units_ytd_total": 34,
+      "cat11_ytd_baseline": {
+        "W-14": 150683,
+        "W-20": 464809,
+        "W-26": 1207116,
+        "W-31": 1270870,
+        "W-32DF": 3165875,
+        "W-34DF": 1994426,
+        "W-38": 541941,
+        "W-46F": 1530745,
+        "W-50DF": 1917518,
+        "W-25SG": 1069972,
+        "total": 13313955
+      }
+    },
+    "Q2": {
+      "report_date": "2025-07-15",
+      "method": "v2",
+      "units_ytd": {
+        "W-14": {
+          "container": 0,
+          "cruise": 6,
+          "power_plant": 0
+        },
+        "W-20": {
+          "container": 6,
+          "cruise": 4,
+          "power_plant": 0
+        },
+        "W-26": {
+          "container": 8,
+          "cruise": 2,
+          "power_plant": 0
+        },
+        "W-31": {
+          "container": 4,
+          "cruise": 2,
+          "power_plant": 0
+        },
+        "W-32DF": {
+          "container": 4,
+          "cruise": 4,
+          "power_plant": 6
+        },
+        "W-34DF": {
+          "container": 2,
+          "cruise": 2,
+          "power_plant": 4
+        },
+        "W-38": {
+          "container": 2,
+          "cruise": 0,
+          "power_plant": 0
+        },
+        "W-46F": {
+          "container": 2,
+          "cruise": 0,
+          "power_plant": 2
+        },
+        "W-50DF": {
+          "container": 2,
+          "cruise": 0,
+          "power_plant": 2
+        },
+        "W-25SG": {
+          "container": 0,
+          "cruise": 0,
+          "power_plant": 4
+        }
+      },
+      "units_ytd_total": 68,
+      "cat11_ytd_baseline": {
+        "W-14": 301366,
+        "W-20": 929618,
+        "W-26": 2414231,
+        "W-31": 2541740,
+        "W-32DF": 6331751,
+        "W-34DF": 3988852,
+        "W-38": 1083881,
+        "W-46F": 3061491,
+        "W-50DF": 3835036,
+        "W-25SG": 2139945,
+        "total": 26627911
+      }
+    },
+    "Q3": {
+      "report_date": "2025-11-12",
+      "method": "v3",
+      "units_ytd": {
+        "W-14": {
+          "container": 0,
+          "cruise": 9,
+          "power_plant": 0
+        },
+        "W-20": {
+          "container": 10,
+          "cruise": 7,
+          "power_plant": 0
+        },
+        "W-26": {
+          "container": 13,
+          "cruise": 4,
+          "power_plant": 0
+        },
+        "W-31": {
+          "container": 6,
+          "cruise": 3,
+          "power_plant": 0
+        },
+        "W-32DF": {
+          "container": 7,
+          "cruise": 6,
+          "power_plant": 9
+        },
+        "W-34DF": {
+          "container": 4,
+          "cruise": 4,
+          "power_plant": 6
+        },
+        "W-38": {
+          "container": 4,
+          "cruise": 1,
+          "power_plant": 0
+        },
+        "W-46F": {
+          "container": 4,
+          "cruise": 0,
+          "power_plant": 3
+        },
+        "W-50DF": {
+          "container": 3,
+          "cruise": 0,
+          "power_plant": 4
+        },
+        "W-25SG": {
+          "container": 0,
+          "cruise": 0,
+          "power_plant": 7
+        }
+      },
+      "units_ytd_total": 114,
+      "cat11_ytd_baseline": {
+        "W-14": 452048,
+        "W-20": 1510521,
+        "W-26": 3865614,
+        "W-31": 3633765,
+        "W-32DF": 10542724,
+        "W-34DF": 7458751,
+        "W-38": 2459907,
+        "W-46F": 5646020,
+        "W-50DF": 7036352,
+        "W-25SG": 4493884,
+        "total": 47099586
+      }
+    },
+    "Q4": {
+      "report_date": "2026-01-20",
+      "method": "v3",
+      "units_ytd": {
+        "W-14": {
+          "container": 0,
+          "cruise": 12,
+          "power_plant": 0
+        },
+        "W-20": {
+          "container": 14,
+          "cruise": 10,
+          "power_plant": 0
+        },
+        "W-26": {
+          "container": 18,
+          "cruise": 6,
+          "power_plant": 0
+        },
+        "W-31": {
+          "container": 8,
+          "cruise": 4,
+          "power_plant": 0
+        },
+        "W-32DF": {
+          "container": 10,
+          "cruise": 8,
+          "power_plant": 12
+        },
+        "W-34DF": {
+          "container": 6,
+          "cruise": 6,
+          "power_plant": 8
+        },
+        "W-38": {
+          "container": 6,
+          "cruise": 2,
+          "power_plant": 0
+        },
+        "W-46F": {
+          "container": 6,
+          "cruise": 0,
+          "power_plant": 4
+        },
+        "W-50DF": {
+          "container": 4,
+          "cruise": 0,
+          "power_plant": 6
+        },
+        "W-25SG": {
+          "container": 0,
+          "cruise": 0,
+          "power_plant": 10
+        }
+      },
+      "units_ytd_total": 160,
+      "cat11_ytd_baseline": {
+        "W-14": 602731,
+        "W-20": 2130853,
+        "W-26": 5445131,
+        "W-31": 4845019,
+        "W-32DF": 14394374,
+        "W-34DF": 10640167,
+        "W-38": 3905913,
+        "W-46F": 8073363,
+        "W-50DF": 10042439,
+        "W-25SG": 6419835,
+        "total": 66499825
+      }
+    }
   },
   "fueleu_scope": {
     "V01": {
-      "voyages": 38,
-      "fuel_mgo_t": 6199.0,
-      "fuel_lng_t": 4956.6,
-      "in_scope_mgo_t": 4686.8,
-      "in_scope_lng_t": 3658.4,
-      "in_scope_share_pct": 74.8,
+      "voyages": 35,
+      "fuel_mgo_t": 6809.6,
+      "fuel_lng_t": 5488.6,
+      "in_scope_mgo_t": 5578.8,
+      "in_scope_lng_t": 4600.2,
+      "in_scope_share_pct": 82.8,
       "by_scope": {
-        "intra-EU": 19,
-        "EU-to-non-EU": 9,
-        "non-EU-to-EU": 9,
+        "intra-EU": 24,
+        "EU-to-non-EU": 5,
+        "non-EU-to-EU": 5,
         "non-EU": 1
       }
     },
     "V02": {
       "voyages": 38,
-      "fuel_mgo_t": 5499.1,
-      "fuel_lng_t": 4100.3,
-      "in_scope_mgo_t": 3868.9,
-      "in_scope_lng_t": 2918.9,
-      "in_scope_share_pct": 70.7,
+      "fuel_mgo_t": 6276.1,
+      "fuel_lng_t": 4688.1,
+      "in_scope_mgo_t": 5145.4,
+      "in_scope_lng_t": 3755.8,
+      "in_scope_share_pct": 81.2,
       "by_scope": {
-        "intra-EU": 18,
-        "EU-to-non-EU": 9,
-        "non-EU-to-EU": 9,
+        "intra-EU": 22,
+        "EU-to-non-EU": 7,
+        "non-EU-to-EU": 7,
         "non-EU": 2
       }
     },
     "V04": {
-      "voyages": 36,
-      "fuel_mgo_t": 6349.7,
-      "fuel_lng_t": 5163.0,
-      "in_scope_mgo_t": 5071.6,
-      "in_scope_lng_t": 4098.4,
-      "in_scope_share_pct": 79.7,
+      "voyages": 38,
+      "fuel_mgo_t": 7219.1,
+      "fuel_lng_t": 4805.5,
+      "in_scope_mgo_t": 6200.1,
+      "in_scope_lng_t": 4110.4,
+      "in_scope_share_pct": 85.7,
       "by_scope": {
-        "intra-EU": 20,
-        "EU-to-non-EU": 8,
-        "non-EU-to-EU": 8,
+        "intra-EU": 28,
+        "EU-to-non-EU": 5,
+        "non-EU-to-EU": 5,
         "non-EU": 0
+      }
+    },
+    "V09": {
+      "voyages": 32,
+      "fuel_mgo_t": 6443.1,
+      "fuel_lng_t": 5468.5,
+      "in_scope_mgo_t": 5510.1,
+      "in_scope_lng_t": 4862.2,
+      "in_scope_share_pct": 87.1,
+      "by_scope": {
+        "intra-EU": 24,
+        "EU-to-non-EU": 4,
+        "non-EU-to-EU": 4,
+        "non-EU": 0
+      }
+    },
+    "V10": {
+      "voyages": 36,
+      "fuel_mgo_t": 8336.0,
+      "fuel_lng_t": 5133.9,
+      "in_scope_mgo_t": 6410.1,
+      "in_scope_lng_t": 3759.1,
+      "in_scope_share_pct": 75.5,
+      "by_scope": {
+        "intra-EU": 18,
+        "EU-to-non-EU": 9,
+        "non-EU-to-EU": 8,
+        "non-EU": 1
+      }
+    },
+    "V13": {
+      "voyages": 35,
+      "fuel_mgo_t": 14984.1,
+      "fuel_lng_t": 10467.6,
+      "in_scope_mgo_t": 10472.5,
+      "in_scope_lng_t": 7315.8,
+      "in_scope_share_pct": 69.9,
+      "by_scope": {
+        "intra-EU": 21,
+        "EU-to-non-EU": 5,
+        "non-EU-to-EU": 5,
+        "non-EU": 4
       }
     }
   },

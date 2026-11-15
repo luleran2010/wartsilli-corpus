@@ -3,794 +3,1520 @@
   owner: NordShip AS
   voyages:
   - voyage: V01-001
-    departure: '2025-01-04'
-    from_port: Gdansk
-    to_port: Bremerhaven
-    eu_scope: intra-EU
-    fuel_mgo_t: 239.2
-    fuel_lng_t: 105.8
-  - voyage: V01-002
-    departure: '2025-01-18'
-    from_port: Bremerhaven
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 364.8
-    fuel_lng_t: 161.3
-  - voyage: V01-003
-    departure: '2025-02-01'
-    from_port: Antwerp
-    to_port: Helsinki
-    eu_scope: intra-EU
-    fuel_mgo_t: 121.4
-    fuel_lng_t: 94.0
-  - voyage: V01-004
-    departure: '2025-02-12'
-    from_port: Helsinki
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 181.4
-    fuel_lng_t: 140.4
-  - voyage: V01-005
-    departure: '2025-02-20'
-    from_port: Gothenburg
-    to_port: Bremerhaven
-    eu_scope: intra-EU
-    fuel_mgo_t: 196.1
-    fuel_lng_t: 151.7
-  - voyage: V01-006
-    departure: '2025-03-04'
-    from_port: Bremerhaven
-    to_port: Halifax
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 232.2
-    fuel_lng_t: 234.4
-  - voyage: V01-007
-    departure: '2025-03-17'
-    from_port: Halifax
-    to_port: Antwerp
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 208.2
-    fuel_lng_t: 210.1
-  - voyage: V01-008
-    departure: '2025-04-02'
-    from_port: Antwerp
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 122.5
-    fuel_lng_t: 110.6
-  - voyage: V01-009
-    departure: '2025-04-08'
-    from_port: Gothenburg
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 81.3
-    fuel_lng_t: 73.5
-  - voyage: V01-010
-    departure: '2025-04-15'
-    from_port: Felixstowe
-    to_port: Gdansk
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 83.6
-    fuel_lng_t: 75.5
-  - voyage: V01-011
-    departure: '2025-04-24'
-    from_port: Gdansk
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 151.4
-    fuel_lng_t: 136.7
-  - voyage: V01-012
-    departure: '2025-05-02'
-    from_port: Gothenburg
-    to_port: Gdansk
-    eu_scope: intra-EU
-    fuel_mgo_t: 92.1
-    fuel_lng_t: 107.9
-  - voyage: V01-013
-    departure: '2025-05-09'
-    from_port: Gdansk
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 82.7
-    fuel_lng_t: 96.8
-  - voyage: V01-014
-    departure: '2025-05-17'
-    from_port: Felixstowe
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 138.5
-    fuel_lng_t: 162.2
-  - voyage: V01-015
-    departure: '2025-05-25'
-    from_port: Bremerhaven
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 84.5
-    fuel_lng_t: 98.8
-  - voyage: V01-016
-    departure: '2025-06-03'
-    from_port: Gothenburg
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 133.6
-    fuel_lng_t: 64.1
-  - voyage: V01-017
-    departure: '2025-06-11'
-    from_port: Antwerp
-    to_port: Gdansk
-    eu_scope: intra-EU
-    fuel_mgo_t: 128.1
-    fuel_lng_t: 61.4
-  - voyage: V01-018
-    departure: '2025-06-18'
-    from_port: Gdansk
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 153.7
-    fuel_lng_t: 73.7
-  - voyage: V01-019
-    departure: '2025-06-22'
-    from_port: Felixstowe
-    to_port: Gothenburg
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 160.9
-    fuel_lng_t: 77.2
-  - voyage: V01-020
-    departure: '2025-07-01'
-    from_port: Gothenburg
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 110.9
-    fuel_lng_t: 111.7
-  - voyage: V01-021
-    departure: '2025-07-08'
-    from_port: Felixstowe
-    to_port: Le Havre
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 131.3
-    fuel_lng_t: 132.2
-  - voyage: V01-022
-    departure: '2025-07-16'
-    from_port: Le Havre
-    to_port: Gdansk
-    eu_scope: intra-EU
-    fuel_mgo_t: 168.4
-    fuel_lng_t: 169.6
-  - voyage: V01-023
-    departure: '2025-07-23'
-    from_port: Gdansk
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 141.2
-    fuel_lng_t: 142.2
-  - voyage: V01-024
-    departure: '2025-08-01'
-    from_port: Felixstowe
-    to_port: Helsinki
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 115.2
-    fuel_lng_t: 137.1
-  - voyage: V01-025
-    departure: '2025-08-09'
-    from_port: Helsinki
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 128.0
-    fuel_lng_t: 152.3
-  - voyage: V01-026
-    departure: '2025-08-16'
-    from_port: Antwerp
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 124.9
-    fuel_lng_t: 148.5
-  - voyage: V01-027
-    departure: '2025-08-24'
-    from_port: Southampton
-    to_port: Halifax
-    eu_scope: non-EU
-    fuel_mgo_t: 114.1
-    fuel_lng_t: 135.7
-  - voyage: V01-028
-    departure: '2025-09-03'
-    from_port: Halifax
-    to_port: Helsinki
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 159.3
-    fuel_lng_t: 164.0
-  - voyage: V01-029
-    departure: '2025-09-12'
-    from_port: Helsinki
-    to_port: Bremerhaven
-    eu_scope: intra-EU
-    fuel_mgo_t: 121.3
-    fuel_lng_t: 124.9
-  - voyage: V01-030
-    departure: '2025-09-22'
-    from_port: Bremerhaven
-    to_port: Gdansk
-    eu_scope: intra-EU
-    fuel_mgo_t: 179.7
-    fuel_lng_t: 185.1
-  - voyage: V01-031
-    departure: '2025-10-03'
-    from_port: Gdansk
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 336.3
-    fuel_lng_t: 268.9
-  - voyage: V01-032
-    departure: '2025-10-16'
-    from_port: Hamburg
-    to_port: Le Havre
-    eu_scope: intra-EU
-    fuel_mgo_t: 256.8
-    fuel_lng_t: 205.3
-  - voyage: V01-033
-    departure: '2025-11-03'
-    from_port: Le Havre
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 161.4
-    fuel_lng_t: 89.6
-  - voyage: V01-034
-    departure: '2025-11-10'
-    from_port: Felixstowe
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 174.8
-    fuel_lng_t: 97.1
-  - voyage: V01-035
-    departure: '2025-11-16'
-    from_port: Bremerhaven
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 157.1
-    fuel_lng_t: 87.2
-  - voyage: V01-036
-    departure: '2025-11-25'
-    from_port: Antwerp
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 125.9
-    fuel_lng_t: 69.9
-  - voyage: V01-037
-    departure: '2025-12-03'
-    from_port: Gothenburg
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 233.0
-    fuel_lng_t: 130.0
-  - voyage: V01-038
-    departure: '2025-12-18'
-    from_port: Southampton
-    to_port: Antwerp
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 303.2
-    fuel_lng_t: 169.2
-- vessel: V02
-  name: Baltic Swift
-  owner: NordShip AS
-  voyages:
-  - voyage: V02-001
-    departure: '2025-01-02'
-    from_port: Helsinki
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 132.2
-    fuel_lng_t: 112.1
-  - voyage: V02-002
-    departure: '2025-01-16'
-    from_port: Felixstowe
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 237.9
-    fuel_lng_t: 201.8
-  - voyage: V02-003
-    departure: '2025-02-01'
-    from_port: Bremerhaven
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 236.3
-    fuel_lng_t: 128.6
-  - voyage: V02-004
-    departure: '2025-02-16'
-    from_port: Hamburg
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 262.9
-    fuel_lng_t: 143.0
-  - voyage: V02-005
-    departure: '2025-03-01'
-    from_port: Southampton
-    to_port: Gdansk
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 111.6
-    fuel_lng_t: 95.8
-  - voyage: V02-006
-    departure: '2025-03-09'
-    from_port: Gdansk
-    to_port: Rotterdam
-    eu_scope: intra-EU
-    fuel_mgo_t: 102.2
-    fuel_lng_t: 87.8
-  - voyage: V02-007
-    departure: '2025-03-18'
-    from_port: Rotterdam
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 113.2
-    fuel_lng_t: 97.2
-  - voyage: V02-008
-    departure: '2025-03-25'
-    from_port: Gothenburg
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 108.8
-    fuel_lng_t: 93.5
-  - voyage: V02-009
-    departure: '2025-04-01'
-    from_port: Antwerp
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 152.1
-    fuel_lng_t: 141.7
-  - voyage: V02-010
-    departure: '2025-04-11'
-    from_port: Felixstowe
-    to_port: Halifax
-    eu_scope: non-EU
-    fuel_mgo_t: 130.4
-    fuel_lng_t: 121.5
-  - voyage: V02-011
-    departure: '2025-04-22'
-    from_port: Halifax
-    to_port: Hamburg
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 138.4
-    fuel_lng_t: 128.9
-  - voyage: V02-012
-    departure: '2025-05-01'
-    from_port: Hamburg
-    to_port: Gdansk
-    eu_scope: intra-EU
-    fuel_mgo_t: 183.4
-    fuel_lng_t: 221.7
-  - voyage: V02-013
-    departure: '2025-05-18'
-    from_port: Gdansk
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 139.7
-    fuel_lng_t: 169.0
-  - voyage: V02-014
-    departure: '2025-06-03'
-    from_port: Hamburg
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 121.8
-    fuel_lng_t: 108.5
-  - voyage: V02-015
-    departure: '2025-06-10'
-    from_port: Southampton
-    to_port: Rotterdam
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 125.5
-    fuel_lng_t: 111.9
-  - voyage: V02-016
-    departure: '2025-06-21'
-    from_port: Rotterdam
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 216.2
-    fuel_lng_t: 192.6
-  - voyage: V02-017
-    departure: '2025-07-03'
-    from_port: Southampton
-    to_port: Le Havre
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 160.6
-    fuel_lng_t: 89.3
-  - voyage: V02-018
-    departure: '2025-07-08'
-    from_port: Le Havre
-    to_port: Rotterdam
-    eu_scope: intra-EU
-    fuel_mgo_t: 156.8
-    fuel_lng_t: 87.1
-  - voyage: V02-019
-    departure: '2025-07-18'
-    from_port: Rotterdam
-    to_port: Bremerhaven
-    eu_scope: intra-EU
-    fuel_mgo_t: 146.5
-    fuel_lng_t: 81.4
-  - voyage: V02-020
-    departure: '2025-07-24'
-    from_port: Bremerhaven
-    to_port: Helsinki
-    eu_scope: intra-EU
-    fuel_mgo_t: 160.3
-    fuel_lng_t: 89.1
-  - voyage: V02-021
-    departure: '2025-08-01'
-    from_port: Helsinki
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 118.4
-    fuel_lng_t: 68.6
-  - voyage: V02-022
-    departure: '2025-08-08'
-    from_port: Hamburg
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 104.4
-    fuel_lng_t: 60.5
-  - voyage: V02-023
-    departure: '2025-08-15'
-    from_port: Antwerp
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 100.3
-    fuel_lng_t: 58.1
-  - voyage: V02-024
-    departure: '2025-08-23'
-    from_port: Southampton
-    to_port: Helsinki
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 100.1
-    fuel_lng_t: 58.1
-  - voyage: V02-025
-    departure: '2025-09-03'
-    from_port: Helsinki
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 145.4
-    fuel_lng_t: 156.9
-  - voyage: V02-026
-    departure: '2025-09-11'
-    from_port: Gothenburg
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 109.4
-    fuel_lng_t: 118.1
-  - voyage: V02-027
-    departure: '2025-09-21'
-    from_port: Antwerp
-    to_port: Helsinki
-    eu_scope: intra-EU
-    fuel_mgo_t: 127.7
-    fuel_lng_t: 137.8
-  - voyage: V02-028
-    departure: '2025-10-01'
-    from_port: Helsinki
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 91.8
-    fuel_lng_t: 60.9
-  - voyage: V02-029
-    departure: '2025-10-11'
-    from_port: Hamburg
-    to_port: Halifax
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 146.5
-    fuel_lng_t: 97.2
-  - voyage: V02-030
-    departure: '2025-10-18'
-    from_port: Halifax
-    to_port: Gothenburg
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 86.3
-    fuel_lng_t: 57.3
-  - voyage: V02-031
-    departure: '2025-10-23'
-    from_port: Gothenburg
-    to_port: Helsinki
-    eu_scope: intra-EU
-    fuel_mgo_t: 151.4
-    fuel_lng_t: 100.5
-  - voyage: V02-032
-    departure: '2025-11-04'
-    from_port: Helsinki
-    to_port: Felixstowe
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 122.1
-    fuel_lng_t: 70.5
-  - voyage: V02-033
-    departure: '2025-11-11'
-    from_port: Felixstowe
-    to_port: Gdansk
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 160.6
-    fuel_lng_t: 92.8
-  - voyage: V02-034
-    departure: '2025-11-17'
-    from_port: Gdansk
-    to_port: Le Havre
-    eu_scope: intra-EU
-    fuel_mgo_t: 140.1
-    fuel_lng_t: 81.0
-  - voyage: V02-035
-    departure: '2025-11-22'
-    from_port: Le Havre
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 175.8
-    fuel_lng_t: 101.6
-  - voyage: V02-036
-    departure: '2025-12-03'
-    from_port: Hamburg
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 170.8
-    fuel_lng_t: 98.5
-  - voyage: V02-037
-    departure: '2025-12-10'
-    from_port: Southampton
-    to_port: Halifax
-    eu_scope: non-EU
-    fuel_mgo_t: 142.5
-    fuel_lng_t: 82.2
-  - voyage: V02-038
-    departure: '2025-12-22'
-    from_port: Halifax
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 168.7
-    fuel_lng_t: 97.2
-- vessel: V04
-  name: Kvarken Star
-  owner: NordShip AS
-  voyages:
-  - voyage: V04-001
     departure: '2025-01-03'
-    from_port: Hamburg
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 146.7
-    fuel_lng_t: 103.4
-  - voyage: V04-002
-    departure: '2025-01-13'
     from_port: Antwerp
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 142.0
+    fuel_lng_t: 125.5
+  - voyage: V01-002
+    departure: '2025-01-11'
+    from_port: Bremerhaven
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 228.7
+    fuel_lng_t: 202.2
+  - voyage: V01-003
+    departure: '2025-01-18'
+    from_port: Hamburg
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 132.4
+    fuel_lng_t: 117.1
+  - voyage: V01-004
+    departure: '2025-01-24'
+    from_port: Rotterdam
     to_port: Helsinki
     eu_scope: intra-EU
-    fuel_mgo_t: 175.7
-    fuel_lng_t: 123.9
-  - voyage: V04-003
-    departure: '2025-01-21'
+    fuel_mgo_t: 149.4
+    fuel_lng_t: 132.1
+  - voyage: V01-005
+    departure: '2025-02-02'
     from_port: Helsinki
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 162.2
-    fuel_lng_t: 114.3
-  - voyage: V04-004
-    departure: '2025-02-04'
-    from_port: Southampton
     to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 196.5
-    fuel_lng_t: 113.4
-  - voyage: V04-005
+    eu_scope: intra-EU
+    fuel_mgo_t: 214.3
+    fuel_lng_t: 164.8
+  - voyage: V01-006
     departure: '2025-02-10'
     from_port: Bremerhaven
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 247.8
-    fuel_lng_t: 143.0
-  - voyage: V04-006
-    departure: '2025-02-16'
-    from_port: Southampton
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 194.5
-    fuel_lng_t: 112.2
-  - voyage: V04-007
-    departure: '2025-02-22'
-    from_port: Bremerhaven
     to_port: Hamburg
     eu_scope: intra-EU
-    fuel_mgo_t: 117.6
-    fuel_lng_t: 67.8
-  - voyage: V04-008
-    departure: '2025-03-03'
+    fuel_mgo_t: 226.5
+    fuel_lng_t: 174.2
+  - voyage: V01-007
+    departure: '2025-02-22'
     from_port: Hamburg
-    to_port: Gothenburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 180.1
-    fuel_lng_t: 201.6
-  - voyage: V04-009
-    departure: '2025-03-11'
-    from_port: Gothenburg
     to_port: Halifax
     eu_scope: EU-to-non-EU
-    fuel_mgo_t: 158.2
-    fuel_lng_t: 177.1
-  - voyage: V04-010
-    departure: '2025-03-20'
+    fuel_mgo_t: 218.0
+    fuel_lng_t: 167.7
+  - voyage: V01-008
+    departure: '2025-03-03'
     from_port: Halifax
     to_port: Rotterdam
     eu_scope: non-EU-to-EU
-    fuel_mgo_t: 95.8
-    fuel_lng_t: 107.2
-  - voyage: V04-011
-    departure: '2025-04-03'
+    fuel_mgo_t: 207.7
+    fuel_lng_t: 235.3
+  - voyage: V01-009
+    departure: '2025-03-15'
     from_port: Rotterdam
-    to_port: Southampton
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 126.6
-    fuel_lng_t: 107.7
-  - voyage: V04-012
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 302.2
+    fuel_lng_t: 342.3
+  - voyage: V01-010
+    departure: '2025-04-01'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 116.1
+    fuel_lng_t: 121.4
+  - voyage: V01-011
     departure: '2025-04-08'
-    from_port: Southampton
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 125.8
-    fuel_lng_t: 107.1
-  - voyage: V04-013
-    departure: '2025-04-17'
-    from_port: Bremerhaven
+    from_port: Antwerp
     to_port: Gdansk
     eu_scope: intra-EU
-    fuel_mgo_t: 188.7
-    fuel_lng_t: 160.6
-  - voyage: V04-014
-    departure: '2025-04-25'
+    fuel_mgo_t: 104.4
+    fuel_lng_t: 109.2
+  - voyage: V01-012
+    departure: '2025-04-15'
     from_port: Gdansk
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 141.1
+    fuel_lng_t: 147.5
+  - voyage: V01-013
+    departure: '2025-04-25'
+    from_port: Helsinki
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 141.7
+    fuel_lng_t: 148.2
+  - voyage: V01-014
+    departure: '2025-05-04'
+    from_port: Gdansk
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 245.2
+    fuel_lng_t: 122.1
+  - voyage: V01-015
+    departure: '2025-05-09'
+    from_port: Le Havre
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 137.8
+    fuel_lng_t: 68.6
+  - voyage: V01-016
+    departure: '2025-05-17'
+    from_port: Antwerp
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 135.6
+    fuel_lng_t: 67.5
+  - voyage: V01-017
+    departure: '2025-05-22'
+    from_port: Hamburg
     to_port: Felixstowe
     eu_scope: EU-to-non-EU
-    fuel_mgo_t: 132.6
-    fuel_lng_t: 112.8
-  - voyage: V04-015
-    departure: '2025-05-02'
+    fuel_mgo_t: 121.6
+    fuel_lng_t: 60.7
+  - voyage: V01-018
+    departure: '2025-06-04'
     from_port: Felixstowe
     to_port: Rotterdam
     eu_scope: non-EU-to-EU
-    fuel_mgo_t: 94.6
-    fuel_lng_t: 91.1
-  - voyage: V04-016
-    departure: '2025-05-10'
+    fuel_mgo_t: 258.2
+    fuel_lng_t: 251.4
+  - voyage: V01-019
+    departure: '2025-06-15'
     from_port: Rotterdam
-    to_port: Hamburg
+    to_port: Gothenburg
     eu_scope: intra-EU
-    fuel_mgo_t: 109.6
-    fuel_lng_t: 105.6
-  - voyage: V04-017
-    departure: '2025-05-18'
-    from_port: Hamburg
+    fuel_mgo_t: 321.6
+    fuel_lng_t: 313.3
+  - voyage: V01-020
+    departure: '2025-07-04'
+    from_port: Gothenburg
     to_port: Rotterdam
     eu_scope: intra-EU
-    fuel_mgo_t: 184.6
-    fuel_lng_t: 177.8
-  - voyage: V04-018
-    departure: '2025-05-22'
+    fuel_mgo_t: 189.6
+    fuel_lng_t: 186.8
+  - voyage: V01-021
+    departure: '2025-07-13'
     from_port: Rotterdam
     to_port: Antwerp
     eu_scope: intra-EU
-    fuel_mgo_t: 96.0
-    fuel_lng_t: 92.4
-  - voyage: V04-019
-    departure: '2025-06-01'
+    fuel_mgo_t: 118.1
+    fuel_lng_t: 116.4
+  - voyage: V01-022
+    departure: '2025-07-19'
     from_port: Antwerp
-    to_port: Le Havre
+    to_port: Gdansk
     eu_scope: intra-EU
-    fuel_mgo_t: 265.6
-    fuel_lng_t: 202.5
-  - voyage: V04-020
-    departure: '2025-06-16'
-    from_port: Le Havre
-    to_port: Antwerp
-    eu_scope: intra-EU
-    fuel_mgo_t: 315.9
-    fuel_lng_t: 240.8
-  - voyage: V04-021
-    departure: '2025-07-04'
-    from_port: Antwerp
-    to_port: Le Havre
-    eu_scope: intra-EU
-    fuel_mgo_t: 144.4
-    fuel_lng_t: 63.4
-  - voyage: V04-022
-    departure: '2025-07-09'
-    from_port: Le Havre
+    fuel_mgo_t: 135.4
+    fuel_lng_t: 133.4
+  - voyage: V01-023
+    departure: '2025-08-02'
+    from_port: Gdansk
     to_port: Bremerhaven
     eu_scope: intra-EU
-    fuel_mgo_t: 84.6
-    fuel_lng_t: 37.1
-  - voyage: V04-023
-    departure: '2025-07-16'
+    fuel_mgo_t: 181.8
+    fuel_lng_t: 181.1
+  - voyage: V01-024
+    departure: '2025-08-15'
     from_port: Bremerhaven
-    to_port: Hamburg
+    to_port: Rotterdam
     eu_scope: intra-EU
-    fuel_mgo_t: 160.4
-    fuel_lng_t: 70.3
-  - voyage: V04-024
-    departure: '2025-07-24'
-    from_port: Hamburg
+    fuel_mgo_t: 239.4
+    fuel_lng_t: 238.5
+  - voyage: V01-025
+    departure: '2025-09-02'
+    from_port: Rotterdam
     to_port: Halifax
     eu_scope: EU-to-non-EU
-    fuel_mgo_t: 147.7
-    fuel_lng_t: 64.8
-  - voyage: V04-025
-    departure: '2025-08-02'
+    fuel_mgo_t: 247.8
+    fuel_lng_t: 107.5
+  - voyage: V01-026
+    departure: '2025-09-16'
     from_port: Halifax
+    to_port: Southampton
+    eu_scope: non-EU
+    fuel_mgo_t: 300.2
+    fuel_lng_t: 130.1
+  - voyage: V01-027
+    departure: '2025-10-02'
+    from_port: Southampton
+    to_port: Hamburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 317.3
+    fuel_lng_t: 238.5
+  - voyage: V01-028
+    departure: '2025-10-18'
+    from_port: Hamburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 388.0
+    fuel_lng_t: 291.5
+  - voyage: V01-029
+    departure: '2025-11-02'
+    from_port: Helsinki
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 155.1
+    fuel_lng_t: 143.9
+  - voyage: V01-030
+    departure: '2025-11-09'
+    from_port: Halifax
+    to_port: Hamburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 124.8
+    fuel_lng_t: 115.8
+  - voyage: V01-031
+    departure: '2025-11-17'
+    from_port: Hamburg
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 120.8
+    fuel_lng_t: 112.1
+  - voyage: V01-032
+    departure: '2025-11-22'
+    from_port: Southampton
     to_port: Gothenburg
     eu_scope: non-EU-to-EU
-    fuel_mgo_t: 172.4
-    fuel_lng_t: 177.9
-  - voyage: V04-026
-    departure: '2025-08-12'
+    fuel_mgo_t: 90.0
+    fuel_lng_t: 83.7
+  - voyage: V01-033
+    departure: '2025-12-04'
     from_port: Gothenburg
-    to_port: Hamburg
-    eu_scope: intra-EU
-    fuel_mgo_t: 255.4
-    fuel_lng_t: 263.6
-  - voyage: V04-027
-    departure: '2025-08-19'
-    from_port: Hamburg
-    to_port: Halifax
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 155.7
-    fuel_lng_t: 160.8
-  - voyage: V04-028
-    departure: '2025-09-02'
-    from_port: Halifax
-    to_port: Bremerhaven
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 212.7
-    fuel_lng_t: 230.0
-  - voyage: V04-029
-    departure: '2025-09-18'
-    from_port: Bremerhaven
-    to_port: Halifax
-    eu_scope: EU-to-non-EU
-    fuel_mgo_t: 190.2
-    fuel_lng_t: 205.6
-  - voyage: V04-030
-    departure: '2025-10-03'
-    from_port: Halifax
-    to_port: Hamburg
-    eu_scope: non-EU-to-EU
-    fuel_mgo_t: 143.0
-    fuel_lng_t: 104.2
-  - voyage: V04-031
-    departure: '2025-10-10'
-    from_port: Hamburg
     to_port: Le Havre
     eu_scope: intra-EU
-    fuel_mgo_t: 302.9
-    fuel_lng_t: 220.7
-  - voyage: V04-032
-    departure: '2025-10-19'
+    fuel_mgo_t: 198.8
+    fuel_lng_t: 102.4
+  - voyage: V01-034
+    departure: '2025-12-13'
     from_port: Le Havre
     to_port: Gdansk
     eu_scope: intra-EU
-    fuel_mgo_t: 161.5
-    fuel_lng_t: 117.7
-  - voyage: V04-033
-    departure: '2025-11-01'
+    fuel_mgo_t: 236.9
+    fuel_lng_t: 122.0
+  - voyage: V01-035
+    departure: '2025-12-21'
     from_port: Gdansk
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 221.1
+    fuel_lng_t: 113.8
+- vessel: V02
+  name: Baltic Swift
+  owner: Aurora Cruises Oy
+  voyages:
+  - voyage: V02-001
+    departure: '2025-01-01'
+    from_port: Bremerhaven
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 225.1
+    fuel_lng_t: 201.9
+  - voyage: V02-002
+    departure: '2025-01-15'
+    from_port: Helsinki
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 257.7
+    fuel_lng_t: 231.2
+  - voyage: V02-003
+    departure: '2025-02-01'
+    from_port: Gdansk
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 197.0
+    fuel_lng_t: 131.3
+  - voyage: V02-004
+    departure: '2025-02-13'
+    from_port: Hamburg
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 207.1
+    fuel_lng_t: 138.0
+  - voyage: V02-005
+    departure: '2025-02-20'
+    from_port: Felixstowe
+    to_port: Antwerp
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 209.9
+    fuel_lng_t: 139.9
+  - voyage: V02-006
+    departure: '2025-03-02'
+    from_port: Antwerp
     to_port: Le Havre
     eu_scope: intra-EU
-    fuel_mgo_t: 180.1
-    fuel_lng_t: 174.0
-  - voyage: V04-034
-    departure: '2025-11-17'
+    fuel_mgo_t: 316.5
+    fuel_lng_t: 300.5
+  - voyage: V02-007
+    departure: '2025-03-15'
+    from_port: Le Havre
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 163.9
+    fuel_lng_t: 155.6
+  - voyage: V02-008
+    departure: '2025-04-01'
+    from_port: Bremerhaven
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 109.4
+    fuel_lng_t: 68.7
+  - voyage: V02-009
+    departure: '2025-04-10'
+    from_port: Rotterdam
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 109.8
+    fuel_lng_t: 69.0
+  - voyage: V02-010
+    departure: '2025-04-15'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 203.9
+    fuel_lng_t: 128.1
+  - voyage: V02-011
+    departure: '2025-04-23'
+    from_port: Antwerp
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 123.0
+    fuel_lng_t: 77.3
+  - voyage: V02-012
+    departure: '2025-05-03'
+    from_port: Felixstowe
+    to_port: Antwerp
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 88.0
+    fuel_lng_t: 48.7
+  - voyage: V02-013
+    departure: '2025-05-08'
+    from_port: Antwerp
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 104.0
+    fuel_lng_t: 57.5
+  - voyage: V02-014
+    departure: '2025-05-17'
+    from_port: Gdansk
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 151.1
+    fuel_lng_t: 83.6
+  - voyage: V02-015
+    departure: '2025-05-25'
+    from_port: Helsinki
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 104.9
+    fuel_lng_t: 58.0
+  - voyage: V02-016
+    departure: '2025-06-04'
+    from_port: Le Havre
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 331.7
+    fuel_lng_t: 169.5
+  - voyage: V02-017
+    departure: '2025-06-17'
+    from_port: Hamburg
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 348.7
+    fuel_lng_t: 178.2
+  - voyage: V02-018
+    departure: '2025-07-03'
     from_port: Le Havre
     to_port: Rotterdam
     eu_scope: intra-EU
-    fuel_mgo_t: 253.4
-    fuel_lng_t: 245.0
-  - voyage: V04-035
-    departure: '2025-12-04'
+    fuel_mgo_t: 227.0
+    fuel_lng_t: 183.4
+  - voyage: V02-019
+    departure: '2025-07-17'
     from_port: Rotterdam
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 323.9
+    fuel_lng_t: 261.7
+  - voyage: V02-020
+    departure: '2025-08-04'
+    from_port: Le Havre
     to_port: Gothenburg
     eu_scope: intra-EU
-    fuel_mgo_t: 281.9
-    fuel_lng_t: 219.2
-  - voyage: V04-036
-    departure: '2025-12-18'
+    fuel_mgo_t: 144.7
+    fuel_lng_t: 109.8
+  - voyage: V02-021
+    departure: '2025-08-10'
+    from_port: Gothenburg
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 115.3
+    fuel_lng_t: 87.5
+  - voyage: V02-022
+    departure: '2025-08-17'
+    from_port: Felixstowe
+    to_port: Hamburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 109.8
+    fuel_lng_t: 83.3
+  - voyage: V02-023
+    departure: '2025-08-22'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 150.2
+    fuel_lng_t: 114.1
+  - voyage: V02-024
+    departure: '2025-09-04'
+    from_port: Antwerp
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 150.3
+    fuel_lng_t: 97.5
+  - voyage: V02-025
+    departure: '2025-09-13'
+    from_port: Gdansk
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 241.4
+    fuel_lng_t: 156.6
+  - voyage: V02-026
+    departure: '2025-09-20'
     from_port: Gothenburg
     to_port: Rotterdam
     eu_scope: intra-EU
-    fuel_mgo_t: 188.3
-    fuel_lng_t: 146.4
+    fuel_mgo_t: 197.3
+    fuel_lng_t: 128.0
+  - voyage: V02-027
+    departure: '2025-10-01'
+    from_port: Rotterdam
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 127.6
+    fuel_lng_t: 86.9
+  - voyage: V02-028
+    departure: '2025-10-08'
+    from_port: Southampton
+    to_port: Halifax
+    eu_scope: non-EU
+    fuel_mgo_t: 127.0
+    fuel_lng_t: 86.5
+  - voyage: V02-029
+    departure: '2025-10-16'
+    from_port: Halifax
+    to_port: Le Havre
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 139.3
+    fuel_lng_t: 94.8
+  - voyage: V02-030
+    departure: '2025-10-24'
+    from_port: Le Havre
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 152.7
+    fuel_lng_t: 103.9
+  - voyage: V02-031
+    departure: '2025-11-02'
+    from_port: Gdansk
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 105.8
+    fuel_lng_t: 102.0
+  - voyage: V02-032
+    departure: '2025-11-08'
+    from_port: Southampton
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 108.5
+    fuel_lng_t: 104.7
+  - voyage: V02-033
+    departure: '2025-11-16'
+    from_port: Gothenburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 65.5
+    fuel_lng_t: 63.2
+  - voyage: V02-034
+    departure: '2025-11-25'
+    from_port: Halifax
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 116.2
+    fuel_lng_t: 112.1
+  - voyage: V02-035
+    departure: '2025-12-03'
+    from_port: Gothenburg
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 107.8
+    fuel_lng_t: 121.4
+  - voyage: V02-036
+    departure: '2025-12-11'
+    from_port: Felixstowe
+    to_port: Halifax
+    eu_scope: non-EU
+    fuel_mgo_t: 132.5
+    fuel_lng_t: 149.2
+  - voyage: V02-037
+    departure: '2025-12-15'
+    from_port: Halifax
+    to_port: Le Havre
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 118.5
+    fuel_lng_t: 133.5
+  - voyage: V02-038
+    departure: '2025-12-25'
+    from_port: Le Havre
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 63.1
+    fuel_lng_t: 71.0
+- vessel: V04
+  name: Kvarken Star
+  owner: Hanse Container GmbH
+  voyages:
+  - voyage: V04-001
+    departure: '2025-01-04'
+    from_port: Rotterdam
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 180.3
+    fuel_lng_t: 81.0
+  - voyage: V04-002
+    departure: '2025-01-11'
+    from_port: Le Havre
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 247.3
+    fuel_lng_t: 111.1
+  - voyage: V04-003
+    departure: '2025-01-17'
+    from_port: Felixstowe
+    to_port: Helsinki
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 212.5
+    fuel_lng_t: 95.5
+  - voyage: V04-004
+    departure: '2025-01-22'
+    from_port: Helsinki
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 198.9
+    fuel_lng_t: 89.4
+  - voyage: V04-005
+    departure: '2025-02-03'
+    from_port: Hamburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 268.5
+    fuel_lng_t: 194.4
+  - voyage: V04-006
+    departure: '2025-02-10'
+    from_port: Gdansk
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 203.8
+    fuel_lng_t: 147.5
+  - voyage: V04-007
+    departure: '2025-02-21'
+    from_port: Helsinki
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 118.9
+    fuel_lng_t: 86.1
+  - voyage: V04-008
+    departure: '2025-03-01'
+    from_port: Le Havre
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 96.7
+    fuel_lng_t: 86.3
+  - voyage: V04-009
+    departure: '2025-03-09'
+    from_port: Rotterdam
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 102.9
+    fuel_lng_t: 91.9
+  - voyage: V04-010
+    departure: '2025-03-18'
+    from_port: Bremerhaven
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 171.4
+    fuel_lng_t: 153.0
+  - voyage: V04-011
+    departure: '2025-03-22'
+    from_port: Gothenburg
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 125.9
+    fuel_lng_t: 112.4
+  - voyage: V04-012
+    departure: '2025-04-02'
+    from_port: Bremerhaven
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 226.7
+    fuel_lng_t: 116.6
+  - voyage: V04-013
+    departure: '2025-04-08'
+    from_port: Gdansk
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 162.8
+    fuel_lng_t: 83.7
+  - voyage: V04-014
+    departure: '2025-04-16'
+    from_port: Le Havre
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 185.6
+    fuel_lng_t: 95.4
+  - voyage: V04-015
+    departure: '2025-04-22'
+    from_port: Helsinki
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 129.4
+    fuel_lng_t: 66.5
+  - voyage: V04-016
+    departure: '2025-05-04'
+    from_port: Halifax
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 289.8
+    fuel_lng_t: 320.1
+  - voyage: V04-017
+    departure: '2025-05-17'
+    from_port: Gothenburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 184.5
+    fuel_lng_t: 203.8
+  - voyage: V04-018
+    departure: '2025-06-02'
+    from_port: Antwerp
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 154.3
+    fuel_lng_t: 167.6
+  - voyage: V04-019
+    departure: '2025-06-11'
+    from_port: Felixstowe
+    to_port: Le Havre
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 158.7
+    fuel_lng_t: 172.4
+  - voyage: V04-020
+    departure: '2025-06-20'
+    from_port: Le Havre
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 152.1
+    fuel_lng_t: 165.2
+  - voyage: V04-021
+    departure: '2025-07-03'
+    from_port: Gdansk
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 127.7
+    fuel_lng_t: 94.6
+  - voyage: V04-022
+    departure: '2025-07-08'
+    from_port: Gothenburg
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 129.1
+    fuel_lng_t: 95.6
+  - voyage: V04-023
+    departure: '2025-07-16'
+    from_port: Le Havre
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 77.3
+    fuel_lng_t: 57.3
+  - voyage: V04-024
+    departure: '2025-07-23'
+    from_port: Gdansk
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 144.6
+    fuel_lng_t: 107.1
+  - voyage: V04-025
+    departure: '2025-08-01'
+    from_port: Helsinki
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 225.8
+    fuel_lng_t: 146.1
+  - voyage: V04-026
+    departure: '2025-08-16'
+    from_port: Hamburg
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 354.3
+    fuel_lng_t: 229.2
+  - voyage: V04-027
+    departure: '2025-09-03'
+    from_port: Southampton
+    to_port: Antwerp
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 202.2
+    fuel_lng_t: 93.6
+  - voyage: V04-028
+    departure: '2025-09-11'
+    from_port: Antwerp
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 178.6
+    fuel_lng_t: 82.7
+  - voyage: V04-029
+    departure: '2025-09-16'
+    from_port: Halifax
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 110.9
+    fuel_lng_t: 51.4
+  - voyage: V04-030
+    departure: '2025-09-24'
+    from_port: Gothenburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 143.4
+    fuel_lng_t: 66.4
+  - voyage: V04-031
+    departure: '2025-10-04'
+    from_port: Helsinki
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 114.9
+    fuel_lng_t: 91.3
+  - voyage: V04-032
+    departure: '2025-10-10'
+    from_port: Antwerp
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 195.5
+    fuel_lng_t: 155.3
+  - voyage: V04-033
+    departure: '2025-10-21'
+    from_port: Gothenburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 209.0
+    fuel_lng_t: 166.0
+  - voyage: V04-034
+    departure: '2025-11-03'
+    from_port: Gdansk
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 223.6
+    fuel_lng_t: 129.7
+  - voyage: V04-035
+    departure: '2025-11-10'
+    from_port: Rotterdam
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 195.4
+    fuel_lng_t: 113.3
+  - voyage: V04-036
+    departure: '2025-11-21'
+    from_port: Le Havre
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 264.5
+    fuel_lng_t: 153.4
+  - voyage: V04-037
+    departure: '2025-12-01'
+    from_port: Helsinki
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 383.4
+    fuel_lng_t: 169.7
+  - voyage: V04-038
+    departure: '2025-12-18'
+    from_port: Antwerp
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 367.9
+    fuel_lng_t: 162.9
+- vessel: V09
+  name: Skagen Light
+  owner: Aurora Cruises Oy
+  voyages:
+  - voyage: V09-001
+    departure: '2025-01-04'
+    from_port: Hamburg
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 204.7
+    fuel_lng_t: 151.9
+  - voyage: V09-002
+    departure: '2025-01-18'
+    from_port: Southampton
+    to_port: Helsinki
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 296.0
+    fuel_lng_t: 219.6
+  - voyage: V09-003
+    departure: '2025-02-01'
+    from_port: Helsinki
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 194.9
+    fuel_lng_t: 215.3
+  - voyage: V09-004
+    departure: '2025-02-11'
+    from_port: Rotterdam
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 123.7
+    fuel_lng_t: 136.6
+  - voyage: V09-005
+    departure: '2025-02-22'
+    from_port: Helsinki
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 166.1
+    fuel_lng_t: 183.6
+  - voyage: V09-006
+    departure: '2025-03-03'
+    from_port: Hamburg
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 178.7
+    fuel_lng_t: 190.5
+  - voyage: V09-007
+    departure: '2025-03-13'
+    from_port: Le Havre
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 125.4
+    fuel_lng_t: 133.7
+  - voyage: V09-008
+    departure: '2025-03-22'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 123.5
+    fuel_lng_t: 131.8
+  - voyage: V09-009
+    departure: '2025-04-04'
+    from_port: Antwerp
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 146.7
+    fuel_lng_t: 110.5
+  - voyage: V09-010
+    departure: '2025-04-10'
+    from_port: Hamburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 120.7
+    fuel_lng_t: 90.9
+  - voyage: V09-011
+    departure: '2025-04-18'
+    from_port: Halifax
+    to_port: Hamburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 128.3
+    fuel_lng_t: 96.7
+  - voyage: V09-012
+    departure: '2025-04-23'
+    from_port: Hamburg
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 131.4
+    fuel_lng_t: 99.0
+  - voyage: V09-013
+    departure: '2025-05-03'
+    from_port: Rotterdam
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 313.3
+    fuel_lng_t: 352.3
+  - voyage: V09-014
+    departure: '2025-05-17'
+    from_port: Antwerp
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 215.2
+    fuel_lng_t: 242.1
+  - voyage: V09-015
+    departure: '2025-06-01'
+    from_port: Helsinki
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 482.9
+    fuel_lng_t: 236.6
+  - voyage: V09-016
+    departure: '2025-06-15'
+    from_port: Antwerp
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 251.2
+    fuel_lng_t: 123.1
+  - voyage: V09-017
+    departure: '2025-07-03'
+    from_port: Gothenburg
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 199.0
+    fuel_lng_t: 237.8
+  - voyage: V09-018
+    departure: '2025-07-15'
+    from_port: Rotterdam
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 271.8
+    fuel_lng_t: 324.9
+  - voyage: V09-019
+    departure: '2025-08-04'
+    from_port: Hamburg
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 193.0
+    fuel_lng_t: 112.8
+  - voyage: V09-020
+    departure: '2025-08-10'
+    from_port: Bremerhaven
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 182.9
+    fuel_lng_t: 106.9
+  - voyage: V09-021
+    departure: '2025-08-19'
+    from_port: Antwerp
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 167.2
+    fuel_lng_t: 97.8
+  - voyage: V09-022
+    departure: '2025-09-03'
+    from_port: Southampton
+    to_port: Gdansk
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 211.2
+    fuel_lng_t: 166.3
+  - voyage: V09-023
+    departure: '2025-09-18'
+    from_port: Gdansk
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 297.6
+    fuel_lng_t: 234.4
+  - voyage: V09-024
+    departure: '2025-10-03'
+    from_port: Le Havre
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 139.5
+    fuel_lng_t: 142.4
+  - voyage: V09-025
+    departure: '2025-10-10'
+    from_port: Gothenburg
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 95.4
+    fuel_lng_t: 97.3
+  - voyage: V09-026
+    departure: '2025-10-16'
+    from_port: Rotterdam
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 139.9
+    fuel_lng_t: 142.7
+  - voyage: V09-027
+    departure: '2025-10-24'
+    from_port: Gothenburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 131.2
+    fuel_lng_t: 133.9
+  - voyage: V09-028
+    departure: '2025-11-01'
+    from_port: Helsinki
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 160.3
+    fuel_lng_t: 192.1
+  - voyage: V09-029
+    departure: '2025-11-10'
+    from_port: Gothenburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 188.5
+    fuel_lng_t: 225.8
+  - voyage: V09-030
+    departure: '2025-11-20'
+    from_port: Helsinki
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 125.1
+    fuel_lng_t: 149.8
+  - voyage: V09-031
+    departure: '2025-12-04'
+    from_port: Gothenburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 379.4
+    fuel_lng_t: 200.2
+  - voyage: V09-032
+    departure: '2025-12-15'
+    from_port: Halifax
+    to_port: Rotterdam
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 358.4
+    fuel_lng_t: 189.2
+- vessel: V10
+  name: Oresund Pearl
+  owner: Hanse Container GmbH
+  voyages:
+  - voyage: V10-001
+    departure: '2025-01-02'
+    from_port: Hamburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 171.5
+    fuel_lng_t: 105.6
+  - voyage: V10-002
+    departure: '2025-01-08'
+    from_port: Halifax
+    to_port: Rotterdam
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 209.2
+    fuel_lng_t: 128.8
+  - voyage: V10-003
+    departure: '2025-01-16'
+    from_port: Rotterdam
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 255.1
+    fuel_lng_t: 157.1
+  - voyage: V10-004
+    departure: '2025-01-25'
+    from_port: Southampton
+    to_port: Rotterdam
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 143.5
+    fuel_lng_t: 88.3
+  - voyage: V10-005
+    departure: '2025-02-02'
+    from_port: Rotterdam
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 282.1
+    fuel_lng_t: 156.7
+  - voyage: V10-006
+    departure: '2025-02-18'
+    from_port: Southampton
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 334.8
+    fuel_lng_t: 186.0
+  - voyage: V10-007
+    departure: '2025-03-02'
+    from_port: Gothenburg
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 128.8
+    fuel_lng_t: 117.2
+  - voyage: V10-008
+    departure: '2025-03-11'
+    from_port: Southampton
+    to_port: Felixstowe
+    eu_scope: non-EU
+    fuel_mgo_t: 150.6
+    fuel_lng_t: 137.1
+  - voyage: V10-009
+    departure: '2025-03-18'
+    from_port: Felixstowe
+    to_port: Rotterdam
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 120.6
+    fuel_lng_t: 109.7
+  - voyage: V10-010
+    departure: '2025-03-23'
+    from_port: Rotterdam
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 153.0
+    fuel_lng_t: 139.3
+  - voyage: V10-011
+    departure: '2025-04-01'
+    from_port: Halifax
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 212.3
+    fuel_lng_t: 216.1
+  - voyage: V10-012
+    departure: '2025-04-11'
+    from_port: Gothenburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 191.6
+    fuel_lng_t: 195.1
+  - voyage: V10-013
+    departure: '2025-04-20'
+    from_port: Halifax
+    to_port: Rotterdam
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 252.6
+    fuel_lng_t: 257.2
+  - voyage: V10-014
+    departure: '2025-05-01'
+    from_port: Rotterdam
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 217.6
+    fuel_lng_t: 104.5
+  - voyage: V10-015
+    departure: '2025-05-12'
+    from_port: Antwerp
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 271.6
+    fuel_lng_t: 130.5
+  - voyage: V10-016
+    departure: '2025-05-21'
+    from_port: Halifax
+    to_port: Le Havre
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 276.4
+    fuel_lng_t: 132.8
+  - voyage: V10-017
+    departure: '2025-06-01'
+    from_port: Le Havre
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 356.6
+    fuel_lng_t: 227.1
+  - voyage: V10-018
+    departure: '2025-06-12'
+    from_port: Rotterdam
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 246.2
+    fuel_lng_t: 156.8
+  - voyage: V10-019
+    departure: '2025-06-19'
+    from_port: Bremerhaven
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 244.5
+    fuel_lng_t: 155.7
+  - voyage: V10-020
+    departure: '2025-07-02'
+    from_port: Gothenburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 467.3
+    fuel_lng_t: 278.0
+  - voyage: V10-021
+    departure: '2025-07-15'
+    from_port: Gdansk
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 268.7
+    fuel_lng_t: 159.8
+  - voyage: V10-022
+    departure: '2025-08-01'
+    from_port: Bremerhaven
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 336.8
+    fuel_lng_t: 151.2
+  - voyage: V10-023
+    departure: '2025-08-18'
+    from_port: Gdansk
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 319.5
+    fuel_lng_t: 143.5
+  - voyage: V10-024
+    departure: '2025-09-04'
+    from_port: Gothenburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 180.6
+    fuel_lng_t: 105.4
+  - voyage: V10-025
+    departure: '2025-09-10'
+    from_port: Helsinki
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 166.7
+    fuel_lng_t: 97.3
+  - voyage: V10-026
+    departure: '2025-09-17'
+    from_port: Gothenburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 155.1
+    fuel_lng_t: 90.5
+  - voyage: V10-027
+    departure: '2025-09-25'
+    from_port: Gdansk
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 159.6
+    fuel_lng_t: 93.2
+  - voyage: V10-028
+    departure: '2025-10-04'
+    from_port: Hamburg
+    to_port: Halifax
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 161.5
+    fuel_lng_t: 128.0
+  - voyage: V10-029
+    departure: '2025-10-09'
+    from_port: Halifax
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 139.3
+    fuel_lng_t: 110.4
+  - voyage: V10-030
+    departure: '2025-10-17'
+    from_port: Gothenburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 127.1
+    fuel_lng_t: 100.8
+  - voyage: V10-031
+    departure: '2025-10-24'
+    from_port: Antwerp
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 110.6
+    fuel_lng_t: 87.7
+  - voyage: V10-032
+    departure: '2025-11-03'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 475.1
+    fuel_lng_t: 204.8
+  - voyage: V10-033
+    departure: '2025-11-16'
+    from_port: Antwerp
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 358.2
+    fuel_lng_t: 154.4
+  - voyage: V10-034
+    departure: '2025-12-03'
+    from_port: Hamburg
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 212.4
+    fuel_lng_t: 100.6
+  - voyage: V10-035
+    departure: '2025-12-11'
+    from_port: Gothenburg
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 232.3
+    fuel_lng_t: 110.0
+  - voyage: V10-036
+    departure: '2025-12-20'
+    from_port: Bremerhaven
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 246.6
+    fuel_lng_t: 116.7
+- vessel: V13
+  name: Elbe Carrier
+  owner: Hanse Container GmbH
+  voyages:
+  - voyage: V13-001
+    departure: '2025-01-01'
+    from_port: Gdansk
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 208.2
+    fuel_lng_t: 219.9
+  - voyage: V13-002
+    departure: '2025-01-10'
+    from_port: Gothenburg
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 273.9
+    fuel_lng_t: 289.3
+  - voyage: V13-003
+    departure: '2025-01-17'
+    from_port: Felixstowe
+    to_port: Southampton
+    eu_scope: non-EU
+    fuel_mgo_t: 241.5
+    fuel_lng_t: 255.1
+  - voyage: V13-004
+    departure: '2025-01-23'
+    from_port: Southampton
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 227.0
+    fuel_lng_t: 239.8
+  - voyage: V13-005
+    departure: '2025-02-03'
+    from_port: Gothenburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 229.2
+    fuel_lng_t: 194.1
+  - voyage: V13-006
+    departure: '2025-02-09'
+    from_port: Gdansk
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 317.4
+    fuel_lng_t: 268.8
+  - voyage: V13-007
+    departure: '2025-02-17'
+    from_port: Le Havre
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 211.4
+    fuel_lng_t: 179.0
+  - voyage: V13-008
+    departure: '2025-02-24'
+    from_port: Helsinki
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 321.4
+    fuel_lng_t: 272.2
+  - voyage: V13-009
+    departure: '2025-03-03'
+    from_port: Antwerp
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 669.3
+    fuel_lng_t: 525.1
+  - voyage: V13-010
+    departure: '2025-03-17'
+    from_port: Southampton
+    to_port: Felixstowe
+    eu_scope: non-EU
+    fuel_mgo_t: 470.8
+    fuel_lng_t: 369.4
+  - voyage: V13-011
+    departure: '2025-04-01'
+    from_port: Felixstowe
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 511.2
+    fuel_lng_t: 370.8
+  - voyage: V13-012
+    departure: '2025-04-10'
+    from_port: Gothenburg
+    to_port: Southampton
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 416.4
+    fuel_lng_t: 302.1
+  - voyage: V13-013
+    departure: '2025-04-20'
+    from_port: Southampton
+    to_port: Felixstowe
+    eu_scope: non-EU
+    fuel_mgo_t: 430.9
+    fuel_lng_t: 312.6
+  - voyage: V13-014
+    departure: '2025-05-03'
+    from_port: Felixstowe
+    to_port: Gothenburg
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 921.6
+    fuel_lng_t: 536.3
+  - voyage: V13-015
+    departure: '2025-05-15'
+    from_port: Gothenburg
+    to_port: Le Havre
+    eu_scope: intra-EU
+    fuel_mgo_t: 668.2
+    fuel_lng_t: 388.9
+  - voyage: V13-016
+    departure: '2025-06-03'
+    from_port: Le Havre
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 230.9
+    fuel_lng_t: 132.0
+  - voyage: V13-017
+    departure: '2025-06-09'
+    from_port: Bremerhaven
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 291.0
+    fuel_lng_t: 166.4
+  - voyage: V13-018
+    departure: '2025-06-16'
+    from_port: Antwerp
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 407.1
+    fuel_lng_t: 232.7
+  - voyage: V13-019
+    departure: '2025-06-25'
+    from_port: Hamburg
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 323.9
+    fuel_lng_t: 185.1
+  - voyage: V13-020
+    departure: '2025-07-04'
+    from_port: Bremerhaven
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 313.2
+    fuel_lng_t: 306.8
+  - voyage: V13-021
+    departure: '2025-07-10'
+    from_port: Hamburg
+    to_port: Antwerp
+    eu_scope: intra-EU
+    fuel_mgo_t: 243.5
+    fuel_lng_t: 238.5
+  - voyage: V13-022
+    departure: '2025-07-21'
+    from_port: Antwerp
+    to_port: Rotterdam
+    eu_scope: intra-EU
+    fuel_mgo_t: 499.2
+    fuel_lng_t: 488.8
+  - voyage: V13-023
+    departure: '2025-08-01'
+    from_port: Rotterdam
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 399.5
+    fuel_lng_t: 178.9
+  - voyage: V13-024
+    departure: '2025-08-17'
+    from_port: Bremerhaven
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 759.2
+    fuel_lng_t: 340.0
+  - voyage: V13-025
+    departure: '2025-09-02'
+    from_port: Hamburg
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 429.4
+    fuel_lng_t: 357.9
+  - voyage: V13-026
+    departure: '2025-09-11'
+    from_port: Helsinki
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 422.4
+    fuel_lng_t: 352.0
+  - voyage: V13-027
+    departure: '2025-09-21'
+    from_port: Felixstowe
+    to_port: Antwerp
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 295.1
+    fuel_lng_t: 246.0
+  - voyage: V13-028
+    departure: '2025-10-03'
+    from_port: Antwerp
+    to_port: Gothenburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 321.5
+    fuel_lng_t: 196.9
+  - voyage: V13-029
+    departure: '2025-10-10'
+    from_port: Gothenburg
+    to_port: Gdansk
+    eu_scope: intra-EU
+    fuel_mgo_t: 222.0
+    fuel_lng_t: 135.9
+  - voyage: V13-030
+    departure: '2025-10-15'
+    from_port: Gdansk
+    to_port: Helsinki
+    eu_scope: intra-EU
+    fuel_mgo_t: 442.1
+    fuel_lng_t: 270.7
+  - voyage: V13-031
+    departure: '2025-10-24'
+    from_port: Helsinki
+    to_port: Hamburg
+    eu_scope: intra-EU
+    fuel_mgo_t: 343.0
+    fuel_lng_t: 209.9
+  - voyage: V13-032
+    departure: '2025-11-04'
+    from_port: Hamburg
+    to_port: Felixstowe
+    eu_scope: EU-to-non-EU
+    fuel_mgo_t: 763.4
+    fuel_lng_t: 346.1
+  - voyage: V13-033
+    departure: '2025-11-16'
+    from_port: Felixstowe
+    to_port: Halifax
+    eu_scope: non-EU
+    fuel_mgo_t: 726.8
+    fuel_lng_t: 329.5
+  - voyage: V13-034
+    departure: '2025-12-01'
+    from_port: Halifax
+    to_port: Gdansk
+    eu_scope: non-EU-to-EU
+    fuel_mgo_t: 782.8
+    fuel_lng_t: 562.9
+  - voyage: V13-035
+    departure: '2025-12-15'
+    from_port: Gdansk
+    to_port: Bremerhaven
+    eu_scope: intra-EU
+    fuel_mgo_t: 649.7
+    fuel_lng_t: 467.2

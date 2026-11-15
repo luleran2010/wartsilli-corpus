@@ -5,83 +5,102 @@ Date: 2025-05-20
 
 ## Summary
 
-This report summarizes the factory acceptance test conducted on the W-20 marine engine at the Wartsilli Oyj engine laboratory. The objective of the test was to verify the specific fuel consumption (SFC) performance of the W-20 unit, which has a power output of 1.6 MW and operates on MGO fuel. The testing was performed on Test bed 2 under standard laboratory conditions to ensure compliance with ISO 3046 requirements.
+This report summarizes the factory acceptance testing conducted on the W-20 marine engine at the Wartsilli Oyj engine laboratory. The objective of the test was to verify the specific fuel consumption (SFC) performance of the W-20 unit, which has a power output of 1.5 MW and operates on MGO fuel. The testing was performed on Test bed 2 under conditions standardized to ISO 3046.
 
-The test results indicate that the W-20 engine achieves its most efficient performance point at 75% load, where the specific fuel consumption was measured at 194 g/kWh. This figure is consistent with the expected performance parameters for this model.
+During the evaluation, the engine was subjected to a range of load conditions to determine the efficiency curve. The primary result of interest is the specific fuel consumption at 75% load, which was measured at 199 g/kWh. This figure confirms that the engine meets the internal performance targets for the 2025 production cycle, which involves the delivery of 24 units.
 
-### Key Performance Indicators
-| Load Percentage | Specific Fuel Consumption (g/kWh) |
-|-------------------|--------------------------------|
-| 25% Load          | 217 g/kWh                    |
-| 50% Load          | 202 g/kWh                    |
-| 75% Load          | 194 g/kWh                    |
-| 100% Load         | 197 g/kWh                    |
+### Key Performance Metrics (ISO 3046)
 
-Based on the data collected on 2025-05-20, the W-20 engine meets the required technical specifications for the 24 units scheduled for delivery in 2025. The conclusion of this test confirms a specific fuel consumption of 194 g/kWh at 75% load.
+| Load Condition | Specific Fuel Consumption (g/kWh) |
+|----------------|--------------------------------|
+| 25% load        | 224 g/kWh                    |
+| 50% load        | 206 g/kWh                    |
+| 75% load        | 199 g/kWh                    |
+| 100% load       | 205 g/kWh                    |
+
+The conclusion of the test confirms that the W-20 engine achieves a specific fuel consumption of 199 g/kWh at 75% load, aligning with the established portfolio specifications for this model.
 
 ## Test object and setup
 
-The test object for this evaluation is the W-20 marine engine, a unit designed for high-efficiency maritime power generation. The engine is rated for a power output of 1.6 MW and is configured to operate exclusively on Marine Gas Oil (MGO). As of the current reporting period, Wartsilli Oyj has delivered 24 units of the W-20 model in 2025.
+The test object for this evaluation is the W-20 marine engine, a unit designed for high-efficiency maritime propulsion and power generation. The engine is rated for a power output of 1.5 MW and is configured to operate on Marine Gas Oil (MGO). As of the current production cycle, a total of 24 units of the W-20 model have been delivered in 2025.
 
-The factory acceptance test was conducted on 2025-05-20 at the Wartsilli Oyj engine laboratory. The testing was performed on Test bed 2, which is equipped with the necessary load cells, flow meters, and thermal sensors required to provide high-precision data. All measurements were taken in accordance with the ISO 3046 standard to ensure that the specific fuel consumption (SFC) values are comparable with industry benchmarks.
+The testing was conducted at the Wartsilli Oyj engine laboratory using Test bed 2. This facility is equipped to handle high-output marine engines and provides a controlled environment to ensure repeatable results. The testing protocol followed the ISO 3046 standard to ensure that the specific fuel consumption measurements are comparable with international benchmarks.
 
-The instrumentation setup included:
-- Mass flow meters for MGO fuel delivery to monitor real-time consumption.
-- Torque transducers and tachometers to determine the precise power output at various load points.
-- Temperature and pressure sensors for intake and exhaust monitoring.
+The instrumentation setup included high-precision flow meters for MGO consumption, electronic power meters to monitor the output on the test bed, and a variety of pressure and temperature sensors integrated into the engine's cooling and fuel delivery systems. Because the W-20 is a diesel-only engine, methane slip was not applicable and was excluded from the measurement parameters.
 
-Since the W-20 is a diesel-only engine, the measurement of methane slip is not applicable for this test. The primary focus of the instrumentation was the quantification of the diesel-equivalent fuel consumption across the full load range to validate the design specifications of the W-20.
+### Technical Specifications Summary
+
+| Parameter | Specification |
+|----------|----------------|
+| Engine Model | W-20 |
+| Rated Power | 1.5 MW |
+| Fuel Type | MGO |
+| Test Facility | Test bed 2 |
+| Standard | ISO 3046 |
+| Date of Test | 2025-05-20 |
 
 ## Results
 
-During the factory acceptance test conducted on 2025-05-20, the W-20 engine was subjected to a full-range load cycle to determine the specific fuel consumption (SFC) profile. Measurements were recorded at four primary load intervals to establish a comprehensive performance curve. All measurements were taken in accordance with ISO 3046 standards, utilizing MGO as the primary fuel source.
+The following results were recorded during the factory acceptance testing of the W-20 engine on 2025-05-20 at Test bed 2. All measurements were taken under standardized conditions in accordance with ISO 3046, utilizing MGO as the primary fuel source. The data reflects the specific fuel consumption (SFC) across the full operational load range to establish a baseline for the 1.5 MW power output profile.
 
-The following table summarizes the recorded specific fuel consumption values for the W-20 unit:
+### Specific Fuel Consumption Data
 
 | Load Percentage | Specific Fuel Consumption (g/kWh) |
-|------------------|----------------------------------|
-| 25%              | 217                              |
-| 50%              | 202                              |
-| 75%              | 194                              |
-| 100%             | 197                              |
+| :--- | :--- |
+| 25% load | 224 g/kWh |
+| 50% load | 206 g/kWh |
+| 75% load | 199 g/kWh |
+| 100% load | 205 g/kWh |
 
-The results demonstrate a typical efficiency curve for a high-output marine engine. As the load increases from 25% to 75%, there is a consistent and significant reduction in specific fuel consumption, falling from 217 g/kWh to 194 g/kWh. This indicates that the engine's thermal efficiency improves as it reaches higher operating temperatures and pressures.
+### Analysis of SFC Curve
+The recorded data illustrates a standard non-linear efficiency curve characteristic of high-output marine engines. As the load increases from 25% to 75%, there is a consistent reduction in specific fuel consumption, dropping from 224 g/kWh to 199 g/kWh. This indicates that the engine achieves its peak thermal efficiency in the upper-mid range of its operational capacity.
 
-The optimum efficiency point for the W-20 engine was identified at the 75% load mark, where the engine achieved its lowest SFC of 194 g/kWh. It is noted that at 100% load, the SFC rises slightly to 197 g/kWh. This minor increase is expected due to the mechanical losses and increased internal friction associated with maximum power output of 1.6 MW. Because this engine is a diesel-only configuration, methane slip was not applicable and was not measured during this test.
+The optimum efficiency point for the W-20 unit is clearly identified at the 75% load level, where the SFC reaches its minimum value of 199 g/kWh. Beyond this point, at 100% load, the SFC rises slightly to 205 g/kWh. This increase is attributed to the higher internal temperatures and increased mechanical friction associated with maximum power output. Because the W-20 is a diesel-only unit, methane slip was not applicable and was not measured during these trials. The results confirm that the W-20 meets the internal performance benchmarks for the 2025 production cycle.
 
 ## Comparison with the portfolio
 
-The performance of the W-20 unit during the factory acceptance test conducted on 2025-05-20 shows that it remains a highly competitive model within the current Wartsilli Oyj product lineup. To contextualize these findings, the specific fuel consumption (SFC) of the W-20 was compared against other models in our portfolio at the 75% load point. This specific load point is a critical benchmark for maritime power generation efficiency.
+The performance of the W-20 engine was evaluated against our current existing portfolio to determine its competitive positioning regarding thermal efficiency and fuel economy. For this comparison, the specific fuel consumption (SFC) was measured at a constant load of 75%. The W-20 recorded an SFC of 199 g/kWh during the factory acceptance test conducted on 2025-05-20.
 
-The recorded value for the W-20 at 75% load is 194 g/kWh. When positioned alongside our larger and more specialized units, the W-20 demonstrates a consistent efficiency profile. While it sits slightly above the W-26 (187 g/kWh), W-32DF (180 g/kWh), and the W-46F (177 g/kWh), its performance is optimized for its specific power class of 1.6 MW.
+When placed alongside our other marine engine models, the W-20 demonstrates a mid-range efficiency profile. While it performs efficiently for its power class, it sits above the higher-output models in the portfolio, which benefit from larger displacement and different combustion architectures. Specifically, the W-20's 199 g/kWh is higher than the W-26 (190 g/kWh), the W-32DF (183 g/kWh), and the W-46F (179 g/kWh). 
 
-The following table illustrates the comparative portfolio data at 75% load:
+### Portfolio Comparison at 75% Load
 
-| Engine Model | SFC at 75% Load |
-|----------------|-----------------|
-| W-20           | 194 g/kWh       |
-| W-26           | 187 g/kWh       |
-| W-32DF         | 180 g/kWh       |
-| W-46F          | 177 g/kWh       |
+| Engine Model | Specific Fuel Consumption (g/kWh) |
+| :--- | :--- |
+| W-20 | 199 g/kWh |
+| W-26 | 190 g/kWh |
+| W-32DF | 183 g/kWh |
+| W-46F | 179 g/kWh |
 
-These results confirm that the W-20 meets the engineering requirements for high-efficiency maritime power generation, maintaining a reliable SFC curve that aligns with our established portfolio standards for Marine Gas Oil (MGO) operations.
+These figures confirm that the W-20 meets the expected efficiency targets for its 1.5 MW rating. The data gathered at Test bed 2 on 2025-05-20 serves as the definitive baseline for this model's production cycle.
 
 ## Conclusions and distribution
 
-Based on the factory acceptance test conducted on 2025-05-20 at Test bed 2 in the Wartsilli Oyj engine laboratory, the W-20 engine demonstrates consistent performance across the tested load range. The specific fuel consumption values for the 1.6 MW unit using MGO fuel are confirmed as follows: 217 g/kWh at 25% load, 202 g/kWh at 50% load, 194 g/kWh at 75% load, and 197 g/kWh at 100% load. These figures are verified in accordance with ISO 3046 standards. Since the unit is diesel-only, methane slip is not applicable.
+Based on the factory acceptance testing conducted on 2025-05-20 at Test bed 2, the W-20 engine demonstrates a consistent and reliable fuel consumption profile across the specified load range. The specific fuel consumption (SFC) remains within the expected parameters for the 1.5 MW power output profile, with the most efficient performance observed at 75% load.
 
-These results shall be used as the official baseline for the 24 engines delivered in 2025. It is mandatory that any technical documentation, client proposals, or performance guarantees include the specific load point and the ISO 3046 standard reference to ensure accuracy.
+The figures recorded during this test are validated for use in official technical specifications and marketing collateral. It is mandatory that these figures are always presented alongside their corresponding load points and the ISO 3046 standard to ensure accurate comparison with other models in the Wartsilli Oyj portfolio.
 
-### Distribution List
+### Summary of Key SFC Metrics (ISO 3046, MGO)
 
-| Department | Contact Person | Purpose |
-| --- | --- | --- |
-| R&D Department | Engineering Lead | Technical validation and curve updates |
-| Production Planning | Plant Manager | Quality assurance for 2025 deliveries |
-| Sales & Marketing | Regional Manager | Client documentation and portfolio comparison |
-| Quality Control | QC Supervisor | Final certification records |
+| Load Point | Recorded SFC (g/kWh) |
+| --- | --- |
+| 25% load | 224 g/kWh |
+| 50% load | 206 g/kWh |
+| 75% load | 199 g/kWh |
+| 100% load | 205 g/kWh |
 
-Petri Salo, Senior Test Engineer
+As we prepare for the delivery of the 24 units scheduled for 2025, these results confirm that the W-20 meets our internal efficiency benchmarks for mid-range marine power plants.
+
+**Distribution List:**
+- R&D Department (Engine Development)
+- Production Planning and Logistics
+- Sales and Marketing Division
+- Quality Assurance Department
+- Technical Documentation Team
+
+Petri Salo
+Senior Test Engineer
+Wartsilli Oyj engine laboratory
 2025-05-20
 
 ---

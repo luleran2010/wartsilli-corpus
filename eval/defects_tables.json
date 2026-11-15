@@ -2,58 +2,130 @@
   {
     "type": "conflicting_value",
     "rule": "conflicting_questionnaire",
-    "target": "S14",
-    "path": "procurement/questionnaires/S14_carbon_questionnaire.xlsx",
-    "field": "suppliers.S14.pcf.value",
-    "true_value": 1.92,
-    "document_value": 2.18,
-    "authoritative_source": "procurement/EPD_summary_S14.md",
+    "target": "S06",
+    "path": "procurement/questionnaires/S06_carbon_questionnaire.xlsx",
+    "field": "suppliers.S06.pcf.value",
+    "true_value": 1.76,
+    "document_value": 2.11,
+    "authoritative_source": "procurement/EPD_summary_S06.md",
     "job": "tables"
   },
   {
     "type": "conflicting_value",
     "rule": "conflicting_questionnaire",
-    "target": "S03",
-    "path": "procurement/questionnaires/S03_carbon_questionnaire.xlsx",
-    "field": "suppliers.S03.pcf.value",
-    "true_value": 5.15,
-    "document_value": 6.26,
-    "authoritative_source": "procurement/EPD_summary_S03.md",
+    "target": "S30",
+    "path": "procurement/questionnaires/S30_carbon_questionnaire.xlsx",
+    "field": "suppliers.S30.pcf.value",
+    "true_value": 1.44,
+    "document_value": 1.63,
+    "authoritative_source": "procurement/EPD_summary_S30.md",
+    "job": "tables"
+  },
+  {
+    "type": "conflicting_value",
+    "rule": "conflicting_questionnaire",
+    "target": "S37",
+    "path": "procurement/questionnaires/S37_carbon_questionnaire.xlsx",
+    "field": "suppliers.S37.pcf.value",
+    "true_value": 1.07,
+    "document_value": 1.22,
+    "authoritative_source": "procurement/EPD_summary_S37.md",
+    "job": "tables"
+  },
+  {
+    "type": "conflicting_value",
+    "rule": "conflicting_questionnaire",
+    "target": "S21",
+    "path": "procurement/questionnaires/S21_carbon_questionnaire.xlsx",
+    "field": "suppliers.S21.pcf.value",
+    "true_value": 1.82,
+    "document_value": 2.18,
+    "authoritative_source": "procurement/EPD_summary_S21.md",
     "job": "tables"
   },
   {
     "type": "unit_mismatch",
     "rule": "unit_mismatch_questionnaire",
-    "target": "S10",
-    "path": "procurement/questionnaires/S10_carbon_questionnaire.xlsx",
-    "field": "suppliers.S10.pcf.value",
-    "true_value": 1.68,
-    "document_value": 1680,
+    "target": "S25",
+    "path": "procurement/questionnaires/S25_carbon_questionnaire.xlsx",
+    "field": "suppliers.S25.pcf.value",
+    "true_value": 1.2,
+    "document_value": 1200,
     "document_unit": "tCO2e/t",
     "note": "Value is in kgCO2e/t but labelled tCO2e/t (1000x too large).",
+    "authoritative_source": "procurement/EPD_summary_S25.md",
+    "job": "tables"
+  },
+  {
+    "type": "unit_mismatch",
+    "rule": "unit_mismatch_questionnaire",
+    "target": "S12",
+    "path": "procurement/questionnaires/S12_carbon_questionnaire.xlsx",
+    "field": "suppliers.S12.pcf.value",
+    "true_value": 1.74,
+    "document_value": 1740,
+    "document_unit": "tCO2e/t",
+    "note": "Value is in kgCO2e/t but labelled tCO2e/t (1000x too large).",
+    "authoritative_source": "procurement/EPD_summary_S12.md",
     "job": "tables"
   },
   {
     "type": "missing_context",
     "rule": "missing_context_testbed",
-    "target": "W-26",
-    "path": "rnd/testbed_W-26_FAT.csv",
+    "target": "W-31",
+    "path": "rnd/testbed_W-31_FAT.csv",
     "missing": [
       "fuel",
       "test standard"
     ],
-    "authoritative_source": "rnd/FAT_report_W-26.md",
+    "authoritative_source": "rnd/FAT_report_W-31.md",
+    "job": "tables"
+  },
+  {
+    "type": "missing_context",
+    "rule": "missing_context_testbed",
+    "target": "W-14",
+    "path": "rnd/testbed_W-14_FAT.csv",
+    "missing": [
+      "fuel",
+      "test standard"
+    ],
+    "authoritative_source": "rnd/FAT_report_W-14.md",
     "job": "tables"
   },
   {
     "type": "coverage_gap",
     "rule": "telemetry_gap",
-    "target": "V05",
-    "path": "fleet/telemetry/V05_Hanse_Feeder_2025.csv",
+    "target": "V20",
+    "path": "fleet/telemetry/V20_Riga_Courier_2025.csv",
+    "missing_months": [
+      "2025-05",
+      "2025-06",
+      "2025-07"
+    ],
+    "job": "tables"
+  },
+  {
+    "type": "coverage_gap",
+    "rule": "telemetry_gap",
+    "target": "V14",
+    "path": "fleet/telemetry/V14_Archipelago_Dawn_2025.csv",
     "missing_months": [
       "2025-02",
       "2025-03",
       "2025-04"
+    ],
+    "job": "tables"
+  },
+  {
+    "type": "coverage_gap",
+    "rule": "telemetry_gap",
+    "target": "V03",
+    "path": "fleet/telemetry/V03_Aurora_Spirit_2025.csv",
+    "missing_months": [
+      "2025-04",
+      "2025-05",
+      "2025-06"
     ],
     "job": "tables"
   }

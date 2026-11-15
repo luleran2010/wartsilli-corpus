@@ -1,12 +1,30 @@
+W-14:
+  connected: 3
+  delivered: 12
 W-20:
   connected: 5
   delivered: 24
 W-26:
   connected: 9
   delivered: 24
+W-31:
+  connected: 6
+  delivered: 12
 W-32DF:
   connected: 14
   delivered: 30
+W-34DF:
+  connected: 11
+  delivered: 20
+W-38:
+  connected: 4
+  delivered: 8
 W-46F:
   connected: 6
+  delivered: 10
+W-50DF:
+  connected: 5
+  delivered: 10
+W-25SG:
+  connected: 7
   delivered: 10

@@ -1,0 +1,48 @@
+- vessel: V04
+  date: '2025-11-26'
+  engine_hours_counter: 38040
+  avg_load_2025_pct: 63.6
+  running_hours_2025: 5833
+  findings:
+  - fuel injector replacement on two cylinders
+  - fuel pump calibration
+- vessel: V11
+  date: '2025-11-17'
+  engine_hours_counter: 30170
+  avg_load_2025_pct: 63.2
+  running_hours_2025: 5685
+  findings:
+  - lube oil analysis within limits
+  - crankcase inspection without remarks
+- vessel: V15
+  date: '2025-11-22'
+  engine_hours_counter: 33030
+  avg_load_2025_pct: 59.8
+  running_hours_2025: 5677
+  findings:
+  - lube oil analysis within limits
+  - gas valve unit inspection
+- vessel: V18
+  date: '2025-12-10'
+  engine_hours_counter: 49300
+  avg_load_2025_pct: 65.8
+  running_hours_2025: 5663
+  findings:
+  - fuel pump calibration
+  - gas valve unit inspection
+- vessel: V19
+  date: '2025-12-20'
+  engine_hours_counter: 50150
+  avg_load_2025_pct: 61.3
+  running_hours_2025: 5590
+  findings:
+  - fuel injector replacement on two cylinders
+  - crankcase inspection without remarks
+- vessel: V20
+  date: '2025-12-21'
+  engine_hours_counter: 46220
+  avg_load_2025_pct: 58.4
+  running_hours_2025: 5136
+  findings:
+  - lube oil analysis within limits
+  - exhaust valve overhaul

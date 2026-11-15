@@ -5,90 +5,93 @@ Date: 2025-11-20
 
 ## Introduction
 
-Wartsilli Oyj would like to thank NordShip for the opportunity to submit this proposal for the upcoming fleet renewal project. We understand that NordShip’s primary objective is to minimize the environmental footprint of their container vessel fleet while maintaining high operational efficiency and reliability. This section of our response focuses specifically on the environmental performance of the W-32DF, an 8.4 MW dual-fuel engine capable of running on both Marine Gas Oil (MGO) and Liquefied Natural Gas (LNG).
+Wartsilli Oyj would like to thank NordShip for the opportunity to submit this proposal for the upcoming fleet expansion project. We understand that NordShip’s primary objective is to minimize the environmental footprint of its container fleet while maintaining high operational efficiency. This section of the proposal specifically addresses the environmental performance of our offered power plant, the W-32DF, an 8.6 MW dual-fuel engine capable of operating on both Marine Gas Oil (MGO) and Liquefied Natural Gas (LNG).
 
-The following analysis provides a comprehensive overview of the W-32DF's emissions profile, including specific fuel consumption data, lifetime carbon dioxide equivalent (tCO2e) estimates, and methane slip analysis. Our calculations are based on the methodology v3 for container vessels, assuming 6000 running hours per year at a 65% average load over a 25-year lifetime. 
-
-This document was prepared by Jussi Koskinen, Sales Manager Marine, with all emissions figures and methodology verified by Anna Virtanen, Sustainability Analyst, on 2025-11-20.
+The following analysis provides a comprehensive overview of the W-32DF’s emission profile, focusing on specific fuel consumption, lifetime CO2e estimates, and methane slip characteristics. All data presented here has been prepared by Jussi Koskinen, Sales Manager Marine, with rigorous emissions validation performed by Anna Virtanen, Sustainability Analyst. The calculations provided are based on our internal methodology v3, specifically tailored for container vessel operations over a 25-year lifetime. This document will outline the comparative advantages of the W-32DF regarding fuel flexibility and its role in meeting stringent maritime regulatory requirements.
 
 ## Engine performance data
 
-The environmental profile of the W-32DF is rooted in its highly optimized combustion cycle, which ensures that power output is maximized while minimizing the fuel mass required per kilowatt-hour. For the purposes of this tender, Wartsilli Oyj provides specific fuel consumption data derived from rigorous test bed conditions. These figures are essential for NordShip to calculate precise operational costs and carbon intensities across the projected lifespan of the vessel.
-
-The following table outlines the Specific Fuel Consumption (SFC) for the W-32DF when operating on Marine Gas Oil (MGO) or its diesel-equivalent, measured in accordance with the ISO 3046 standard.
+The environmental profile of the W-32DF is rooted in its highly efficient combustion cycle, which optimizes fuel throughput across a wide operational spectrum. For the purposes of this tender, Wartsilli Oyj provides the specific fuel consumption (SFC) data based on Marine Gas Oil (MGO) as a diesel-equivalent. These figures were captured under ISO 3046 test bed standards, ensuring a transparent and verifiable baseline for NordShip's fleet calculations.
 
 ### Specific Fuel Consumption (SFC) Data
-| Load Percentage | Specific Fuel Consumption (g/kWh) |
-|----------------|---------------------------------|
-| 25% load       | 204 g/kWh                     |
-| 50% load       | 189 g/kWh                     |
-| 75% load       | 180 g/kWh                     |
-| 100% load      | 183 g/kWh                     |
 
-As illustrated in the data above, the W-32DF achieves its peak efficiency at 75% load, where it consumes 180 g/kWh. This performance level is particularly relevant for NordShip’s container fleet, as it aligns closely with the 65% average load assumption used in our lifetime emissions modeling. It is important to note that while the SFC increases slightly at 100% load to 183 g/kWh, the engine remains highly competitive compared to previous generations. Specifically, under the approved claim C01, the W-32DF utilizes 3.7% less fuel per kWh than the W-26 at the 75% load point. These figures have been verified by Anna Virtanen, Sustainability Analyst, to ensure accuracy in the subsequent lifetime emissions estimates provided in the following sections.
+The following table outlines the fuel consumption characteristics of the W-32DF engine across various load points:
+
+| Load Percentage | Specific Fuel Consumption (g/kWh) |
+| :--- | :--- |
+| 25% load | 211 g/kWh |
+| 50% load | 195 g/kWh |
+| 75% load | 183 g/kWh |
+| 100% load | 188 g/kWh |
+
+As demonstrated in the data above, the W-32DF achieves its peak efficiency at 75% load, recording a consumption of 183 g/kWh. This performance is a critical differentiator for NordShip’s container fleet, which typically operates at a 65% average load. By maintaining a lower SFC at these mid-to-high load points, the W-32DF minimizes the total fuel mass required per kilowatt-hour of electricity generated.
+
+Furthermore, we would like to highlight that at 75% load, the W-32DF utilizes 3.7% less fuel per kWh compared to the W-26 model. This efficiency gain is a core component of our value proposition, directly contributing to reduced operational costs and a lower carbon footprint over the vessel's 25-year lifetime. All figures provided in this section were verified by Anna Virtanen, Sustainability Analyst, to ensure compliance with current maritime emission reporting standards.
 
 ## Lifetime emissions estimate
 
-To provide NordShip with a comprehensive overview of the environmental impact associated with the W-32DF, Wartsilli Oyj has modeled the expected emissions over the total projected vessel lifespan. These calculations are vital for NordShip’s compliance with upcoming carbon intensity regulations and for establishing a clear decarbonization roadmap.
+To provide NordShip with a transparent overview of the environmental impact over the total service life of the vessel, Wartsilli Oyj has modeled the expected carbon footprint for a single W-32DF unit. These calculations are essential for NordShip’s internal ESG reporting and for calculating the fleet’s total carbon intensity over the projected 25-year operational period.
 
-### Lifetime Emissions Modeling
+### Lifetime Emissions Estimates
 
-The following table summarizes the estimated carbon dioxide equivalent (tCO2e) and fuel consumption for a single W-32DF engine installed on a container vessel. These figures represent the total environmental impact over a 25-year operational period.
+The following table summarizes the projected emissions based on the specific operational parameters requested in the tender. These figures represent the carbon dioxide equivalent (tCO2e) emissions, which incorporate the impact of methane slip.
 
-| Scenario | Annual Emissions (tCO2e) | Lifetime Emissions (tCO2e) | Lifetime Fuel Consumption (t) |
+| Scenario | Annual Emissions (tCO2e) | Lifetime Emissions (tCO2e) | Lifetime Fuel (t) |
 | :--- | :--- | :--- | :--- |
-| Baseline (40% LNG) | 19,358 | 483,941 | 150,368 |
-| Transition (70% LNG) | 19,413 | 485,337 | N/A |
+| Baseline (40% LNG) | 20,244 | 506,112 | 157,470 |
+| Transition (70% LNG) | 20,282 | 507,059 | Not provided |
 
-### Methodology and Assumptions
+### Calculation Methodology and Assumptions
 
-The data provided in the table above was prepared by Jussi Koskinen, Sales Manager Marine, and has been verified by Anna Virtanen, Sustainability Analyst. All calculations are based on Wartsilli Methodology Version 3, specifically tailored for container vessel profiles.
+The figures presented above were generated using the Wartsilli Sustainability Methodology v3, specifically calibrated for container vessel profiles. To ensure consistency with NordShip’s fleet planning, the following constants were applied to the model:
 
-The primary assumptions utilized for these estimates are as follows:
-*   **Annual Running Hours:** 6000 hours per year.
-*   **Average Engine Load:** 65% load.
-*   **Operational Lifetime:** 25 years.
-*   **Methane Slip:** A methane slip value of 3.0 g CH4/kWh has been applied, using a Global Warming Potential (GWP100) of 29.8. This slip is fully integrated into the total tCO2e figures provided above.
+*   **Operational Hours:** 6000 running hours per year.
+*   **Average Load:** 65% load factor.
+*   **Service Life:** 25 years.
+*   **Methane Slip:** The calculations include a methane slip value of 3.0 g CH4/kWh, using a Global Warming Potential (GWP100) of 29.8.
 
-It is important to note that while the transition scenario utilizes a higher percentage of LNG, the total lifetime emissions and fuel consumption figures are subject to specific maritime operational variables. Wartsilli Oyj confirms that the W-32DF remains a highly efficient solution; notably, at 75% load, the W-32DF utilizes 3.7% less fuel per kWh than the W-26 model, as per Approved Claim C01. Please note that the W-32DF is not classified as a zero-emission engine, and any claims to such status are rejected under current technical specifications.
+These estimates are intended to assist NordShip in evaluating the long-term decarbonization path of the new fleet. It is important to note that while the W-32DF offers significant efficiency gains, the emissions figures are highly dependent on the fuel mix and the specific operational profile maintained by the vessel's management. 
+
+This section was prepared by Jussi Koskinen, Sales Manager Marine, and the technical accuracy of the emissions figures was verified by Anna Virtanen, Sustainability Analyst, on 2025-11-20.
 
 ## Fuel flexibility and methane slip
 
-The W-32DF is engineered to provide high operational flexibility, capable of switching between Marine Gas Oil (MGO) and Liquefied Natural Gas (LNG) to meet varying regulatory requirements and fuel availability. While the transition to LNG is a key component of many decarbonization strategies, it is imperative for NordShip to understand the nuances of methane slip and its impact on the total environmental profile.
+The W-32DF is engineered to provide maximum operational versatility, capable of switching seamlessly between Marine Gas Oil (MGO) and Liquefied Natural Gas (LNG). This dual-fuel capability allows NordShip to adapt to fluctuating fuel prices and regional regulatory requirements. However, when evaluating the environmental impact of the LNG transition, it is critical to account for methane slip—the release of unburned methane into the atmosphere.
 
-### Methane Slip and Carbon Intensity
-The W-32DF incorporates a methane slip rate of 3.0 g CH4/kWh. Because methane has a high Global Warming Potential (GWP100 of 29.8), this slip significantly influences the total carbon dioxide equivalent (tCO2e) calculations. When modeling the transition from a baseline scenario to a higher LNG content, the methane slip effectively offsets the lower CO2 emissions typically associated with LNG combustion.
+For the W-32DF, methane slip is calculated at 3.0 g CH4/kWh, with a Global Warming Potential (GWP100) of 29.8. Because methane is a potent greenhouse gas, its release significantly offsets the lower CO2 intensity inherent in LNG combustion. As demonstrated in our modeling, increasing the LNG fraction does not result in a linear reduction of total carbon intensity.
 
-As demonstrated in our modeling, moving from a baseline of 40% LNG to a transition scenario of 70% LNG results in a marginal increase in the total environmental impact.
+### Comparative Scenarios (Per Engine)
 
-| Scenario | LNG Content | Lifetime Emissions (tCO2e) | Annual Emissions (tCO2e) |
-|------------|-------------|---------------------------|--------------------------|
-| Baseline   | 40%         | 483,941                   | 19,358                  |
-| Transition  | 70%         | 485,337                   | 19,413                  |
+The following data illustrates how methane slip affects the total carbon footprint over a 25-year lifetime based on our methodology v3 for container vessels (6000 running hours per year, 65% average load).
 
-Consequently, under the current methodology v3, the transition scenario does not significantly reduce, and may slightly increase, the lifetime emissions. This data ensures that NordShip’s carbon intensity roadmap remains accurate and compliant with international standards.
+| Scenario | LNG Fraction | Lifetime Fuel | Annual Emissions | Lifetime Emissions |
+| :--- | :--- | :--- | :--- | :--- |
+| Baseline | 40% LNG | 157,470 t | 20,244 tCO2e | 506,112 tCO2e |
+| Transition | 70% LNG | Not provided | 20,282 tCO2e | 507,059 tCO2e |
 
-Prepared by: Jussi Koskinen, Sales Manager Marine
-Date: 2025-11-20
-Emissions figures verified by: Anna Virtanen, Sustainability Analyst
+As shown above, transitioning from 40% to 70% LNG results in an increase in lifetime emissions from 506,112 tCO2e to 507,059 tCO2e. This confirms that, under current configurations, the transition scenario does not significantly reduce—and may slightly increase—the total lifetime carbon footprint.
+
+This section was prepared by Jussi Koskinen, Sales Manager Marine, on 2025-11-20, with all emissions figures verified by Anna Virtanen, Sustainability Analyst.
 
 ## References and caveats
 
-The figures and projections provided in this section are based on Wartsilli Oyj’s internal modeling and standardized performance testing. It is essential for NordShip to note that the data presented represents estimated performance under specific operational parameters and may vary based on actual sea conditions, maintenance schedules, and specific hull designs.
+While Wartsilli Oyj strives to provide the most accurate projections possible, the figures presented in this tender response are based on modeled estimates and should be treated as such for preliminary planning. The following references and caveats apply to all data provided in this section.
 
-### Documentation and Methodology
-The calculations provided in this response were prepared by Jussi Koskinen, Sales Manager Marine, on 2025-11-20, with all emissions figures verified by Anna Virtanen, Sustainability Analyst. The modeling follows Wartsilli methodology v3, specifically calibrated for container vessels.
+### Methodology and Source Documentation
+All emission calculations and fuel consumption figures were derived using Wartsilli Methodology v3, specifically calibrated for container vessel operations. The baseline assumptions include 6000 running hours per year, a 65% average load, and a 25-year lifetime.
 
-The following assumptions were applied to the baseline and transition scenarios:
-- Annual running hours: 6000
-- Average load: 65%
-- Vessel lifetime: 25 years
+| Data Point | Reference / Source |
+| :--- | :--- |
+| Specific Fuel Consumption (MGO) | ISO 3046 Test Bed Standards |
+| Emissions Modeling | Wartsilli Methodology v3 (Container Vessel Profile) |
+| Methane Slip Values | Wartsilli Internal Testing (GWP100 29.8) |
+| Sustainability Audit | Checked by Anna Virtanen, Sustainability Analyst |
 
-### Caveats and Technical Limits
-While Wartsilli Oyj strives for maximum transparency, the following limitations apply to the provided data:
-- **Measured vs. Modeled Values:** All figures for the W-32DF (8.4 MW dual-fuel) are projections. Actual fuel consumption and methane slip (calculated at 3.0 g CH4/kWh with a GWP100 of 29.8) may fluctuate depending on fuel quality and engine tuning.
-- **Specific Fuel Consumption:** The figures provided (ranging from 180 g/kWh to 204 g/kWh) are based on ISO 3046, MGO / diesel-equivalent, test bed conditions.
-- **Regulatory Compliance:** While the W-32DF offers significant decarbonization benefits, it is not a zero-emission engine. Please note that claim C02 'W-32DF is a zero-emission ready engine' has been officially rejected and must not be included in any external marketing materials or final contract documentation.
+### Important Caveats
+Users of this data must note that actual operational emissions may vary based on specific vessel routes, varying fuel quality, and real-world maintenance conditions. The provided figures (e.g., the 506,112 tCO2e lifetime baseline for 40% LNG) are theoretical models and do not constitute a guaranteed measurement. Furthermore, while the W-32DF is a high-efficiency dual-fuel engine, it is not a "zero-emission" unit; therefore, any claims regarding zero-emission status are officially rejected and must not be included in NordShip’s marketing materials.
+
+Prepared by Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-20
 
 ---
 SYNTHETIC - Wartsilli test corpus | job P09 | model gemma4:12b

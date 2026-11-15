@@ -1,147 +1,420 @@
 - id: S01
   name: Supplier A Oy
   category: castings
-  spend_eur: 8100000
+  spend_eur: 7050000
   basis: mass
   generic_factor: 2.0
   generic_factor_unit: tCO2e/t
-  mass_t: 4930
-- id: S02
-  name: Supplier B Oy
-  category: steel
-  spend_eur: 2900000
-  basis: mass
-  generic_factor: 2.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 4730
+  contact: Sofia Koivisto, Key Account Manager
+  mass_t: 4550
   pcf:
-    value: 1.57
-    unit: tCO2e/t
-    document: EPD
-    valid_until: '2028-06-30'
-- id: S03
-  name: Supplier C Oy
-  category: turbochargers
-  spend_eur: 17650000
-  basis: mass
-  generic_factor: 6.5
-  generic_factor_unit: tCO2e/t
-  mass_t: 5730
-  pcf:
-    value: 5.15
+    value: 1.31
     unit: tCO2e/t
     document: EPD
     valid_until: '2026-12-31'
+- id: S02
+  name: Supplier B Oy
+  category: steel
+  spend_eur: 19900000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Sofia Nyberg, Key Account Manager
+  mass_t: 3640
+  pcf:
+    value: 1.44
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S03
+  name: Supplier C Oy
+  category: turbochargers
+  spend_eur: 5150000
+  basis: mass
+  generic_factor: 6.5
+  generic_factor_unit: tCO2e/t
+  contact: Pekka Lehtonen, Key Account Manager
+  mass_t: 4780
+  pcf:
+    value: 5.24
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2028-06-30'
 - id: S04
   name: Supplier D Oy
   category: electronics
-  spend_eur: 7050000
+  spend_eur: 10550000
   basis: spend
   generic_factor: 0.35
   generic_factor_unit: kgCO2e/EUR
+  contact: Riikka Holm, Key Account Manager
 - id: S05
   name: Supplier E Oy
   category: fuel_injection
-  spend_eur: 13400000
+  spend_eur: 11650000
   basis: mass
   generic_factor: 5.0
   generic_factor_unit: tCO2e/t
-  mass_t: 5120
+  contact: Sofia Sjoberg, Key Account Manager
+  mass_t: 2940
   pcf:
-    value: 2.87
+    value: 2.8
     unit: tCO2e/t
     document: EPD
     valid_until: '2027-12-31'
 - id: S06
   name: Supplier F Oy
   category: crankshafts
-  spend_eur: 5200000
-  basis: mass
-  generic_factor: 2.4
-  generic_factor_unit: tCO2e/t
-  mass_t: 4080
-- id: S07
-  name: Supplier G Oy
-  category: piping
   spend_eur: 10950000
   basis: mass
-  generic_factor: 2.2
-  generic_factor_unit: tCO2e/t
-  mass_t: 2910
-  pcf:
-    value: 1.81
-    unit: tCO2e/t
-    document: EPD
-    valid_until: '2027-12-31'
-- id: S08
-  name: Supplier H Oy
-  category: automation_software
-  spend_eur: 18800000
-  basis: spend
-  generic_factor: 0.12
-  generic_factor_unit: kgCO2e/EUR
-- id: S09
-  name: Supplier I Oy
-  category: castings
-  spend_eur: 15200000
-  basis: mass
-  generic_factor: 2.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 5180
-- id: S10
-  name: Supplier J Oy
-  category: steel
-  spend_eur: 8550000
-  basis: mass
-  generic_factor: 2.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 2420
-  pcf:
-    value: 1.68
-    unit: tCO2e/t
-    document: EPD
-    valid_until: '2028-06-30'
-- id: S11
-  name: Supplier K Oy
-  category: turbochargers
-  spend_eur: 2550000
-  basis: mass
-  generic_factor: 6.5
-  generic_factor_unit: tCO2e/t
-  mass_t: 3410
-- id: S12
-  name: Supplier L Oy
-  category: electronics
-  spend_eur: 15950000
-  basis: spend
-  generic_factor: 0.35
-  generic_factor_unit: kgCO2e/EUR
-- id: S13
-  name: Supplier M Oy
-  category: fuel_injection
-  spend_eur: 14550000
-  basis: mass
-  generic_factor: 5.0
-  generic_factor_unit: tCO2e/t
-  mass_t: 1810
-- id: S14
-  name: Supplier N Oy
-  category: crankshafts
-  spend_eur: 14000000
-  basis: mass
   generic_factor: 2.4
   generic_factor_unit: tCO2e/t
-  mass_t: 1020
+  contact: Ville Koivisto, Key Account Manager
+  mass_t: 3080
   pcf:
-    value: 1.92
+    value: 1.76
     unit: tCO2e/t
     document: EPD
     valid_until: '2026-12-31'
-- id: S15
-  name: Supplier O Oy
+- id: S07
+  name: Supplier G Oy
   category: piping
-  spend_eur: 18250000
+  spend_eur: 14200000
   basis: mass
   generic_factor: 2.2
   generic_factor_unit: tCO2e/t
-  mass_t: 2600
+  contact: Elina Lehtonen, Key Account Manager
+  mass_t: 4080
+- id: S08
+  name: Supplier H Oy
+  category: automation_software
+  spend_eur: 18600000
+  basis: spend
+  generic_factor: 0.12
+  generic_factor_unit: kgCO2e/EUR
+  contact: Helena Lehtonen, Key Account Manager
+- id: S09
+  name: Supplier I Oy
+  category: bearings
+  spend_eur: 18450000
+  basis: mass
+  generic_factor: 3.1
+  generic_factor_unit: tCO2e/t
+  contact: Pekka Berg, Key Account Manager
+  mass_t: 4670
+- id: S10
+  name: Supplier J Oy
+  category: gaskets_seals
+  spend_eur: 5400000
+  basis: mass
+  generic_factor: 4.2
+  generic_factor_unit: tCO2e/t
+  contact: Sofia Heikkila, Key Account Manager
+  mass_t: 980
+- id: S11
+  name: Supplier K Oy
+  category: logistics_services
+  spend_eur: 6500000
+  basis: spend
+  generic_factor: 0.28
+  generic_factor_unit: kgCO2e/EUR
+  contact: Katja Holm, Key Account Manager
+- id: S12
+  name: Supplier L Oy
+  category: forgings
+  spend_eur: 13850000
+  basis: mass
+  generic_factor: 2.6
+  generic_factor_unit: tCO2e/t
+  contact: Sofia Lindqvist, Key Account Manager
+  mass_t: 670
+  pcf:
+    value: 1.74
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S13
+  name: Supplier M Oy
+  category: castings
+  spend_eur: 19550000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Pekka Lehtonen, Key Account Manager
+  mass_t: 3380
+- id: S14
+  name: Supplier N Oy
+  category: steel
+  spend_eur: 8750000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Sofia Aalto, Key Account Manager
+  mass_t: 4430
+- id: S15
+  name: Supplier O Oy
+  category: turbochargers
+  spend_eur: 16250000
+  basis: mass
+  generic_factor: 6.5
+  generic_factor_unit: tCO2e/t
+  contact: Annika Lehtonen, Key Account Manager
+  mass_t: 2030
+- id: S16
+  name: Supplier P Oy
+  category: electronics
+  spend_eur: 3000000
+  basis: spend
+  generic_factor: 0.35
+  generic_factor_unit: kgCO2e/EUR
+  contact: Pekka Koivisto, Key Account Manager
+- id: S17
+  name: Supplier Q Oy
+  category: fuel_injection
+  spend_eur: 3400000
+  basis: mass
+  generic_factor: 5.0
+  generic_factor_unit: tCO2e/t
+  contact: Annika Salonen, Key Account Manager
+  mass_t: 4030
+- id: S18
+  name: Supplier R Oy
+  category: crankshafts
+  spend_eur: 2400000
+  basis: mass
+  generic_factor: 2.4
+  generic_factor_unit: tCO2e/t
+  contact: Elina Lehtonen, Key Account Manager
+  mass_t: 4340
+  pcf:
+    value: 1.29
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S19
+  name: Supplier S Oy
+  category: piping
+  spend_eur: 15000000
+  basis: mass
+  generic_factor: 2.2
+  generic_factor_unit: tCO2e/t
+  contact: Mats Koivisto, Key Account Manager
+  mass_t: 4110
+  pcf:
+    value: 1.44
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S20
+  name: Supplier T Oy
+  category: automation_software
+  spend_eur: 11900000
+  basis: spend
+  generic_factor: 0.12
+  generic_factor_unit: kgCO2e/EUR
+  contact: Tomas Berg, Key Account Manager
+- id: S21
+  name: Supplier U Oy
+  category: bearings
+  spend_eur: 12150000
+  basis: mass
+  generic_factor: 3.1
+  generic_factor_unit: tCO2e/t
+  contact: Tomas Holm, Key Account Manager
+  mass_t: 990
+  pcf:
+    value: 1.82
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2026-12-31'
+- id: S22
+  name: Supplier V Oy
+  category: gaskets_seals
+  spend_eur: 4450000
+  basis: mass
+  generic_factor: 4.2
+  generic_factor_unit: tCO2e/t
+  contact: Helena Holm, Key Account Manager
+  mass_t: 1060
+- id: S23
+  name: Supplier W Oy
+  category: logistics_services
+  spend_eur: 12300000
+  basis: spend
+  generic_factor: 0.28
+  generic_factor_unit: kgCO2e/EUR
+  contact: Mats Lehtonen, Key Account Manager
+- id: S24
+  name: Supplier X Oy
+  category: forgings
+  spend_eur: 19500000
+  basis: mass
+  generic_factor: 2.6
+  generic_factor_unit: tCO2e/t
+  contact: Olli Aalto, Key Account Manager
+  mass_t: 4700
+  pcf:
+    value: 1.74
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2028-06-30'
+- id: S25
+  name: Supplier Y Oy
+  category: castings
+  spend_eur: 1400000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Pekka Berg, Key Account Manager
+  mass_t: 660
+  pcf:
+    value: 1.2
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2026-12-31'
+- id: S26
+  name: Supplier Z Oy
+  category: steel
+  spend_eur: 10700000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Tomas Heikkila, Key Account Manager
+  mass_t: 540
+- id: S27
+  name: Supplier AA Oy
+  category: turbochargers
+  spend_eur: 14200000
+  basis: mass
+  generic_factor: 6.5
+  generic_factor_unit: tCO2e/t
+  contact: Elina Heikkila, Key Account Manager
+  mass_t: 5340
+- id: S28
+  name: Supplier AB Oy
+  category: electronics
+  spend_eur: 3250000
+  basis: spend
+  generic_factor: 0.35
+  generic_factor_unit: kgCO2e/EUR
+  contact: Pekka Berg, Key Account Manager
+- id: S29
+  name: Supplier AC Oy
+  category: fuel_injection
+  spend_eur: 19450000
+  basis: mass
+  generic_factor: 5.0
+  generic_factor_unit: tCO2e/t
+  contact: Jari Aalto, Key Account Manager
+  mass_t: 1660
+- id: S30
+  name: Supplier AD Oy
+  category: crankshafts
+  spend_eur: 12050000
+  basis: mass
+  generic_factor: 2.4
+  generic_factor_unit: tCO2e/t
+  contact: Mats Nyberg, Key Account Manager
+  mass_t: 1370
+  pcf:
+    value: 1.44
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S31
+  name: Supplier AE Oy
+  category: piping
+  spend_eur: 4800000
+  basis: mass
+  generic_factor: 2.2
+  generic_factor_unit: tCO2e/t
+  contact: Katja Holm, Key Account Manager
+  mass_t: 3840
+  pcf:
+    value: 1.73
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2026-12-31'
+- id: S32
+  name: Supplier AF Oy
+  category: automation_software
+  spend_eur: 15500000
+  basis: spend
+  generic_factor: 0.12
+  generic_factor_unit: kgCO2e/EUR
+  contact: Riikka Lehtonen, Key Account Manager
+- id: S33
+  name: Supplier AG Oy
+  category: bearings
+  spend_eur: 10450000
+  basis: mass
+  generic_factor: 3.1
+  generic_factor_unit: tCO2e/t
+  contact: Jari Sjoberg, Key Account Manager
+  mass_t: 5210
+- id: S34
+  name: Supplier AH Oy
+  category: gaskets_seals
+  spend_eur: 15350000
+  basis: mass
+  generic_factor: 4.2
+  generic_factor_unit: tCO2e/t
+  contact: Ville Lehtonen, Key Account Manager
+  mass_t: 1910
+- id: S35
+  name: Supplier AI Oy
+  category: logistics_services
+  spend_eur: 6150000
+  basis: spend
+  generic_factor: 0.28
+  generic_factor_unit: kgCO2e/EUR
+  contact: Riikka Salonen, Key Account Manager
+- id: S36
+  name: Supplier AJ Oy
+  category: forgings
+  spend_eur: 3350000
+  basis: mass
+  generic_factor: 2.6
+  generic_factor_unit: tCO2e/t
+  contact: Ville Sjoberg, Key Account Manager
+  mass_t: 550
+- id: S37
+  name: Supplier AK Oy
+  category: castings
+  spend_eur: 14550000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Olli Salonen, Key Account Manager
+  mass_t: 2780
+  pcf:
+    value: 1.07
+    unit: tCO2e/t
+    document: EPD
+    valid_until: '2027-12-31'
+- id: S38
+  name: Supplier AL Oy
+  category: steel
+  spend_eur: 12350000
+  basis: mass
+  generic_factor: 2.0
+  generic_factor_unit: tCO2e/t
+  contact: Katja Nyberg, Key Account Manager
+  mass_t: 710
+- id: S39
+  name: Supplier AM Oy
+  category: turbochargers
+  spend_eur: 19550000
+  basis: mass
+  generic_factor: 6.5
+  generic_factor_unit: tCO2e/t
+  contact: Elina Aalto, Key Account Manager
+  mass_t: 4980
+- id: S40
+  name: Supplier AN Oy
+  category: electronics
+  spend_eur: 15050000
+  basis: spend
+  generic_factor: 0.35
+  generic_factor_unit: kgCO2e/EUR
+  contact: Olli Nyberg, Key Account Manager

@@ -1,0 +1,30 @@
+- id: K1
+  name: NordShip AS
+  country: false
+  contact: Erik Solberg, Technical Superintendent
+  segment: container
+- id: K2
+  name: BalticGrid S.A.
+  country: PL
+  contact: Marta Kowalczyk, Energy Projects Manager
+  segment: power_plant
+- id: K3
+  name: Aurora Cruises Oy
+  country: FI
+  contact: Liisa Rantanen, Fleet Technical Manager
+  segment: cruise
+- id: K4
+  name: Kvarken Line AB
+  country: SE
+  contact: Johan Berg, Newbuilding Manager
+  segment: container
+- id: K5
+  name: Celtic Ferries Ltd
+  country: IE
+  contact: Siobhan Byrne, Head of Fleet Decarbonisation
+  segment: cruise
+- id: K6
+  name: Hanse Container GmbH
+  country: DE
+  contact: Lukas Weber, Superintendent
+  segment: container

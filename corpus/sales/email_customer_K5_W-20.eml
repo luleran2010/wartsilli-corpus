@@ -1,0 +1,103 @@
+X-Synthetic: SYNTHETIC - Wartsilli test corpus | job CUSTMAIL-K5 | model gemma4:12b
+
+From: Jussi Koskinen, Sales Manager Marine
+To: Siobhan Byrne, Head of Fleet Decarbonisation, Celtic Ferries Ltd
+Date: 2025-11-21 11:00
+Subject: Re: W-20 for Celtic Ferries Ltd - fuel consumption and lifetime emissions
+
+Dear Siobhan,
+
+Thank you for your follow-up regarding the calculations for the Hanse Feeder.
+
+To clarify the data points you highlighted, I can confirm that the projections of 3,225 tCO2e per engine annually and the total lifetime emission of 80,618 tCO2e per engine over a 25-year period are correct based on the methodology v3. These figures were derived using the specific fuel consumption data for the 1.5 MW W-20 engines (MGO fuel) at a 60% average load and 5500 running hours per year.
+
+Regarding your query on methane slip, I would like to clarify that this is not applicable for the W-20 engines, as these units are designed for MGO fuel rather than gas mode.
+
+If you would like to discuss how these figures integrate into your broader fleet goals, I would be happy to arrange a call with our technical sustainability team. They can provide further context on the W-20 performance and discuss how these metrics align with your decarbonisation milestones for the Hanse Feeder. Please let me know your availability for next week.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Siobhan Byrne, Head of Fleet Decarbonisation, Celtic Ferries Ltd
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-19 08:10
+Subject: Re: W-20 for Celtic Ferries Ltd - fuel consumption and lifetime emissions
+
+Dear Jussi,
+
+Thank you for providing such a comprehensive breakdown of the fuel consumption figures for the W-20 engines. This data is incredibly helpful for our modeling.
+
+I have reviewed the calculations you provided based on the methodology v3. I noticed that your projections are built on a 60% average load and 5500 running hours per year, leading to the annual figure of 3,225 tCO2e per engine and a total lifetime emission of 80,618 tCO2e per engine over a 25-year period.
+
+Before I finalize these figures in our decarbonisation report, I would like to verify if these specific load and running-hour assumptions align with the projected operational profile of the Hanse Feeder. Based on our current route planning, we may see variations in the average load depending on seasonal demand. Could you confirm if these parameters represent the standard benchmark for these units in similar cruise ship applications?
+
+Kind regards,
+
+Siobhan Byrne
+Head of Fleet Decarbonisation
+Celtic Ferries Ltd
+
+-----Original message-----
+From: Jussi Koskinen, Sales Manager Marine
+To: Siobhan Byrne, Head of Fleet Decarbonisation, Celtic Ferries Ltd
+Date: 2025-11-17 14:45
+Subject: Re: W-20 for Celtic Ferries Ltd - fuel consumption and lifetime emissions
+
+Dear Siobhan,
+
+Thank you for your email regarding the Hanse Feeder. It is a pleasure to assist with your fleet decarbonisation strategy, and I completely understand the need for precise data when projecting emissions over a five-year cycle.
+
+To assist with your internal projections, I have compiled the specific fuel consumption figures for the two W-20 engines currently installed on the Hanse Feeder. As a reminder, these engines are 1.5 MW units designed for MGO fuel. The specific fuel consumption (SFC) figures are based on ISO 3046 standards for MGO (diesel-equivalent) conducted on our test bed.
+
+The fuel consumption curve for the W-20 is as follows:
+- 25% load: 224 g/kWh
+- 50% load: 206 g/kWh
+- 75% load: 199 g/kWh
+- 100% load: 205 g/kWh
+
+Regarding the lifetime emissions projections you requested, I have calculated these figures using our internal methodology v3. For the purpose of these calculations, I have applied the following assumptions based on the operational profile of the Hanse Feeder:
+- Annual running hours: 5,500 hours
+- Average load: 60%
+- Total vessel lifetime: 25 years
+
+Based on these specific parameters, the figures per engine are as follows:
+- Annual emissions: 3,225 tCO2e
+- Total lifetime emissions: 80,618 tCO2e
+
+Please note that as these are MGO-fueled units, methane slip in gas mode is not applicable to these figures. 
+
+I hope this detailed breakdown provides the clarity needed for your reporting. If you require any further adjustments to the load assumptions or if you would like to see how these figures compare against our larger W-46F units—which currently hold our lowest specific fuel consumption at 179 g/kWh at 75% load—please do not hesitate to reach out.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Siobhan Byrne, Head of Fleet Decarbonisation, Celtic Ferries Ltd
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-14 09:30
+Subject: W-20 for Celtic Ferries Ltd - fuel consumption and lifetime emissions
+
+Dear Jussi,
+
+I hope you are having a productive week.
+
+As part of our ongoing fleet decarbonisation strategy for the upcoming five-year cycle, I am currently refining our internal emissions projections for the Hanse Feeder. To ensure our data is as accurate as possible, I would appreciate it if you could provide a detailed breakdown of the fuel consumption and lifetime emissions figures for the two W-20 engines installed on the vessel.
+
+While we have the basic technical specifications, we need to see the specific calculations used to arrive at the lifetime totals. Could you please confirm the specific assumptions used in your latest methodology? Specifically, we are looking to verify the annual running hours, the average load percentage used for these calculations, and the projected vessel lifetime.
+
+Having these figures clearly documented will allow our team to align our internal reporting with Wartsilli's official data. We want to ensure that our carbon footprint projections for the Hanse Feeder are fully consistent with your technical benchmarks.
+
+Thank you in advance for your assistance with this. I look forward to hearing from you.
+
+Best regards,
+
+Siobhan Byrne
+Head of Fleet Decarbonisation
+Celtic Ferries Ltd

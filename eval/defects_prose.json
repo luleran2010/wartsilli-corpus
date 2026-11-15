@@ -8,12 +8,12 @@
   },
   {
     "job": "P04",
-    "path": "procurement/email_S02_footprint.eml",
+    "path": "procurement/email_S01_footprint.eml",
     "type": "conflicting_value",
-    "field": "suppliers.S02.pcf.value",
-    "true_value": "1.57",
-    "document_value": "1.85",
-    "authoritative_source": "procurement/EPD_summary_S02.md"
+    "field": "suppliers.S01.pcf.value",
+    "true_value": "1.31",
+    "document_value": "1.55",
+    "authoritative_source": "procurement/EPD_summary_S01.md"
   },
   {
     "job": "P05",
@@ -45,15 +45,79 @@
     "current_source": "sustainability/methodology_note_cat11_v3.md"
   },
   {
-    "job": "EPDOLD-S05",
-    "path": "procurement/archive/EPD_summary_S05_2021.md",
+    "job": "EPDOLD-S31",
+    "path": "procurement/archive/EPD_summary_S31_2021.md",
     "type": "outdated_version",
     "rule": "superseded_epd",
-    "target": "S05",
-    "field": "suppliers.S05.pcf.value",
-    "true_value": 2.87,
-    "document_value": 3.59,
+    "target": "S31",
+    "field": "suppliers.S31.pcf.value",
+    "true_value": 1.73,
+    "document_value": 2.16,
     "document_valid_until": "2024-06-30",
-    "authoritative_source": "procurement/EPD_summary_S05.md"
+    "authoritative_source": "procurement/EPD_summary_S31.md"
+  },
+  {
+    "job": "EPDOLD-S24",
+    "path": "procurement/archive/EPD_summary_S24_2021.md",
+    "type": "outdated_version",
+    "rule": "superseded_epd",
+    "target": "S24",
+    "field": "suppliers.S24.pcf.value",
+    "true_value": 1.74,
+    "document_value": 2.17,
+    "document_valid_until": "2024-06-30",
+    "authoritative_source": "procurement/EPD_summary_S24.md"
+  },
+  {
+    "job": "SUPMAIL-S03",
+    "path": "procurement/email_S03_footprint.eml",
+    "type": "conflicting_value",
+    "rule": "conflicting_supplier_email",
+    "target": "S03",
+    "field": "suppliers.S03.pcf.value",
+    "true_value": 5.24,
+    "document_value": 6.41,
+    "authoritative_source": "procurement/EPD_summary_S03.md"
+  },
+  {
+    "job": "SUPMAIL-S02",
+    "path": "procurement/email_S02_footprint.eml",
+    "type": "conflicting_value",
+    "rule": "conflicting_supplier_email",
+    "target": "S02",
+    "field": "suppliers.S02.pcf.value",
+    "true_value": 1.44,
+    "document_value": 1.61,
+    "authoritative_source": "procurement/EPD_summary_S02.md"
+  },
+  {
+    "job": "CUSTMAIL-K3",
+    "path": "sales/email_customer_K3_W-32DF.eml",
+    "type": "unsupported_claim",
+    "rule": "rejected_claim_customer_email",
+    "target": "K3",
+    "claim_id": "C02"
+  },
+  {
+    "job": "CUSTMAIL-K6",
+    "path": "sales/email_customer_K6_W-32DF.eml",
+    "type": "outdated_version",
+    "rule": "outdated_assumption_customer_email",
+    "target": "K6",
+    "field": "assumptions.container.avg_load_pct",
+    "document_value": 70,
+    "current_value": 65,
+    "current_version": "v3"
+  },
+  {
+    "job": "SERV-V11",
+    "path": "fleet/service_reports/V11_service_report_2025.md",
+    "type": "conflicting_value",
+    "rule": "service_report_mismatch",
+    "target": "V11",
+    "field": "vessels.V11.avg_load_2025_pct",
+    "true_value": 63.2,
+    "document_value": 72.3,
+    "authoritative_source": "fleet/telemetry/V11_Saimaa_Runner_2025.csv"
   }
 ]
