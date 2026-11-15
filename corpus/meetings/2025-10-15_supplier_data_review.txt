@@ -1,0 +1,106 @@
+SUPPLIER CARBON DATA REVIEW
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-10-15
+
+HEADER AND ATTENDEES
+Date: 2025-10-15
+Meeting: Supplier carbon data review
+Location: Meeting room Saimaa
+Time: 10:00-11:00
+
+Attendees:
+| Name | Role |
+| --- | --- |
+| Laura Mäkelä | Category Buyer Castings |
+| Anna Virtanen | Sustainability Analyst |
+| Heidi Nieminen | Head of Sustainability |
+| Sanna Heikkinen | Project Coordinator (Note taker) |
+
+Agenda:
+- Review current data coverage for Category 1
+- Analyze questionnaire results and discrepancies
+- Establish rules for data hierarchy (EPD vs. Questionnaire)
+- Define follow-up actions for missing data
+
+1. COVERAGE OF SUPPLIER DATA
+*   Current status of Category 1 coverage:
+    *   Current estimate for Category 1 is 140,174 tCO2e.
+    *   Total spend coverage analysis:
+        *   Suppliers with a verified EPD: 39.0% of spend.
+        *   Remaining spend: Uses generic or spend-based factors.
+    *   Need to bridge the gap for the 61.0% not covered by verified EPDs to improve accuracy of the 140,174 tCO2e figure.
+
+*   Questionnaire status (sent September):
+    *   Most suppliers with an EPD have already submitted.
+    *   Two specific suppliers without footprint data responded with 'not available'—need to see if we can push for better estimates or if we stick to spend-based factors for these.
+
+*   Data reliability:
+    *   Anna flagged that some questionnaire answers seem inconsistent with previous publications. 
+    *   Concerns about "cherry-picked" data or outdated figures in the returns.
+    *   Need to ensure the 140,174 tCO2e calculation isn't skewed by these discrepancies.
+    *   Discussion on whether to weight the questionnaire data differently if the variance is high.
+
+*   Summary table of current coverage:
+
+| Source Type | Spend Coverage | Status |
+| --- | --- | --- |
+| Verified EPD | 39.0% | Primary Source |
+| Generic/Spend-based | 61.0% | Secondary/Estimate |
+
+2. QUESTIONNAIRE RESULTS
+*   Overview of responses received since September:
+    *   Good engagement from the 15 key suppliers in scope.
+    *   Most of the suppliers that already have a verified EPD have completed the questionnaire.
+    *   Two suppliers without footprint data specifically marked their answers as 'not available'. 
+    *   Still waiting on a few others to get back to us before the deadline.
+
+*   Data consistency issues:
+    *   Anna flagged several discrepancies during the preliminary review.
+    *   Some figures in the questionnaire responses don't seem to align with the historical data or the figures published in previous reports.
+    *   Need to be careful about using these numbers directly because they might skew the 140,174 tCO2e estimate.
+    *   Possible reasons for inconsistency: 
+        *   Outdated internal data from the supplier side.
+        *   Difference in calculation boundaries (Scope 1 vs Scope 2).
+        *   Reporting errors during the manual entry process.
+
+*   Next steps for verification:
+    *   Anna will need to do a deep dive into the outliers.
+    *   Cross-referencing the questionnaire data against the existing EPDs where they overlap.
+    *   If the questionnaire says one thing and the EPD says another, we need a clear rule on which one takes precedence. 
+    *   Heidi wants to make sure we aren't just taking "not available" at face value if we can get more info.
+
+3. RULES FOR USING SUPPLIER FIGURES
+*   Discussion on data hierarchy:
+    *   Need to decide how to handle cases where questionnaire data conflicts with existing EPD figures.
+    *   Anna raised concerns about consistency—some questionnaire answers look "off" compared to previous publications.
+    *   Agreed on a "Hierarchy of Truth" for the 140,174 tCO2e estimate.
+
+*   Agreed Rules (Effective 2025-10-15):
+    *   Rule 1: Verified EPD is the primary source. If a supplier has a verified EPD, we use that value regardless of what they put in the questionnaire.
+    *   Rule 2: Questionnaire values are only used as a secondary source if no verified EPD exists for that specific product/service.
+    *   Rule 3: For the 61.0% of spend currently using generic/spend-based factors, we prioritize questionnaire data to replace the generic figures.
+
+| Source Priority | Condition | Action |
+| :--- | :--- | :--- |
+| Verified EPD | Available | Use EPD value |
+| Questionnaire | No EPD available | Use Questionnaire value |
+| Generic/Spend-based | No EPD & No Questionnaire | Keep as is (temporary) |
+
+*   Side note: Need to make sure Laura's team knows these rules so they don't manually override EPD data with questionnaire numbers during the final merge.
+
+DECISIONS AND ACTION ITEMS
+Summary of final decisions reached during the meeting:
+*   **Data Hierarchy:** We are officially adopting the EPD-first approach. If a supplier provides a verified EPD, that figure takes precedence over any data provided in the carbon questionnaire. Questionnaire values will only be utilized as a fallback for suppliers who do not have a verified EPD.
+*   **Carbon Estimate:** The current estimate for Category 1 remains 140,174 tCO2e pending the final data reconciliation.
+*   **Data Integrity:** Any discrepancies between the questionnaire and previous publications must be flagged for manual review before being finalized in the report.
+
+| Action Item | Owner | Deadline |
+| :--- | :--- | :--- |
+| Follow up with outstanding suppliers to collect missing questionnaires | Laura Mäkelä | 2025-10-31 |
+| Cross-check submitted questionnaire answers against existing EPDs for consistency | Anna Virtanen | 2025-10-31 |
+| Finalize Category 1 carbon footprint summary | Sanna Heikkinen | 2025-11-15 |
+
+**Open Question:**
+How should we handle the remaining suppliers who answered 'not available' and have no footprint data? Do we stick with the generic factors or push for a secondary data collection method?
+
+[SYNTHETIC - Wartsilli test corpus | job P11 | model gemma4:12b]

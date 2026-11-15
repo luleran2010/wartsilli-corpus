@@ -5,81 +5,77 @@ Date: 2025-11-10
 
 ## Background and project description
 
+NordShip AS is a leading Norwegian shipowner committed to the highest standards of maritime excellence and environmental stewardship. As part of our long-term corporate strategy to lead the maritime industry toward a low-carbon future, we have established rigorous decarbonisation commitments. These goals necessitate a comprehensive overhaul of our fleet’s operational profile and a strict selection process for all primary propulsion components.
 
-NordShip AS is a Norwegian-based shipowner committed to leading the maritime industry toward a low-carbon future. As part of our overarching corporate strategy to achieve net-zero operations, we are actively seeking to minimize the carbon footprint of our fleet throughout its entire lifecycle. This commitment is driven by both regulatory pressures and our internal decarbonisation targets, which necessitate a rigorous evaluation of the environmental impact of all primary propulsion systems.
+This tender relates specifically to our upcoming newbuilding programme involving two 1,800 TEU container feeders. These vessels are scheduled for delivery in 2028 and are intended for high-frequency operations within the Northern Europe trade routes. Given the intensive operational cycle of these feeders, the efficiency and emission profile of the main engine are paramount to meeting our corporate targets.
 
-This tender pertains to the procurement of main engines for a newbuilding programme consisting of two 1,800 TEU container feeders. These vessels are scheduled for delivery in 2028 and will be primarily deployed for short-sea shipping routes within Northern Europe. Given the high frequency of operations in these regions, the efficiency and emission profile of the main engine are critical factors in our operational feasibility.
+The primary objective of this tender is to identify an engine solution that minimizes the total environmental footprint over the vessel's service life. We require full transparency regarding the lifecycle emissions produced by the hardware supplied. To ensure a standardized comparison, all bidders must provide data aligned with the GHG Protocol Scope 3 Category 11 logic, as NordShip reports these specific emissions as its own Scope 1.
 
-The project requirements are summarized in the table below:
+### Project Overview Summary
 
-| Project Component | Specification |
+| Project Attribute | Specification |
 | :--- | :--- |
-| Vessel Type | 1,800 TEU Container Feeder |
+| Vessel Type | Container Feeder |
+| Capacity | 1,800 TEU |
 | Quantity | 2 Units |
 | Delivery Date | 2028 |
 | Primary Operating Region | Northern Europe |
-| Environmental Weighting | 25% of the total technical score |
+| Environmental Weighting | 25% of total technical score |
 
-Bidders are expected to provide comprehensive data that aligns with the GHG Protocol Scope 3 Category 11 logic, as NordShip AS reports these specific emissions as its own Scope 1. All submissions must be received by the deadline of 2026-01-31.
+The deadline for the submission of all requested environmental data and technical specifications is 2026-01-31. All submissions will be reviewed by the procurement team to ensure they meet the rigorous demands of our sustainability framework.
 
 ## Environmental requirements
 
+NordShip AS requires all bidders to provide a comprehensive environmental profile for the main engines proposed for the two 1,800 TEU container feeders. As these vessels are scheduled for delivery in 2028 and will operate primarily in Northern European waters, precise carbon accounting is non-negotiable for our corporate compliance.
 
-NordShip AS requires a comprehensive and transparent lifecycle assessment of the proposed main engine units. As a primary component of our procurement criteria, the environmental performance of the engine will be weighted at 25% of the total technical score. All data provided must align with the GHG Protocol Scope 3 Category 11 logic, as NordShip AS reports these specific emissions as our own Scope 1 figures.
+Bidders must provide the following data points to be included in the technical evaluation:
 
-Bidders must provide a granular breakdown of the following metrics:
-
-| Required Metric | Specification & Context |
+| Required Data Point | Description and Specification |
 | :--- | :--- |
-| **Lifetime tCO2e per engine** | Total carbon dioxide equivalent emissions over the projected operational life of the vessel. |
-| **Annual tCO2e** | Projected annual emissions based on the specific operational profile of Northern Europe feeder routes. |
-| **Lifetime fuel consumption** | Total volume of fuel consumed, categorized by fuel type, throughout the engine's service life. |
-| **Methane slip** | Precise quantification of methane emissions, particularly relevant for bio-LNG or LNG fuel configurations. |
-| **Operational Assumptions** | Detailed breakdown of load factors, annual running hours, and projected lifetime years. |
-| **Fuel Mix** | The specific proportions of fuels used in the calculation of the above figures. |
-| **Data Sources** | Verification of the methodology, software, or empirical testing used to derive these values. |
+| Lifetime tCO2e per engine | Total estimated carbon dioxide equivalent emissions over the full operational life of the engine. |
+| Annual tCO2e | Projected annual emissions based on standard operational profiles. |
+| Lifetime fuel consumption | Total volume of fuel consumed over the engine's estimated service life. |
+| Methane slip | Quantified methane leakage rates for engines utilizing LNG or dual-fuel configurations. |
+| Assumptions and Methodology | Detailed breakdown of load factors, annual running hours, total lifetime, and specific fuel mix. |
+| Data Sources | Primary sources, certifications, or laboratory test results used to derive the figures. |
 
-These requirements are non-negotiable. Accurate data on methane slip and lifetime fuel consumption is critical for our internal decarbonisation auditing. Furthermore, the transparency of the "Operational Assumptions" allows NordShip AS to verify that the engine performance aligns with our specific 1,800 TEU feeder requirements. Any discrepancies in data sources or methodology will result in a significant reduction in the technical score.
+It is imperative that these figures are calculated using the GHG Protocol Scope 3 Category 11 logic, as NordShip AS reports these specific emissions as our own Scope 1. We require full transparency regarding the assumptions used; specifically, we need to see how load variations and running hours influence the final tCO2e. Methane slip data is a critical requirement for our fleet's decarbonisation roadmap. Failure to provide granular data or use of generalized estimates will result in a lower technical score. This environmental section carries a weighting of 25% of the total technical score. All data must be submitted by the deadline of 2026-01-31.
 
 ## Required data format
 
+To ensure consistency across all bids and to facilitate a standardized comparison during the technical evaluation, all bidders are required to populate the provided data framework exactly as presented. NordShip AS utilizes the GHG Protocol Scope 3 Category 11 logic for these calculations, as these emissions are reported as NordShip's own Scope 1 emissions. 
 
-To ensure a standardized and objective comparison across all bids, NordShip AS requires all bidders to populate the following data framework. The information provided must be exhaustive and reflect the specific operational profile of the two 1,800 TEU container feeders destined for Northern Europe operation with a scheduled delivery in 2028.
+Bidders must ensure that all figures provided are based on realistic operational profiles for the two 1,800 TEU container feeders operating in Northern European waters. It is imperative that the "Assumptions" column is populated with exhaustive detail, including specific load factors, annual running hours, the projected engine lifetime, and the specific fuel mix used for the calculation. Any deviation from standard maritime operational profiles must be clearly justified in the qualitative remarks section.
 
-Bidders are required to submit a comprehensive data sheet that accounts for the full lifecycle of the main engine unit. This must include, but is not limited to, the total lifetime fuel consumption, the projected annual tCO2e, and the total lifetime tCO2e per engine. It is mandatory that the supplier explicitly states all underlying assumptions used to calculate these figures. These assumptions must include the specific engine load profiles, total annual running hours, the planned engine lifetime (in years), and the specific fuel mix utilized for the calculations.
+The environmental section carries a weighting of 25% of the total technical score. Failure to provide complete data in the required format or any ambiguity in the calculation methodology may result in the disqualification of the bid or a significant reduction in the technical score.
 
-Furthermore, bidders must provide a specific quantified value for methane slip. For transparency and auditability, every figure provided in the table below must be accompanied by a citation of the primary data source (e.g., manufacturer test results, third-party certification, or validated simulation models).
+All submissions must be received by the deadline of 2026-01-31.
 
-The following table template must be completed in full and submitted as a primary annex to the technical proposal:
+### Required Data Submission Template
 
-| Parameter | Unit | Value | Assumptions (Load, Hours, Lifetime, Fuel Mix) | Data Source |
-| :--- | :--- | :--- | :--- | :--- |
-| Total Lifetime Fuel Consumption | Liters/m3 | | | |
-| Annual Fuel Consumption | Liters/m3 | | | |
-| Annual Emissions | tCO2e | | | |
-| Total Lifetime Emissions | tCO2e | | | |
-| Methane Slip | % | | | |
-| Engine Lifetime | Years | | | |
-| Annual Running Hours | Hours | | | |
-| Fuel Mix Composition | % | | | |
+The following table must be completed by the bidder and included in the technical proposal:
 
-All completed data must be submitted to the procurement department no later than 2026-01-31. Failure to provide the requested granularity or the required data sources will result in a non-compliant bid, as the environmental performance weighting of 25% of the total technical score cannot be accurately calculated without this specific data set.
+| Engine Model | Lifetime Fuel Consumption (m3) | Lifetime Emissions (tCO2e) | Annual Emissions (tCO2e) | Methane Slip (tCH4/year) | Primary Assumptions (Load, Hours, Lifetime, Fuel Mix) | Data Source/Methodology |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | | |
+| | | | | | | |
 
 ## Evaluation and submission
 
+The technical evaluation of the main engine tenders for the two 1,800 TEU container feeders will place significant emphasis on the environmental performance metrics provided in this section. NordShip AS has designated the environmental performance data as a critical component of the procurement process, and as such, this section will account for 25% of the total technical score.
 
-The evaluation of the environmental performance section will be conducted by the NordShip AS technical committee to determine the suitability of the proposed engine units for our 2028 delivery schedule. As stated previously, the environmental performance data will be weighted at 25% of the total technical score. High scores will be awarded to bidders who provide the most granular data, demonstrating the lowest possible lifetime tCO2e per engine while maintaining transparency regarding all underlying assumptions.
+Bidders must ensure that all submissions are fully compliant with the GHG Protocol Scope 3 Category 11 logic. It is imperative that the data provided aligns with our internal reporting standards, as NordShip AS reports these specific emissions as our own Scope 1 emissions. Any discrepancies in the calculation methodology or failure to provide the required data points—including methane slip and specific fuel mix assumptions—may result in a lower technical score or disqualification from the tender.
 
-Bidders must adhere strictly to the GHG Protocol Scope 3 Category 11 logic. Any submission that fails to account for the specific operational profile of the two 1,800 TEU container feeders or fails to provide a complete fuel mix and methane slip analysis will be subject to a technical non-compliance flag, which may result in the disqualification of the bid.
+The deadline for the submission of all environmental data and associated documentation is 2026-01-31. All inquiries regarding the data framework or the specific operational profiles for the Northern European routes must be directed to the procurement department.
 
-The deadline for the submission of all environmental data sheets and supporting documentation is 2026-01-31. All queries regarding the data framework or technical specifications should be directed to the designated procurement officer.
+### Submission Details
 
-| Submission Detail | Requirement |
+| Item | Specification |
 | :--- | :--- |
-| **Submission Deadline** | 2026-01-31 |
-| **Weighting Factor** | 25% of technical score |
-| **Reporting Framework** | GHG Protocol Scope 3 Category 11 |
-| **Primary Contact** | Ingrid Halvorsen, Procurement Officer, NordShip AS |
+| Submission Deadline | 2026-01-31 |
+| Evaluation Weighting | 25% of total technical score |
+| Reporting Framework | GHG Protocol Scope 3 Category 11 |
+| Contact Person | Ingrid Halvorsen, Procurement Officer, NordShip AS |
 
 ---
 SYNTHETIC - Wartsilli test corpus | job P06 | model gemma4:12b

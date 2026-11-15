@@ -1,8 +1,134 @@
 [
   {
+    "job": "P01",
+    "path": "sustainability/methodology_note_cat11_v3.md",
+    "words": 2139,
+    "problems": []
+  },
+  {
     "job": "P02",
     "path": "meetings/2025-08-21_assumptions_workshop.txt",
     "words": 1306,
+    "problems": []
+  },
+  {
+    "job": "P04",
+    "path": "procurement/email_S02_footprint.eml",
+    "words": 676,
+    "problems": []
+  },
+  {
+    "job": "P05",
+    "path": "sales/email_customer_W-32DF_offer.eml",
+    "words": 1088,
+    "problems": []
+  },
+  {
+    "job": "P06",
+    "path": "sales/tender_request_NordShip.md",
+    "words": 1104,
+    "problems": []
+  },
+  {
+    "job": "P07",
+    "path": "rnd/FAT_report_W-32DF_vs_W-26.md",
+    "words": 1409,
+    "problems": []
+  },
+  {
+    "job": "P08",
+    "path": "sustainability/Q3_2025_sustainability_update.md",
+    "words": 1383,
+    "problems": []
+  },
+  {
+    "job": "P09",
+    "path": "sales/tender_answer_NordShip_DRAFT.md",
+    "words": 1283,
+    "problems": []
+  },
+  {
+    "job": "P10",
+    "path": "sustainability/archive/methodology_note_cat11_v2.md",
+    "words": 1876,
+    "problems": []
+  },
+  {
+    "job": "P11",
+    "path": "meetings/2025-10-15_supplier_data_review.txt",
+    "words": 927,
+    "problems": []
+  },
+  {
+    "job": "P12",
+    "path": "sales/email_customer_W-46F_power_plant.eml",
+    "words": 970,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-20",
+    "path": "rnd/FAT_report_W-20.md",
+    "words": 1089,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-26",
+    "path": "rnd/FAT_report_W-26.md",
+    "words": 1185,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-32DF",
+    "path": "rnd/FAT_report_W-32DF.md",
+    "words": 1191,
+    "problems": []
+  },
+  {
+    "job": "FAT-W-46F",
+    "path": "rnd/FAT_report_W-46F.md",
+    "words": 1179,
+    "problems": []
+  },
+  {
+    "job": "EPD-S02",
+    "path": "procurement/EPD_summary_S02.md",
+    "words": 1051,
+    "problems": []
+  },
+  {
+    "job": "EPD-S03",
+    "path": "procurement/EPD_summary_S03.md",
+    "words": 983,
+    "problems": []
+  },
+  {
+    "job": "EPD-S05",
+    "path": "procurement/EPD_summary_S05.md",
+    "words": 1089,
+    "problems": []
+  },
+  {
+    "job": "EPD-S07",
+    "path": "procurement/EPD_summary_S07.md",
+    "words": 1037,
+    "problems": []
+  },
+  {
+    "job": "EPD-S10",
+    "path": "procurement/EPD_summary_S10.md",
+    "words": 1111,
+    "problems": []
+  },
+  {
+    "job": "EPD-S14",
+    "path": "procurement/EPD_summary_S14.md",
+    "words": 1121,
+    "problems": []
+  },
+  {
+    "job": "EPDOLD-S05",
+    "path": "procurement/archive/EPD_summary_S05_2021.md",
+    "words": 974,
     "problems": []
   }
 ]

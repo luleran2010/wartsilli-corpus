@@ -1,0 +1,100 @@
+X-Synthetic: SYNTHETIC - Wartsilli test corpus | job P12 | model gemma4:12b
+
+From: Jussi Koskinen, Sales Manager Marine
+To: Marta Kowalczyk, Energy Projects Manager, BalticGrid S.A.
+Date: 2025-11-18 10:05
+Subject: Re: W-46F for BalticGrid peaking plant - lifetime emissions
+
+Dear Marta,
+
+Thank you for your feedback regarding the operational profile of the BalticGrid S.A. project. I completely understand that for a peaking power plant, the actual running hours and load distribution may vary significantly from the standard assumptions used in our initial calculations.
+
+Regarding your point on the operational profile, it is important to note that the lifetime emissions for the W-46F engines scale roughly in proportion to the total running hours and the corresponding average load. Because our methodology v3 accounts for the specific fuel consumption at different load points—including the 177 g/kWh at 75% load which is our lowest in the portfolio—the emissions figures are quite sensitive to these variables.
+
+I would be happy to provide a revised calculation tailored to your specific peaking profile. If you can share your projected annual running hours and the expected average load percentage over the 30-year lifetime, I will work with Anna Virtanen, our Sustainability Analyst, to update the figures. This will ensure your Scope 1 planning is as accurate as possible.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Marta Kowalczyk, Energy Projects Manager, BalticGrid S.A.
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-17 08:15
+Subject: Re: W-46F for BalticGrid peaking plant - lifetime emissions
+
+Dear Jussi,
+
+Thank you very much for providing these detailed figures so quickly. Having the specific lifetime emissions broken down per engine is incredibly helpful for our internal reporting and helps us stay on track with our submission deadline.
+
+I have reviewed the data provided, which currently assumes 4000 running hours per year at an 80% average load over a 30-year lifetime. However, as this is a peaking power plant, there is a possibility that our actual operational profile will be more intermittent than the standard methodology suggests. 
+
+Could you please let me know how these figures would change if we were to operate with fewer running hours? Specifically, if we were to reduce the annual running hours, how would that impact the total lifetime fuel consumption of 219,940 t and the resulting 705,127 tCO2e per engine? Any sensitivity analysis you could provide would be greatly appreciated.
+
+Best regards,
+
+Marta Kowalczyk
+Energy Projects Manager, BalticGrid S.A.
+
+-----Original message-----
+From: Jussi Koskinen, Sales Manager Marine
+To: Marta Kowalczyk, Energy Projects Manager, BalticGrid S.A.
+Date: 2025-11-14 14:10
+Subject: Re: W-46F for BalticGrid peaking plant - lifetime emissions
+
+Dear Marta,
+
+Thank you for your email and for reaching out regarding the specific emissions data for the BalticGrid S.A. project. I understand how critical these figures are for your Scope 1 planning and the overall investment case for the new peaking power plant.
+
+To assist with your reporting, I have compiled the projected lifetime emissions based on our standard methodology v3 for power plants. For your records, these calculations are based on the four W-46F engines, each providing 12.9 MW of output using MGO fuel. 
+
+The specific fuel consumption (SFC) figures were pulled from our ISO 3046 test bed data (MGO / diesel-equivalent). To ensure your model is accurate, please note the following SFC values across the load spectrum:
+- 25% load: 202 g/kWh
+- 50% load: 186 g/kWh
+- 75% load: 177 g/kWh
+- 100% load: 180 g/kWh
+
+For the purpose of these lifetime projections, we have applied the following operational assumptions: a 30 years lifetime, 4000 running hours per year, and an 80% average load.
+
+Based on these parameters, the projected figures per engine are as follows:
+- Annual emissions: 23,504 tCO2e
+- Lifetime emissions: 705,127 tCO2e
+- Lifetime fuel consumption: 219,940 t
+
+I would also like to highlight that the W-46F is currently our most efficient option for this application. It carries our approved claim C04, which confirms that the W-46F has the lowest specific fuel consumption in the entire Wartsilli portfolio, specifically reaching 177 g/kWh at 75% load.
+
+Please note that these figures have been internally verified and checked by our Sustainability Analyst, Anna Virtanen, to ensure they meet the latest regulatory compliance standards for carbon reporting.
+
+Please let me know if you require any further documentation or if you would like to schedule a brief call to walk through these calculations in more detail.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Marta Kowalczyk, Energy Projects Manager, BalticGrid S.A.
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-12 09:40
+Subject: W-46F for BalticGrid peaking plant - lifetime emissions
+
+Dear Jussi,
+
+I hope you are having a productive week.
+
+I am currently finalizing the investment case and our internal Scope 1 planning for the new peaking power plant project. As part of our regulatory compliance and sustainability reporting, we need to provide a comprehensive overview of the projected lifetime emissions for the proposed installation.
+
+As you know, our project scope involves four W-46F engines, each providing 12.9 MW of output using MGO fuel. To ensure our projections align with Wartsilli’s official performance data, could you please provide the formal lifetime emissions figures per engine? 
+
+Specifically, we need to see the calculations based on the methodology v3 for power plants. We are currently factoring in 4000 running hours per year at an 80% average load over a 30-year lifetime. We would also appreciate a breakdown of the assumptions used to reach the figures of 705,127 tCO2e in lifetime emissions and 23,504 tCO2e in annual emissions per engine. Furthermore, please confirm if the lifetime fuel consumption of 219,940 t per engine is the basis for these estimates.
+
+Having these verified figures will be essential for our final submission to the board.
+
+Best regards,
+
+Marta Kowalczyk
+Energy Projects Manager
+BalticGrid S.A.

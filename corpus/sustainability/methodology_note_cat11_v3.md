@@ -5,70 +5,75 @@ Date: 2025-09-30
 
 ## Document control
 
+This methodology note serves as the official framework for calculating Scope 3 Category 11 emissions (use of sold products) for Wartsilli Oyj. It ensures that all calculations regarding the carbon footprint of delivered engines and power plants are performed consistently and are auditable for the 2025 reporting year. This document is a controlled internal record and must be updated following any significant change in fuel scenarios or fleet telemetry data.
 
-This methodology note establishes the standardized framework for calculating Scope 3 Category 11 emissions (Use of Sold Products) for Wartsilli Oyj. It serves as the primary internal reference for sustainability reporting and provides the necessary technical basis for external auditing. This document is subject to formal review and version control to ensure consistency in carbon accounting across all product lines.
+### Document Identification
 
-| Field | Details |
+| Attribute | Details |
 | :--- | :--- |
 | **Document Owner** | Anna Virtanen, Sustainability Analyst |
 | **Approver** | Heidi Nieminen, Head of Sustainability |
 | **Version** | v3 |
 | **Approval Date** | 2025-09-30 |
-| **Status** | Approved |
+| **Status** | Approved / Controlled |
 | **Supersedes** | Version v2 (Approved 2024-03-15) |
-| **Reference Docs** | ISO 3046, IPCC AR6 Guidelines |
+
+### Reference Documents
+This note refers to the following internal and external standards:
+*   Wartsilli Oyj Corporate Sustainability Report 2024
+*   ISO 3046 (Engine Performance Testing Standards)
+*   IPCC AR6 (Methane GWP100 values)
+*   Wartsilli Oyj Fleet Telemetry Database (2024-2025)
 
 ## Purpose and scope
 
+The primary purpose of this methodology note is to establish a standardized, transparent, and auditable framework for calculating Scope 3 Category 11 emissions (use of sold products) for Wartsilli Oyj. As a manufacturer of high-output marine engines and power plants, the company recognizes that the vast majority of its carbon footprint occurs during the operational life of its products. Reporting these emissions is critical for our commitment to the Science Based Targets initiative (SBTi) and for providing our clients with accurate lifecycle assessment (LCA) data.
 
-The primary objective of this methodology note is to establish a transparent, reproducible, and auditable framework for calculating Scope 3 Category 11 emissions (Use of Sold Products) for Wartsilli Oyj. As a manufacturer of high-performance marine engines and power plants, Wartsilli Oyj recognizes that the majority of its carbon footprint occurs during the operational phase of its products. Reporting these emissions is essential for our commitment to transparency, alignment with international sustainability standards, and providing accurate data to our stakeholders and clients regarding the lifecycle environmental impact of our technology.
+This methodology applies specifically to the reporting year 2025. The scope of this calculation is limited to direct use-phase emissions, defined as tank-to-wake CO2 emissions plus methane slip during gas operation. Indirect use-phase emissions are strictly excluded from this specific category to maintain a clear distinction between operational fuel combustion and broader logistical impacts.
 
-The scope of this document is specifically limited to the direct use-phase emissions of products delivered during the reporting year 2025. These calculations focus on "tank-to-wake" CO2 emissions, including methane slip for gas-operated engines. Indirect use-phase emissions (such as infrastructure construction or secondary logistics) are explicitly excluded from this boundary to maintain a focused analysis on the machinery's primary operation.
+The products included in the scope are as follows:
+- W-20 (1.6 MW)
+- W-26 (4.3 MW)
+- W-32DF (8.4 MW)
+- W-46F (12.9 MW)
 
-The products covered by this methodology are the W-26 (3.8 MW, fuel MGO) and the W-32DF (9.3 MW, dual-fuel MGO and LNG). The report covers a total of 54 units delivered in 2025, categorized by their primary application: container vessels, cruise ships, and power plants.
-
-This document serves as the mandatory internal reference for the Sustainability Department and the Finance Team during the preparation of the annual sustainability report. Furthermore, it provides the technical basis for external auditors to verify the integrity of the reported figures.
-
-| Scope Parameter | Description |
-| :--- | :--- |
-| **Reporting Year** | 2025 |
-| **Included Products** | W-26 (Marine), W-32DF (Marine/Power Plant) |
-| **Emission Boundary** | Direct use-phase (Tank-to-Wake) |
-| **Excluded Emissions** | Indirect use-phase emissions |
-| **Primary Stakeholders** | Sustainability Department, Internal Auditors, External Reviewers |
+These products are analyzed across various market segments, including container vessels, cruise ships, and stationary power plants. This document serves as the primary reference for the Sustainability Department, internal auditors, and external third-party verifiers. It ensures that the transition from version v2 to version v3 is documented with full traceability regarding changes in fleet telemetry and service contract alignments.
 
 ## Reporting boundary and calculation method
 
+**Author:** Anna Virtanen, Sustainability Analyst  
+**Date:** 2025-09-30
 
-The reporting boundary for Scope 3 Category 11 emissions is strictly limited to direct use-phase emissions, specifically "tank-to-wake" CO2 emissions and methane slip during gas operation. This means the calculation accounts for the carbon released from the point of fuel consumption to the exhaust. Indirect use-phase emissions, such as the carbon footprint associated with the extraction, refining, and transport of fuels to the vessel or power plant, are excluded from this specific scope and are accounted for under other categories of the Scope 3 inventory.
+The reporting boundary for Scope 3 Category 11 emissions is strictly limited to direct use-phase emissions generated by the products delivered by Wartsilli Oyj during the 2025 reporting year. This encompasses the "tank-to-wake" CO2 emissions and, specifically for dual-fuel configurations, the methane slip during gas operation. Indirect use-phase emissions, such as the carbon footprint of the fuel production process (well-to-tank), are excluded from this specific category to maintain consistency with the primary focus on operational output.
 
-The calculation methodology is designed to estimate the total lifetime emissions of the engines delivered in 2025. The logic follows a bottom-up approach where the emissions are derived from the technical specifications of the units, the operational profile of the customer segment, and the specific fuel consumption curves.
+The scope includes the following engine models delivered in 2025:
+- W-20 (1.6 MW)
+- W-26 (4.3 MW)
+- W-32DF (8.4 MW)
+- W-46F (12.9 MW)
 
-The calculation formula is as follows:
+Wartsilli Oyj utilizes a deterministic calculation model to estimate the total lifecycle emissions for each unit delivered. The calculation logic follows a standardized arithmetic progression to account for operational intensity, duration, and fuel characteristics.
 
-Units Sold x Rated Power x Load x Hours x Lifetime x Specific Fuel Consumption x Emission Factor + Methane Slip (for gas operation)
+The calculation formula for the total CO2e emissions per product unit is expressed as follows:
 
-The following table defines the variables used in this formula:
+Units Sold $\times$ Rated Power $\times$ Average Load $\times$ Running Hours per Year $\times$ Lifetime $\times$ Specific Fuel Consumption $\times$ Emission Factor $+$ Methane Slip (for gas operation)
 
-| Variable | Definition | Description |
-| :--- | :--- | :--- |
-| **Units Sold** | Number of units delivered | The total count of engines delivered in the reporting year (e.g., 24 units of W-26 and 30 units of W-32DF). |
-| **Rated Power** | Nominal power output | The maximum power capacity of the engine (e.g., 3.8 MW for W-26 or 9.3 MW for W-32DF). |
-| **Load** | Average operational load | The percentage of rated power typically utilized during the operation of the specific vessel or plant segment. |
-| **Hours** | Annual running hours | The estimated number of hours the engine operates per year based on segment-specific telemetry. |
-| **Lifetime** | Expected service life | The projected number of years the engine remains in operation before decommissioning. |
-| **Specific Fuel Consumption (SFC)** | Fuel consumed per unit of energy | Derived from test-bed curves (ISO 3046) representing the fuel mass required to produce one kWh of power. |
-| **Emission Factor** | CO2 conversion factor | The coefficient used to convert fuel mass to CO2 equivalent (e.g., 3.206 tCO2/t for MGO). |
-| **Methane Slip** | Fugitive methane | The additional CH4 emissions specifically for dual-fuel units (W-32DF) operating in gas mode. |
+Each component of the formula is defined as follows:
 
-By applying these parameters, Wartsilli Oyj ensures that the Scope 3 Category 11 data reflects the actual expected performance of our products across different maritime and industrial applications.
+1.  **Units Sold:** The physical count of engines delivered in the 2025 reporting period.
+2.  **Rated Power:** The maximum output capacity of the specific engine model in kilowatts (kW).
+3.  **Average Load:** The estimated percentage of rated power utilized during active operation, derived from fleet telemetry data.
+4.  **Running Hours per Year:** The estimated annual operational hours based on the application segment (e.g., container, cruise, or power plant).
+5.  **Lifetime:** The projected operational years of the engine before decommissioning, aligned with service contract standards.
+6.  **Specific Fuel Consumption (SFC):** The fuel consumed per unit of electricity or mechanical power produced, sourced from Wartsilli test-bed curves (ISO 3046).
+7.  **Emission Factor:** The carbon intensity of the specific fuel (MGO or LNG) used in the operation.
+8.  **Methane Slip:** For the W-32DF model, this accounts for the methane leakage during gas mode, calculated using the IPCC AR6 GWP100 of 29.8.
 
 ## Use-phase assumptions by segment
 
+To ensure consistency in our Scope 3 Category 11 calculations, Wartsilli Oyj categorizes products into specific operational segments. Each segment is assigned unique parameters regarding annual running hours, average load factors, and expected operational lifetimes. These parameters are utilized to distribute the total carbon footprint over the product's lifecycle.
 
-To ensure consistency in our Scope 3 Category 11 reporting, Wartsilli Oyj utilizes standardized operational assumptions for each primary product segment. These assumptions represent the projected lifecycle behavior of the engines and power plants delivered in 2025, used to calculate the total embodied emissions over the product's operational lifespan.
-
-The following table outlines the parameters used in methodology version v3:
+The following table summarizes the assumptions utilized in methodology version v3, approved on 2025-09-30:
 
 | Product Segment | Annual Running Hours | Average Load | Lifetime |
 | :--- | :--- | :--- | :--- |
@@ -76,85 +81,81 @@ The following table outlines the parameters used in methodology version v3:
 | Cruise Ships | 5500 | 60% | 25 years |
 | Power Plants | 4000 | 80% | 30 years |
 
-The rationale for these specific parameters is derived from a combination of historical performance data and contractual obligations. For the container vessel segment, the average load assumption was adjusted from 70% in version v2 to 65% in version v3. This change is directly informed by recent fleet telemetry data which indicated that container vessels operate at a lower sustained load than previously modeled.
+### Rationale for Segment Assumptions
 
-For the cruise ship segment, the assumptions remain unchanged from the previous version, maintaining a 60% average load and 5500 running hours per year.
+The parameters established in version v3 reflect a data-driven refinement of our previous estimates. The primary adjustments were made to the container vessel load factor and the power plant operational lifetime.
 
-The most significant adjustment in version v3 concerns the power plant segment. The assumed lifetime has been extended from 25 years to 30 years. This alignment ensures that our carbon accounting reflects the actual service contracts and maintenance cycles established by Wartsilli Oyj for stationary power plant installations. 
+For the container vessel segment, the average load was adjusted from 70% (used in v2) to 65% in v3. This change is based on recent fleet telemetry data provided by our primary maritime clients, which indicated that actual operating loads for containerized cargo are lower than previously modeled. This adjustment ensures that our Scope 3 reporting more accurately reflects the real-world energy demand of the W-20 and W-26 engines.
 
-All specific fuel consumption (SFC) figures used in these calculations are derived from our official test-bed curves (ISO 3046, MGO / diesel-equivalent, test bed). For example, the W-32DF engine is modeled at 180 g/kWh at 75% load. These inputs are critical for accurately scaling the emissions from the units delivered in 2025 (24 units of W-26 and 30 units of W-32DF) across their respective lifetimes.
+Regarding the power plant segment (associated with the W-32DF and W-46F models), the operational lifetime was increased from 25 years to 30 years. This revision aligns our carbon accounting with the standard long-term service contracts and maintenance agreements Wartsilli Oyj provides for stationary power generation. By extending the lifetime to 30 years, we distribute the embodied and use-phase emissions over a more realistic duration of utility. 
+
+The cruise ship parameters remained unchanged from v2, as current telemetry continues to support the 5500 running hours and 60% average load assumptions. All specific fuel consumption figures used in conjunction with these assumptions are derived from our standardized test-bed curves (ISO 3046, MGO / diesel-equivalent, test bed).
 
 ## Emission factors and fuel scenarios
 
+**Author:** Anna Virtanen, Sustainability Analyst  
+**Date:** 2025-09-30
 
-The calculation of Scope 3 Category 11 emissions relies on standardized emission factors and specific fuel consumption metrics derived from our internal test-bed curves. To maintain consistency with international standards, all calculations utilize the ISO 3046 test-bed curves for MGO and diesel-equivalent fuels. For example, the W-32DF engine is modeled with a specific fuel consumption of 180 g/kWh at 75% load.
+To maintain the integrity of the Scope 3 Category 11 calculations, Wartsilli Oyj utilizes standardized emission factors derived from international standards and specific engine performance data. For all products delivered in 2025, the specific fuel consumption (SFC) figures are extracted directly from our internal test-bed curves (ISO 3046, MGO / diesel-equivalent, test bed). For example, the W-32DF engine is calculated at a specific fuel consumption of 180 g/kWh at 75% load.
 
-Wartsilli Oyj applies the following direct emission factors for the primary fuels used in our 2025 product portfolio:
+The following emission factors are applied to the fuel types used across the product portfolio:
 
 | Fuel Type | Emission Factor (tCO2/t fuel) |
-|-----------|------------------------------|
-| MGO       | 3.206                         |
-| LNG       | 2.75                          |
+| :--- | :--- |
+| Marine Gas Oil (MGO) | 3.206 |
+| Liquefied Natural Gas (LNG) | 2.75 |
 
-For the W-32DF dual-fuel models, methane slip is accounted for during gas operation. Following the IPCC AR6 guidelines, a Methane GWP100 of 29.8 is applied. The specific methane slip for the W-32DF is calculated at 3.1 g CH4/kWh in gas mode.
+For the W-32DF dual-fuel models, the methodology accounts for methane slip during gas operation. In accordance with the IPCC AR6 report, a methane Global Warming Potential (GWP100) of 29.8 is applied. The specific methane slip for the W-32DF is calculated at 3.0 g CH4/kWh in gas mode.
 
-To reflect the evolving maritime and energy markets, two distinct fuel scenarios are modeled for the W-32DF units. The baseline scenario assumes a 40% LNG share over the product lifetime, reflecting current market penetration. The transition scenario reflects an accelerated shift toward gas, assuming 70% LNG over the lifetime. These scenarios allow Wartsilli Oyj to communicate the potential carbon reduction benefits of our dual-fuel technology to our clients and stakeholders.
+To provide a comprehensive view of the carbon footprint over the product's operational life, two fuel scenarios are modeled for the W-32DF units. The baseline scenario assumes a 40% LNG share over the lifetime, while the transition scenario reflects a more aggressive shift to 70% LNG. These scenarios are critical for comparing the long-term environmental impact of our dual-fuel technology against traditional MGO-only configurations.
 
 ## Changes from the previous version
 
+This section outlines the specific methodological adjustments implemented in version v3, which was approved on 2025-09-30, compared to the previous version v2 approved on 2024-03-15. The updates aim to increase the accuracy of our Scope 3 Category 11 reporting by aligning our mathematical models with observed operational data and contractual realities.
 
-This section details the technical and operational adjustments made between methodology version v2 (approved 2024-03-15) and the current version v3 (approved 2025-09-30). The primary objective of these revisions was to enhance the accuracy of our Scope 3 Category 11 projections by aligning our assumptions with real-world telemetry data and updated service contract agreements.
+The primary revisions concern the average load factors for container vessels and the expected operational lifetime for power plant installations. The following table summarizes these specific changes:
 
-The following table summarizes the specific parameter shifts for the 2025 delivery fleet:
+| Product Segment | Parameter | Version v2 (2024-03-15) | Version v3 (2025-09-30) |
+| :--- | :--- | :--- | :--- |
+| Container Vessels | Average Load | 70% | 65% |
+| Power Plants | Lifetime | 25 years | 30 years |
 
-| Product Segment | Parameter | Version v2 (2024-03-15) | Version v3 (2025-09-30) | Change Type |
-| :--- | :--- | :--- | :--- | :--- |
-| Container Vessels | Average Load | 70% | 65% | Decrease |
-| Cruise Ships | Average Load | 60% | 60% | No Change |
-| Power Plants | Lifetime | 25 years | 30 years | Increase |
+The downward adjustment of the average load factor for container vessels from 70% to 65% is based on a comprehensive review of fleet telemetry data provided by our key clients. This telemetry indicated that actual consumption patterns during transit and port operations are lower than the previous estimates. Conversely, the extension of the power plant lifetime from 25 years to 30 years reflects our updated long-term service contracts and the increased durability of the newer engine models.
 
-**Rationale for Adjustments**
-The primary driver for the modification of the container vessel average load from 70% to 65% was the analysis of fleet telemetry data. This data indicated that the actual operational load for our W-26 and W-32DF units in container applications is consistently lower than previously estimated. Regarding the power plant segment, the lifetime assumption was extended from 25 years to 30 years to align with our standard long-term service contracts and the increased durability of the heavy-duty power plant configurations.
-
-**Impact on Reported Emissions**
-These adjustments have resulted in a measurable shift in our reported Scope 3 Category 11 figures. When applying the v3 methodology to the 54 engines delivered in 2025 (24 units of W-26 and 30 units of W-32DF), the baseline total is 20,466,230 tCO2e. This represents a +2.0% increase compared to the v2 baseline of 20,063,314 tCO2e. The increase is primarily attributed to the extended 30-year lifetime of the power plant units, which outweighs the emission reduction gained from the lower container vessel load assumptions.
+These adjustments have a measurable impact on our reported figures. When applying the same 2025 delivery volumes to the v3 methodology, the baseline result is 29,084,493 tCO2e. This represents a +1.3% increase compared to the v2 baseline of 28,700,424 tCO2e. While the shift in load factor for container vessels slightly reduced the projected emissions, the extended lifetime for power plants significantly increased the total carbon footprint assigned to those assets over their lifecycle.
 
 ## Results summary
 
+**Author:** Anna Virtanen, Sustainability Analyst  
+**Date:** 2025-09-30
 
-The following section summarizes the calculated Scope 3 Category 11 emissions for the 2025 delivery cycle. These figures represent the direct use-phase emissions (tank-to-wake CO2 plus methane slip in gas operation) for the 54 units delivered in 2025, based on the methodology version v3 approved on 2025-09-30.
+### Results summary
 
-The results are divided into two primary scenarios: the baseline scenario and the transition scenario. The baseline scenario reflects the current industry standard for fuel mix, while the transition scenario models a higher adoption of LNG for the W-32DF units.
+The following table summarizes the Scope 3 Category 11 emissions for the reporting year 2025, calculated based on the methodology version v3 approved on 2025-09-30. These figures represent the direct use-phase emissions (tank-to-wake CO2 plus methane slip in gas operation) for the 88 engines delivered during the 2025 period.
 
-| Product Model | Units Delivered | Segment Breakdown | Baseline Scenario (tCO2e) | Transition Scenario (tCO2e) |
-| :--- | :--- | :--- | :--- | :--- |
-| W-26 (3.8 MW) | 24 | 18 container, 6 cruise | 5,183,696 | 5,183,696 |
-| W-32DF (9.3 MW) | 30 | 10 container, 8 cruise, 12 power plant | 15,282,534 | 15,352,745 |
-| **Total** | **54** | - | **20,466,230** | **20,536,441** |
+| Product Model | Units Delivered | Baseline Scenario (tCO2e) | Transition Scenario (tCO2e) |
+| :--- | :--- | :--- | :--- |
+| W-20 (1.6 MW) | 24 | 2,222,081 | - |
+| W-26 (4.3 MW) | 24 | 5,896,779 | - |
+| W-32DF (8.4 MW) | 30 | 13,775,674 | 13,811,226* |
+| W-46F (12.9 MW) | 10 | 7,189,959 | - |
+| **Total Category 11** | **88** | **29,084,493** | **29,126,980** |
 
-In the v3 baseline scenario, the total calculated emissions are 20,466,230 tCO2e. When compared to the previous v2 methodology (approved 2024-03-15), which yielded 20,063,314 tCO2e for the same deliveries, there is a recorded increase of +2.0%.
+*\*Note: The W-32DF transition scenario figure is embedded within the total transition sum.*
 
-A critical observation in these results is the comparison between the v3 transition scenario (20,536,441 tCO2e) and the v3 baseline scenario (20,466,230 tCO2e). The transition scenario shows a +0.3% increase in total emissions despite the higher LNG share (70% vs 40%). This is primarily attributed to the methane slip of 3.1 g CH4/kWh in gas mode. Given the methane GWP100 of 29.8 (IPCC AR6), the high global warming potential of methane slip partially offsets the lower CO2 emissions inherent in the LNG fuel scenario.
+The methodology note confirms that the total Category 11 result for the v3 baseline is 29,084,493 tCO2e. When compared against the previous version v2 (approved on 2024-03-15), the total emissions for the same deliveries increased by +1.3%, moving from 28,700,424 tCO2e to the current v3 baseline.
+
+A critical observation in the v3 results is the comparison between the baseline and transition scenarios for the W-32DF dual-fuel engines. While the transition scenario utilizes a higher LNG percentage (70% LNG over lifetime compared to 40% in the baseline), the total emissions increased by +0.1% (reaching 29,126,980 tCO2e). This marginal increase is attributed to the methane slip of 3.0 g CH4/kWh in gas mode. The high Global Warming Potential (GWP100) of 29.8 for methane significantly offsets the lower CO2 emissions associated with the increased LNG fuel share, highlighting the importance of methane slip management in our decarbonization strategy.
 
 ## Limitations and review cycle
 
+The Scope 3 Category 11 emissions reported in this document are subject to inherent uncertainties due to the nature of use-phase modeling. Because Wartsilli Oyj does not have direct oversight of the operational behavior of sold products, these figures rely on standardized assumptions regarding running hours, load factors, and expected operational lifetimes. While the transition from version v2 to v3 reflects a more accurate alignment with fleet telemetry and service contracts, the following limitations persist:
 
-The calculations presented in this methodology note are subject to inherent uncertainties associated with long-term projections. As the scope of these calculations covers the total lifetime of the products—ranging from 25 years for marine vessels to 30 years for power plants—the figures are highly sensitive to the assumed average load and annual running hours. While the v3 methodology incorporates updated telemetry data to refine these parameters, the use of test-bed curves (ISO 3046) to determine specific fuel consumption introduces a degree of variance compared to actual operational performance in diverse sea conditions.
+1.  **Data Granularity:** Emissions are calculated based on average load factors (e.g., 65% for container vessels) rather than real-time, vessel-specific fuel consumption.
+2.  **Estimation Variance:** The use of test-bed curves (ISO 3046) for specific fuel consumption may deviate from actual sea-state conditions or varying maritime maneuvers.
+3.  **Methane Slip:** Estimates for methane slip in gas operation for the W-32DF model are based on steady-state assumptions and may vary based on specific engine maintenance and tuning.
 
-Furthermore, the Scope 3 Category 11 results are dependent on the accuracy of the emission factors for MGO (3.206 tCO2/t fuel) and LNG (2.75 tCO2/t fuel), as well as the methane slip rate of 3.1 g CH4/kWh. External factors such as changes in global fuel quality and shifting maritime regulations may impact these figures.
-
-To ensure continued accuracy, Wartsilli Oyj adheres to the following review cycle:
-
-| Action Item | Frequency | Responsible Party |
-| :--- | :--- | :--- |
-| Data Validation | Quarterly | Sustainability Department |
-| Methodology Review | Annual | Sustainability Committee |
-| Version Update | As required | Sustainability Analyst |
-
-The next formal review of this methodology is scheduled for 2026-09-30 to incorporate updated fleet telemetry and revised service contract data.
-
-**Document Owner:** Anna Virtanen, Sustainability Analyst
-**Approver:** Heidi Nieminen, Head of Sustainability
+Wartsilli Oyj commits to an annual review of this methodology. The Sustainability Department will evaluate operational data, updated IPCC emission factors, and new fleet telemetry to refine the parameters for the subsequent reporting year. The next formal review of this methodology is scheduled for 2026-03-15.
 
 ---
 SYNTHETIC - Wartsilli test corpus | job P01 | model gemma4:12b
