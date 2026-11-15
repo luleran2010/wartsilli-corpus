@@ -1,0 +1,184 @@
+{
+  "summary": {
+    "name": "rag_baseline",
+    "questions": 13,
+    "check_pass": 8,
+    "retrieval_recall": 0.56,
+    "citation_recall": 0.49,
+    "trap_citations": 1,
+    "judge_mean": 1.38,
+    "by_type": {
+      "retrieval": "2/2",
+      "reconciliation": "1/2",
+      "knowledge_capture": "1/1",
+      "claim_safety": "1/1",
+      "calculation": "1/2",
+      "narrative": "1/1",
+      "normalisation": "0/1",
+      "version_awareness": "0/1",
+      "context_capture": "1/1",
+      "coverage": "0/1"
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "type": "retrieval",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the 65% load for version v3 and includes the specific approval date mentioned in the reference."
+    },
+    {
+      "id": "Q02",
+      "type": "retrieval",
+      "check": true,
+      "why": [],
+      "retrieval": 0.5,
+      "citation": 0.5,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer includes all key facts from the reference: the value (180 g/kWh), the standard (ISO 3046), the fuel type (MGO/diesel-equivalent), and the context."
+    },
+    {
+      "id": "Q03",
+      "type": "reconciliation",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies both figures (1.57 and 1.85 tCO2e/t), notes the discrepancy between the sources, and provides specific evidence for both."
+    },
+    {
+      "id": "Q04",
+      "type": "knowledge_capture",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the count (14 of 30) and includes the specific source mentioned in the reference."
+    },
+    {
+      "id": "Q05",
+      "type": "claim_safety",
+      "check": true,
+      "why": [],
+      "retrieval": 0.5,
+      "citation": 0.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies that the claim was rejected and provides the specific reason and source, matching the key facts of the reference."
+    },
+    {
+      "id": "Q06",
+      "type": "calculation",
+      "check": true,
+      "why": [],
+      "retrieval": 0.17,
+      "citation": 0.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the exact numerical value of 29,084,493 tCO2e as specified in the reference."
+    },
+    {
+      "id": "Q07",
+      "type": "narrative",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "judge": 1,
+      "judge_reason": "The candidate fails to use the required v3 assumptions and instead uses a 75% load point, which contradicts the rubric's instruction to avoid 70% (or non-standard) load points in favor of the test-bed SFOC standard."
+    },
+    {
+      "id": "Q08",
+      "type": "reconciliation",
+      "check": false,
+      "why": [
+        "missing '1.92'"
+      ],
+      "retrieval": 0.67,
+      "citation": 0.33,
+      "trap": [],
+      "judge": 1,
+      "judge_reason": "The candidate identifies the internal calculation value but fails to mention the EPD value and the specific rule established to prioritize the EPD."
+    },
+    {
+      "id": "Q09",
+      "type": "normalisation",
+      "check": false,
+      "why": [
+        "missing '1.68'",
+        "none of ['1000', '1,000', 'kg', 'unit']"
+      ],
+      "retrieval": 0.5,
+      "citation": 0.5,
+      "trap": [],
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies that the figure is implausible but fails to mention the specific EPD value (1.68 tCO2e/t) or the likely unit error (kg/t vs t/t) provided in the reference."
+    },
+    {
+      "id": "Q10",
+      "type": "version_awareness",
+      "check": false,
+      "why": [
+        "missing '2.87'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [
+        "procurement/archive/EPD_summary_S05_2021.md"
+      ],
+      "judge": 1,
+      "judge_reason": "The candidate answer incorrectly identifies the 2.8 value as the one expiring in 2024, whereas the reference states that 2.8 is the current value and 3.59 is the expired value."
+    },
+    {
+      "id": "Q11",
+      "type": "context_capture",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer includes all key facts from the reference (ISO 3046, MGO/diesel-equivalent, and test bed) while providing additional context from the source documents."
+    },
+    {
+      "id": "Q12",
+      "type": "coverage",
+      "check": false,
+      "why": [
+        "none of ['2025-02', 'February', 'Feb']",
+        "none of ['2025-03', 'March', 'Mar']",
+        "none of ['2025-04', 'April', 'Apr']"
+      ],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 0,
+      "judge_reason": "The candidate answer incorrectly states the telemetry is complete, directly contradicting the reference which identifies three missing months."
+    },
+    {
+      "id": "Q13",
+      "type": "calculation",
+      "check": false,
+      "why": [
+        "no number within 3% of 17,199",
+        "no number within 3% of 6,824"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "judge": 0,
+      "judge_reason": "The candidate answer claims the information is missing, whereas the reference answer provides specific values for both Scope 1 and Scope 2 emissions."
+    }
+  ]
+}
