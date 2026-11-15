@@ -33,8 +33,7 @@ write the request down (section 9.3) and it will be produced there.
 3. Runtime is local (Ollama). Development-time tools (the code generator, section 6) use Claude.
 4. Nothing company-specific in the core packages. Wartsilli lives in `profiles/wartsilli/`.
 5. The FuelEU library and the Kompass chat agent may be **copied and modified** into the new codebase (permission
-   given by their owner).
-   Keep its tests passing after the move.
+   given by their owner). Keep the FuelEU tests passing after the move.
 
 ---
 
@@ -471,7 +470,7 @@ generalise it from "FuelEU result files" to everything the system knows.
 | `facts.py` | `FactBook`: every value a tool returns gets a short reference `{{F3}}`; the model writes the reference, code inserts the exact value, unit and citation marker; auto-cites numbers that match exactly one known fact | As is |
 | `citations.py` | Checks every number in a reply against the cited step within the writer's rounding; lists uncited numbers; ignores years, article numbers, counts and identifiers | Extend marker grammar (below) |
 | `tools.py` | Read-only tools with pydantic argument models -> JSON schema; `step_card` with origin, source, legal reference | Replace the result store, add tools |
-| `config.py` | Provider switch (`ollama` / `anthropic`) through the official `anthropic` SDK (Ollama serves `/v1/messages`) | As is; default `ollama` |
+| `config.py` | Model settings; calls Ollama through the official `anthropic` SDK (Ollama serves the same Messages API at `/v1/messages`) | Keep the Ollama path only; drop the unused Anthropic provider option (decision 9.2-5) |
 | `prompts/system_prompt.md` | Number rule, "say what kind of number it is", interpretation choices, style | Rewrite for the Storyteller domain; company part from the profile |
 | `server.py`, `static/index.html` | FastAPI + SSE, single page with citation side panel | Move endpoints into `api/`; the UI becomes the frontend plan's chat screen |
 
@@ -669,8 +668,8 @@ The web application is planned separately in `docs/storyteller_frontend_plan.md`
    used for the codegen agent at development time (the FuelEU library was generated the same way); runtime stays local.
 3. Whether `tracecalc` should be published as its own package (useful beyond Wartsilli).
 4. Reporting date for status derivation (proposed 2025-12-31, the corpus reporting year end).
-5. Chat provider at runtime: local (`ollama`) by default. Allow a company to opt in to the Anthropic provider
-   (better tool use, but data leaves the premises), or keep the chat local only?
+5. ~~Chat provider at runtime~~ **Decided:** the chat runs on local models (Ollama), like Kompass in practice and
+   the rest of the runtime (rule 3). The Anthropic provider option in Kompass `config.py` is not ported.
 
 ### 9.3 Data delivered by the corpus repository (2026-11-15)
 

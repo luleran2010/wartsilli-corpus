@@ -231,8 +231,8 @@ BP 5.8.
     before saving ("3 facts would change winner").
 - **Calculation modules:** the list with version, reference document and validation report (`VALIDATION.md`
   from BP 6.1 D). The code generator review screen (spec and open questions) is a later phase (F6).
-- **Models:** chat and embedding model names (local by default), and the Anthropic opt-in status (BP decision
-  9.2-5), read-only for non-admins.
+- **Models:** local chat and embedding model names (Ollama), read-only for non-admins. There is no cloud model
+  option (BP decision 9.2-5).
 - **Users and roles.**
 - **Audit log:** every override, approval, profile change and upload, with who, when, what, why and links.
   Filterable and exportable (CSV).
@@ -326,7 +326,7 @@ client is generated from it (`openapi-typescript`). Types are never written by h
   | Approve narratives, decide claims |  | ✓ |  |  |  |  |
   | Edit profile, users, models |  |  |  |  |  | ✓ |
 
-- **No secrets in the frontend.** Model provider keys stay on the server.
+- **No secrets in the frontend.** All models run locally on the server; no API keys are needed.
 - Uploaded files are stored as received and never executed. Size and type limits apply.
 
 ---
