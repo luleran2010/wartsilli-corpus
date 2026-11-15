@@ -110,6 +110,10 @@ def main():
                         "seconds": round(time.time() - t0, 1)})
         print(f"{q['id']}: {results[-1]['seconds']}s, top file {hits[0][0]}")
     out = out_dir / f"{a.name}{'_mock' if a.mock else ''}.jsonl"
+    if a.only and out.exists():                 # --only: replace those questions, keep the rest
+        keep = [json.loads(l) for l in out.read_text(encoding="utf-8").splitlines() if l.strip()]
+        done = {r["id"] for r in results}
+        results = sorted([r for r in keep if r["id"] not in done] + results, key=lambda r: r["id"])
     out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in results), encoding="utf-8")
     print(f"answers -> {out.relative_to(ROOT)}")
 
