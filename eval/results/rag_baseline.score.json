@@ -3,10 +3,10 @@
     "name": "rag_baseline",
     "questions": 13,
     "check_pass": 7,
-    "retrieval_recall": 0.6,
-    "citation_recall": 0.53,
+    "retrieval_recall": 0.56,
+    "citation_recall": 0.49,
     "trap_citations": 0,
-    "judge_mean": 1.38,
+    "judge_mean": 1.31,
     "by_type": {
       "retrieval": "2/2",
       "reconciliation": "0/2",
@@ -62,11 +62,11 @@
       "type": "knowledge_capture",
       "check": true,
       "why": [],
-      "retrieval": 1.0,
-      "citation": 1.0,
+      "retrieval": 0.5,
+      "citation": 0.5,
       "trap": [],
-      "judge": 2,
-      "judge_reason": "The candidate answer correctly identifies the count (14 out of 30) and provides the correct source citation matching the reference."
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the count (14 of 30) but fails to mention the important caveat that this information is only in meeting notes and not in official documents."
     },
     {
       "id": "Q05",

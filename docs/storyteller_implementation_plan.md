@@ -93,22 +93,43 @@ at runtime; it may be used in tests that measure detection recall.
 
 ## 3. Architecture
 
-```
-                       config/ + profiles/<company>/
-                       (document types, entity types, source rules, plausibility ranges, calc modules)
-                                         |
-corpus/ --> [1 Ingest + Catalog] --> [2 Entity index] --> [3 Fact table + rules + conflicts] --+
-   |                                                                                          |
-   +------> [4a Structured store (SQLite)] --> [4b Calculation modules -> Trace] --------------+
-                                                                                              v
-                                       [5 Orchestrator: route question -> gather evidence -> tools]
-                                                                                              |
-                                                       [6 Answer / narrative writer (LLM)] <---+
-                                                                                              |
-                                               answer + citations + Trace (explain tree, graph)
+```mermaid
+flowchart TB
+    corpus[("corpus/<br/>documents + tables")]
+    profile[["Company profile: config/ + profiles/company/<br/>document types, entities, source rules,<br/>plausibility ranges, calc modules"]]
 
-Development time:  regulation / methodology document --> [Calc-module generator agent] --> calc module (code + tests)
+    subgraph knowledge ["Knowledge layer - text documents"]
+        direction LR
+        I["1 Ingest + catalog<br/>type, date, version, status"] --> E["2 Entity index<br/>aliases to canonical ids"] --> F["3 Fact table<br/>rules, conflicts, plausibility"]
+    end
+
+    subgraph numbers ["Numbers layer - tables"]
+        direction LR
+        S["4a Structured store<br/>SQLite + completeness checks"] --> M["4b Calculation modules<br/>every result is a Trace"]
+    end
+
+    corpus --> I
+    corpus --> S
+    F -- "resolved facts as inputs" --> M
+    profile -.-> knowledge
+    profile -.-> M
+
+    F --> O["5 Orchestrator<br/>route question, gather evidence, call tools"]
+    M --> O
+    O --> W["6 Answer / narrative writer (LLM)<br/>claim guard, number checks"]
+    W --> OUT[/"Answer + citations + Trace graph"/]
+
+    subgraph dev ["Development time"]
+        direction LR
+        D["Regulation or<br/>methodology document"] --> G["Calc-module<br/>generator agent"] --> MOD["Calc module<br/>code + tests"]
+    end
+    MOD -. "registered" .-> M
 ```
+
+How to read it: text documents flow through the knowledge layer (steps 1-3) and tables through the numbers layer
+(4a-4b); resolved facts become the inputs of the calculation modules; the orchestrator (5) combines both, and the
+writer (6) produces the answer with citations and the calculation trace. Dashed lines are configuration and
+development-time inputs, not runtime data flow.
 
 **Design principles**
 
