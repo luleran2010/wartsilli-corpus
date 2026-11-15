@@ -1,15 +1,19 @@
 # Wartsilli synthetic corpus
 
 Fictional OEM test data for the Sustainability Storyteller project. Every file is synthetic.
-Current scale: 4 engine models, 15 suppliers, 8 vessels, 3 factories -> 50 files (27 tables, 23 documents), 12 planted defects,
-13 development questions + 12 held-out questions.
+Current scale: 10 engine models, 40 suppliers, 25 vessels (20 with telemetry), 6 customers, 6 sites, 3 tenders
+-> 137 files (69 tables, 68 documents), 24 planted defects, 13 development questions + 12 held-out questions.
+The previous 50-file corpus is tagged `stage-50` in git.
 
 ## Run (Windows, from this folder)
 ```
 pip install -r requirements.txt
-python generators/run_all.py              # full pipeline (prose via Ollama, model in config/generation.yaml)
+python generators/run_all.py              # full pipeline (prose via Ollama, model in config/generation.yaml);
+                                          # unchanged documents are reused, an interrupted run resumes where it stopped
 python generators/run_all.py --only P05   # regenerate selected documents (job ids: P01.., FAT-W-20, EPD-S03, ...)
+python generators/run_all.py --force      # regenerate every document
 python generators/run_all.py --mock       # test without an LLM
+python generators/run_all.py --no-clean   # keep corpus files the current plan no longer produces (default: removed)
 ```
 Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `render_prose.py` -> `make_eval.py`.
 `python generators/postprocess.py` re-cleans existing documents (duplicate headings, look-alike Unicode).
@@ -23,7 +27,8 @@ Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `r
 | Global writing rules / section prompt       | `prompts/system.md`, `prompts/section.md` |
 | Outline, tone, length of a document type    | `prompts/doc_types/<type>.yaml`   |
 | One-off documents (facts, defects)          | `jobs/prose_jobs.yaml`            |
-| Per-entity documents (one per product, supplier...) | `jobs/templates.yaml`     |
+| Per-entity documents (one per product, supplier, customer, tender, vessel...) | `jobs/templates.yaml` |
+| Which entities get planted variants         | `config/defects.yaml` + `generators/plan_defects.py` |
 | People and roles                            | `config/people.yaml`              |
 | Named values `${var}` / per-item `${item_*}` | `generators/facts.py` (`python generators/facts.py` lists them) |
 
@@ -36,8 +41,9 @@ Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `r
 - `corpus/fleet/voyage_reports/`: shipowner voyage exports (MRV scope per voyage) for FuelEU calculations
 
 ## Planted defects
-Rule-based (`config/defects.yaml`): conflicting supplier questionnaires, unit mismatch, superseded EPD in archive,
-test-bench export without conditions, telemetry with missing months.
+Rule-based (`config/defects.yaml`): conflicting supplier questionnaires and emails, unit mismatch, superseded EPDs in archive,
+test-bench exports without conditions, telemetry with missing months, customer emails with v2 assumptions or the rejected
+claim, a service report whose load contradicts telemetry.
 Hand-placed (`jobs/prose_jobs.yaml`): tacit-only fact (P02), supplier email conflict (P04), rejected claim + outdated
 assumption + incomplete LNG claim (P05), archived v2 methodology still marked approved (P10).
 

@@ -1,5 +1,6 @@
 # Job templates: each one expands into one job per item of `foreach`.
-#   foreach: products | suppliers_pcf | superseded_epd | vessels_telemetry | factories
+#   foreach: products | suppliers_pcf | superseded_epd | supplier_emails | customer_threads | tenders |
+#            tenders_templated | service_reports | quarters_early | vessels_telemetry | factories
 # Item values are available as ${item...} (see build_entities() in generators/facts.py),
 # alongside every normal ${var}. Defects from truth/defect_plan.json attach automatically by path.
 
@@ -57,3 +58,156 @@
   must_include:
     Environmental performance results: ["${item_old_pcf}"]
     Verification and validity: ["${item_old_valid}"]
+
+- template: supplier_email
+  foreach: supplier_emails
+  id: "SUPMAIL-${item_id}"
+  path: "procurement/email_${item_id}_footprint.eml"
+  doc_type: email_thread
+  title: "Carbon footprint data request - ${item_category}"
+  author: buyer
+  date: "2025-10-09"
+  task: Email thread in which a ${company} buyer asks ${item_name} for product carbon footprint data for Scope 3 reporting.
+  facts:
+    - "Buyer: ${buyer}, ${company}. Supplier contact: ${item_contact}, ${item_name}."
+    - "${item_quantity_line}"
+    - "${company} needs a cradle-to-gate carbon footprint for its ${year} Scope 3 Category 1 reporting, by end of October."
+    - "${item_value_line}"
+    - "The sustainability analyst is ${analyst}."
+  sections:
+    - {heading: Message 1, author: buyer, to: "${item_contact}", date: "2025-10-01 10:05", words: 200, instruction: "Request the product carbon footprint, explain why it is needed and the deadline, mention the business volume, attach the carbon questionnaire."}
+    - {heading: Message 2, author: "${item_contact}", to: buyer, date: "2025-10-06 15:20", words: 220, instruction: "${item_msg2}"}
+    - {heading: Message 3, author: buyer, to: "${item_contact}", date: "2025-10-09 08:40", words: 140, instruction: "${item_msg3}"}
+  must_include:
+    Message 2: ["${item_must}"]
+
+- template: customer_email
+  foreach: customer_threads
+  id: "CUSTMAIL-${item_id}"
+  path: "sales/email_customer_${item_id}_${item_product}.eml"
+  doc_type: email_thread
+  title: "${item_product} for ${item_name} - fuel consumption and lifetime emissions"
+  author: sales
+  date: "2025-11-21"
+  task: Email thread between ${item_name} and a ${company} sales manager about ${item_product} fuel consumption and emissions for the vessel ${item_vessel}.
+  facts:
+    - "Customer: ${item_contact}. ${company}: ${sales}."
+    - "Vessel: ${item_vessel} (${item_segment_label}), ${item_engines} x ${item_product}."
+    - "${item_product}: ${item_mw} MW, fuel ${item_fuels}. Specific fuel consumption (${item_conditions}):\n${item_sfoc_table}"
+    - "Assumptions the sales manager uses (${item_basis_note}): ${item_hours_stated} running hours per year, ${item_load_stated}% average load, ${item_lifetime_stated} years lifetime."
+    - "Per engine with these assumptions: lifetime ${item_life_stated} tCO2e, annual ${item_annual_stated} tCO2e."
+    - "Methane slip in gas mode: ${item_slip}."
+    - "Marketing line the sales manager likes to use: ${item_marketing}."
+    - "Approved claims: ${claim_c01_text} ${claim_c04_text}"
+  sections:
+    - {heading: Message 1, author: "${item_contact}", to: sales, date: "2025-11-14 09:30", words: 190, instruction: "Ask for fuel consumption and lifetime emissions per engine for the vessel, and the assumptions behind them, for the company's own emissions planning."}
+    - {heading: Message 2, author: sales, to: "${item_contact}", date: "2025-11-17 14:45", words: 360, instruction: "Detailed reply: fuel consumption curve, the assumptions and per-engine figures from the facts. Use the marketing line from the facts if one is given; otherwise use only the approved claims."}
+    - {heading: Message 3, author: "${item_contact}", to: sales, date: "2025-11-19 08:10", words: 150, instruction: "${item_followup}"}
+    - {heading: Message 4, author: sales, to: "${item_contact}", date: "2025-11-21 11:00", words: 200, instruction: "Answer the follow-up using only the facts, and offer a call with the sustainability team. Give no new numbers."}
+  must_include:
+    Message 2: ["${item_sfoc_75}", "${item_life_stated}", "${item_load_stated}", "${item_must_claim}"]
+
+- template: tender_request
+  foreach: tenders_templated
+  id: "TREQ-${item_id}"
+  path: "sales/tender_request_${item_slug}.md"
+  doc_type: tender_request
+  title: "${item_customer} - Main engine tender, environmental performance section"
+  author: "${item_contact}"
+  date: "${item_request_date}"
+  task: Environmental section of ${item_customer}'s tender asking engine suppliers for lifetime emissions data.
+  facts:
+    - "Customer: ${item_customer} (fictional, ${item_country}). Contact: ${item_contact}."
+    - "Project: ${item_vessel_type}, ${item_engine_count} main engines, delivery 2028."
+    - "Requested: lifetime tCO2e per engine, annual tCO2e, lifetime fuel consumption, all assumptions (load, running hours, lifetime, fuel mix), methane slip, data sources."
+    - "Expected framework: GHG Protocol Scope 3 Category 11 logic; the customer reports these emissions as its own Scope 1."
+    - "Weighting of the environmental section: 20% of the technical score."
+    - "Deadline for answers: ${item_deadline}."
+  must_include:
+    Evaluation and submission: ["${item_deadline}"]
+
+- template: tender_answer
+  foreach: tenders_templated
+  id: "TANS-${item_id}"
+  path: "sales/tender_answer_${item_slug}_DRAFT.md"
+  doc_type: tender_answer
+  title: "DRAFT - ${company} response to ${item_customer} tender, environmental performance"
+  author: sales
+  date: "${item_kickoff_date}"
+  task: Draft answer to ${item_customer}'s environmental tender section for the ${item_product}, prepared by sales with input from sustainability.
+  facts:
+    - "Prepared by ${sales}; emissions figures checked by ${analyst}."
+    - "Offered engine: ${item_product}, ${item_mw} MW (${item_fuels}), ${item_engine_count} engines. Specific fuel consumption (${item_conditions}):\n${item_sfoc_table}"
+    - "Assumptions (methodology v3, ${item_segment_label}): ${item_hours} running hours per year, ${item_load}% average load, ${item_lifetime} years lifetime."
+    - "Per engine, baseline fuel scenario: lifetime ${item_life} tCO2e, annual ${item_annual} tCO2e, lifetime fuel ${item_fuel_life} t."
+    - "Methane slip: ${item_slip}; GWP100 ${gwp_ch4}."
+    - "Approved claims: ${claim_c01_text} ${claim_c04_text} Claim C02 is rejected and must not be used."
+  must_include:
+    Lifetime emissions estimate: ["${item_life}"]
+
+- template: tender_kickoff
+  foreach: tenders
+  id: "KICK-${item_id}"
+  path: "meetings/${item_kickoff_date}_tender_kickoff_${item_slug}.txt"
+  doc_type: meeting_notes
+  title: "Tender kickoff - ${item_customer}"
+  author: coord
+  date: "${item_kickoff_date}"
+  task: Notes of the internal kickoff meeting for the ${item_customer} tender.
+  facts:
+    - "Attendees: ${sales}; ${analyst}; ${rnd}; note taker ${coord}. Teams, 14:00-15:00."
+    - "Tender: ${item_vessel_type}, ${item_engine_count} engines; offered engine ${item_product}. Request received ${item_request_date}; deadline ${item_deadline}."
+    - "Customer asks for lifetime tCO2e per engine with all assumptions and methane slip."
+    - "${analyst_first}: use methodology v3 (${item_load}% average load for ${item_segment_label}, ${item_lifetime} years lifetime); per-engine lifetime ${item_life} tCO2e."
+    - "${rnd_first}: quote fuel consumption only from FAT test-bed data with load point and standard (${item_product} ${item_sfoc_75} g/kWh at 75% load)."
+    - "Only approved claims may be used (C01, C04); C02 'zero-emission ready' is rejected."
+    - "Action: ${sales_first} drafts the answer; ${analyst_first} checks all emissions figures before submission."
+  sections:
+    - {heading: Header and attendees, words: 70, instruction: "Date, title, location, attendees with roles, note taker."}
+    - {heading: "1. Customer request", words: 160, instruction: "What the customer asks for and by when."}
+    - {heading: "2. Engine data and figures", words: 220, instruction: "Discussion of which fuel consumption and emissions figures to use and why."}
+    - {heading: "3. Claims and wording", words: 150, instruction: "Discussion of allowed and forbidden wording."}
+    - {heading: Decisions and action items, words: 120, instruction: "Decisions and actions with owners and deadlines."}
+  must_include:
+    "1. Customer request": ["${item_deadline}"]
+
+- template: service_report
+  foreach: service_reports
+  id: "SERV-${item_id}"
+  path: "fleet/service_reports/${item_id}_service_report_2025.md"
+  doc_type: service_report
+  title: "Service visit report: ${item_name} (${item_product})"
+  author: fleet
+  date: "${item_date}"
+  task: Report of a fleet-service visit to ${item_name}, operated by ${item_owner}.
+  facts:
+    - "Vessel: ${item_name}, owner ${item_owner}; ${item_engines} x ${item_product}. Visit on ${item_date} by ${fleet}."
+    - "Engine hours counter at visit: ${item_counter} h. Running hours in 2025 so far: ${item_hours_2025} h."
+    - "Average engine load in 2025 according to the engine control system: ${item_load_stated}%."
+    - "Findings: ${item_findings}."
+  must_include:
+    Engine operating profile: ["${item_load_stated}", "${item_counter}"]
+
+- template: quarterly_update
+  foreach: quarters_early
+  id: "QUPD-${item}"
+  path: "sustainability/${item}_2025_sustainability_update.md"
+  doc_type: management_update
+  title: "Sustainability update to the Management Board - ${item} ${year}"
+  author: head_sus
+  date: "${item_date}"
+  task: Quarterly briefing to the management board on deliveries, Scope 3 use-phase emissions and data projects.
+  facts:
+    - "Prepared by ${head_sus}, with ${analyst}."
+    - "Engines delivered year to date: ${item_units} (${item_units_by_product})."
+    - "Scope 3 Category 11 for engines delivered year to date: ${item_cat11} tCO2e (methodology ${item_method}, approved ${v2_approved}, baseline fuel scenario)."
+    - "Current assumptions (${item_method}):\n${v2_assumption_table}"
+    - "A review of the use-phase assumptions with fleet telemetry is planned for Q3."
+    - "Supplier data: ${supplier_count} key suppliers; carbon questionnaires will be sent in September."
+  sections:
+    - {heading: Key messages, words: 150, instruction: "Three or four key messages as bullets, restating the year-to-date figures."}
+    - {heading: Deliveries and Scope 3 use phase, words: 260, instruction: "Report deliveries and the Category 11 figure year to date, the methodology and assumptions used, and what drives the result."}
+    - {heading: Data projects, words: 180, instruction: "Planned work on fleet telemetry and supplier data, without numbers that are not in the facts."}
+    - {heading: Risks and decisions needed, words: 160, instruction: "Risks to data quality and decisions requested from management."}
+  must_include:
+    Key messages: ["${item_cat11}"]

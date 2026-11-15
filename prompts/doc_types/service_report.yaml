@@ -1,0 +1,16 @@
+label: Fleet service visit report
+format: md
+tone: Practical field-service language from a service engineer. Factual, with clear actions.
+sections:
+  - heading: Visit summary
+    words: 140
+    instruction: Vessel, owner, engine type and number, visit date, purpose of the visit, overall condition in one sentence.
+  - heading: Engine operating profile
+    words: 200
+    instruction: Report the engine hours counter, running hours this year and the average load as stated in the facts, and comment on what the profile means for maintenance.
+  - heading: Findings and actions
+    words: 220
+    instruction: Describe each finding from the facts and the action taken on board, in a short list with a sentence of explanation each.
+  - heading: Recommendations and next visit
+    words: 140
+    instruction: Recommendations to the owner and when the next visit should take place, without new numbers.

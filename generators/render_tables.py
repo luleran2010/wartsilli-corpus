@@ -38,7 +38,8 @@ pd.DataFrame([{"Vendor ID": s["id"], "Vendor": s["name"], "Commodity": s["catego
 
 # Procurement: supplier carbon questionnaires (supplier-filled template). Responded = all PCF suppliers + 2 without data.
 conflict, unit_mm = by_rule("conflicting_questionnaire"), by_rule("unit_mismatch_questionnaire")
-no_data = [s for s in sup if "pcf" not in s and s["basis"] == "mass"][:2]
+no_pcf = [s for s in sup if "pcf" not in s and s["basis"] == "mass"]
+no_data = no_pcf[: round(len(no_pcf) * 0.6)]          # most suppliers without data still answered
 for s in [x for x in sup if "pcf" in x] + no_data:
     if "pcf" in s:
         value, unit, src = s["pcf"]["value"], s["pcf"]["unit"], "Verified EPD (EN 15804+A2)"
@@ -70,9 +71,11 @@ for v in T("vessels"):
 
 # Sales: order book (sales style: segment names differ from sustainability's)
 seg_alias = {"container": "Merchant - Container", "cruise": "Cruise & Ferry", "power_plant": "Energy - Baseload"}
-pd.DataFrame([{"Product": p, "Segment": seg_alias[s], "Units delivered 2025": n}
-              for p, segs in T("units_sold").items() for s, n in segs.items() if n]
-             ).to_excel(out("sales/deliveries_2025.xlsx"), index=False)
+with pd.ExcelWriter(out("sales/deliveries_2025.xlsx")) as xw:
+    pd.DataFrame([{"Product": p, "Segment": seg_alias[s], "Units delivered 2025": n}
+                  for p, segs in T("units_sold").items() for s, n in segs.items() if n]).to_excel(xw, index=False, sheet_name="FY2025")
+    pd.DataFrame([{"Product": p, "Segment": seg_alias[s], **{f"Q{i+1}": q[i] for i in range(4)}}
+                  for p, segs in T("units_by_quarter").items() for s, q in segs.items() if sum(q)]).to_excel(xw, index=False, sheet_name="By quarter")
 
 # Facilities: annual energy per site (facilities style: MWh, no emissions)
 for f in T("factories"):
@@ -96,4 +99,5 @@ pd.DataFrame(T("claims")).to_excel(out("sustainability/claim_register.xlsx"), in
 table_defects = [{**d, "job": "tables"} for d in plan if d["path"] in written]
 (ROOT / "eval").mkdir(exist_ok=True)
 (ROOT / "eval/defects_tables.json").write_text(json.dumps(table_defects, indent=2, ensure_ascii=False), encoding="utf-8")
+(ROOT / "eval/manifest_tables.json").write_text(json.dumps(sorted(written), indent=1), encoding="utf-8")
 print(f"{len(written)} table files written, {len(table_defects)} table defects applied")

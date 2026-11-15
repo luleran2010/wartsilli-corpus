@@ -1,18 +1,29 @@
 # Rule-based defects planted in the corpus. Counts are per corpus; targets are picked with the seed.
-# Hand-placed defects in jobs/prose_jobs.yaml (P02, P04, P05) come on top of these.
+# Hand-placed defects in jobs/prose_jobs.yaml (P02, P04, P05, P10) come on top of these.
 seed: 7
 conflicting_questionnaire:      # supplier questionnaire value differs from the supplier's EPD
-  count: 2
+  count: 4
   factor_range: [1.12, 1.30]
 unit_mismatch_questionnaire:    # value given in kg but labelled per tonne (1000x too large)
-  count: 1
+  count: 2
 superseded_epd:                 # an expired older EPD with a different value sits next to the current one
-  count: 1
+  count: 2
   old_factor: 1.25
   old_valid_until: "2024-06-30"
 missing_context_testbed:        # test-bench export without fuel and test standard
-  count: 1
+  count: 2
   exclude: [W-32DF]             # keep W-32DF complete (used by eval Q02)
 telemetry_gap:                  # telemetry export with missing months
-  count: 1
+  count: 3
   missing_months: 3
+  exclude: [V01]                # V01 telemetry is used by held-out question H06
+conflicting_supplier_email:     # supplier email states a footprint that differs from its EPD, without mentioning the EPD
+  count: 2
+  factor_range: [1.10, 1.25]
+outdated_assumption_customer_email:   # sales email to a customer uses v2 assumptions
+  count: 1
+rejected_claim_customer_email:  # sales email to a customer uses the rejected claim C02
+  count: 1
+service_report_mismatch:        # fleet-service report states an average load that contradicts telemetry
+  count: 1
+  factor_range: [1.10, 1.18]

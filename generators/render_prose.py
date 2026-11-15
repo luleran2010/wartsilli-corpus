@@ -127,10 +127,19 @@ def render_job(job, dtype, cfg, prompts, ctx, mode):
     return {"job": job["id"], "path": job["path"], "words": len(doc.split()), "problems": problems}
 
 
+def job_hash(job, dtype, cfg, prompts, mode):
+    """Fingerprint of everything that determines a document; unchanged hash -> the document can be reused."""
+    import hashlib
+    key = {"job": job, "dtype": dtype, "prompts": prompts, "mode": mode,
+           "model": None if mode == "mock" else [cfg["model"], cfg["temperature"], cfg["seed"], cfg["num_predict"]]}
+    return hashlib.sha1(json.dumps(key, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model"); ap.add_argument("--only", nargs="*")
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--mock", action="store_true")
+    ap.add_argument("--force", action="store_true", help="regenerate even if inputs are unchanged")
     a = ap.parse_args()
     cfg = load_yaml("config/generation.yaml")
     if a.model:
@@ -145,20 +154,36 @@ def main():
     (ROOT / "eval").mkdir(exist_ok=True)
     defects = [{"job": j["id"], "path": j["path"], **d} for j in jobs for d in j.get("defects", [])]
     (ROOT / "eval/defects_prose.json").write_text(json.dumps(defects, indent=2, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "eval/manifest_prose.json").write_text(json.dumps(sorted(j["path"] for j in jobs), indent=1), encoding="utf-8")
 
     mode = "dry" if a.dry_run else "mock" if a.mock else "llm"
-    report = []
-    for job in jobs:
-        if a.only and job["id"] not in a.only:
-            continue
+    cache_path, report_path = ROOT / "eval/.prose_cache.json", ROOT / "eval/prose_report.json"
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    report = {r["job"]: r for r in json.loads(report_path.read_text(encoding="utf-8"))} if report_path.exists() else {}
+    todo = [j for j in jobs if not a.only or j["id"] in a.only]
+    done = reused = 0
+    for i, job in enumerate(todo, 1):
         dtype = load_yaml(f"prompts/doc_types/{job['doc_type']}.yaml")
-        print(f"== {job['id']} {job['path']}")
+        h = job_hash(job, dtype, cfg, prompts, mode)
+        if mode != "dry" and not a.force and cache.get(job["path"]) == h and (ROOT / "corpus" / job["path"]).exists():
+            reused += 1
+            continue
+        print(f"== [{i}/{len(todo)}] {job['id']} {job['path']}", flush=True)
         r = render_job(job, dtype, cfg, prompts, ctx, mode)
         if r:
-            report.append(r)
-            print(f"   -> {r['words']} words, {'OK' if not r['problems'] else 'WARN ' + json.dumps(r['problems'])}")
-    if report:
-        (ROOT / "eval/prose_report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+            done += 1
+            report[job["id"]] = r
+            cache[job["path"]] = h
+            # save after every document, so an interrupted run resumes where it stopped
+            report_path.write_text(json.dumps(list(report.values()), indent=2, ensure_ascii=False), encoding="utf-8")
+            cache_path.write_text(json.dumps(cache, indent=1), encoding="utf-8")
+            print(f"   -> {r['words']} words, {'OK' if not r['problems'] else 'WARN ' + json.dumps(r['problems'])}", flush=True)
+    if mode != "dry":
+        current = {j["id"] for j in jobs}
+        report = {k: v for k, v in report.items() if k in current}          # forget removed jobs
+        report_path.write_text(json.dumps(list(report.values()), indent=2, ensure_ascii=False), encoding="utf-8")
+        warns = [k for k, v in report.items() if v["problems"]]
+        print(f"\n{done} generated, {reused} unchanged and reused, {len(warns)} with warnings {warns if warns else ''}")
 
 
 if __name__ == "__main__":

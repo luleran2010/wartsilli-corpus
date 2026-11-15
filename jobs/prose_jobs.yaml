@@ -21,15 +21,15 @@
   facts:
     - "Document owner: ${analyst}. Approver: ${head_sus}. Version v3 approved ${v3_approved}; replaces v2 approved ${v2_approved}."
     - "Boundary: direct use-phase emissions, tank-to-wake CO2 plus methane slip in gas operation; indirect use-phase emissions excluded."
-    - "Products in scope: ${product_list}. ${w32df} is dual-fuel (${w32df_fuels}); the others run on ${w26_fuels}."
-    - "Engines delivered in ${year}: ${w20} ${w20_units_total}, ${w26} ${w26_units_total}, ${w32df} ${w32df_units_total} (${w32df_units_container} container, ${w32df_units_cruise} cruise, ${w32df_units_power_plant} power plant), ${w46f} ${w46f_units_total}. Total ${units_total}."
+    - "Products in scope: ${product_list}. Dual-fuel engines (MGO and LNG): ${w32df}, ${w34df}, ${w50df}; ${w25sg} is a gas engine (LNG only); the others run on MGO."
+    - "Engines delivered in ${year}: ${units_by_product}. Total ${units_total}."
     - "Current assumptions (v3):\n${v3_assumption_table}"
     - "Previous assumptions (v2):\n${v2_assumption_table}"
     - "Reason for change: ${v3_change_reason}"
     - "Specific fuel consumption is taken from test-bed curves (${w32df_sfoc_conditions}); e.g. ${w32df} ${w32df_sfoc_75} g/kWh at 75% load."
     - "Emission factors: MGO ${ef_mgo} tCO2/t fuel, LNG ${ef_lng} tCO2/t fuel. Methane GWP100 ${gwp_ch4} (IPCC AR6). ${w32df} methane slip ${w32df_slip} g CH4/kWh in gas mode."
-    - "Fuel scenarios for ${w32df}: baseline ${lng_share_baseline} LNG over lifetime, transition ${lng_share_transition} LNG."
-    - "Category 11 result v3 baseline: ${cat11_v3_baseline_total} tCO2e (${w20} ${cat11_v3_baseline_w20}, ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}, ${w46f} ${cat11_v3_baseline_w46f}). v3 transition: ${cat11_v3_transition_total} tCO2e."
+    - "Fuel scenarios for dual-fuel engines: baseline ${lng_share_baseline} LNG over lifetime, transition ${lng_share_transition} LNG. Gas engines run on LNG only."
+    - "Category 11 result v3 baseline: ${cat11_v3_baseline_total} tCO2e. By product: ${cat11_v3_baseline_by_product}. v3 transition: ${cat11_v3_transition_total} tCO2e."
     - "Same deliveries under v2 baseline: ${cat11_v2_baseline_total} tCO2e. Change from v2 to v3: ${cat11_v2_to_v3_pct}%. Transition vs baseline: ${cat11_transition_vs_base_pct}%."
   must_include:
     Use-phase assumptions by segment: ["65", "30"]
@@ -187,8 +187,9 @@
   task: Quarterly briefing to the management board on Scope 3 figures, data quality and claims.
   facts:
     - "Prepared by ${head_sus}, with ${analyst}."
-    - "Category 11 (v3, baseline): ${cat11_v3_baseline_total} tCO2e (about ${cat11_v3_base_mt} Mt); ${w20} ${cat11_v3_baseline_w20}, ${w26} ${cat11_v3_baseline_w26}, ${w32df} ${cat11_v3_baseline_w32df}, ${w46f} ${cat11_v3_baseline_w46f}. Transition scenario: ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%)."
-    - "Own operations: Scope 1 ${scope1_total} tCO2e, Scope 2 (location-based) ${scope2_total} tCO2e, from three factories:\n${factory_table}"
+    - "Engines delivered year to date (Q3): ${q3_units} (${q3_units_by_product}). Category 11 for these engines (v3, baseline): ${q3_cat11} tCO2e."
+    - "Full-year estimate including the Q4 order book: ${units_total} engines, Category 11 ${cat11_v3_baseline_total} tCO2e (v3 baseline); transition scenario ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%)."
+    - "Own operations, full-year estimate: Scope 1 ${scope1_total} tCO2e, Scope 2 (location-based) ${scope2_total} tCO2e, from ${factory_count} sites:\n${factory_table}"
     - "Telemetry: ${telemetry_all_connected} of ${telemetry_all_delivered} engines delivered this year send operating data."
     - "Methodology updated from v2 to v3 on ${v3_approved}; effect on total: ${cat11_v2_to_v3_pct}%. Reason: ${v3_change_reason}"
     - "Category 1 purchased goods: ${cat1_total} tCO2e from ${supplier_count} key suppliers; ${cat1_coverage}% of spend covered by supplier-specific data, the rest by generic factors."
@@ -196,7 +197,7 @@
     - "Claim C02 (${claim_c02_status}): ${claim_c02_text} Reason: ${claim_c02_reason}"
     - "Claim C03 (${claim_c03_status}): ${claim_c03_text} Reason: ${claim_c03_reason}"
   must_include:
-    Key messages: ["${cat11_v3_baseline_total}"]
+    Key messages: ["${q3_cat11}"]
     Supply chain (Category 1): ["${cat1_coverage}"]
   defects: []
 
@@ -295,17 +296,85 @@
   title: "Methodology note: Scope 1 and Scope 2 emissions of own operations (v1)"
   author: analyst
   date: "2025-10-01"
-  task: Document how ${company} calculates Scope 1 and location-based Scope 2 emissions of its three production sites for reporting year ${year}.
+  task: Document how ${company} calculates Scope 1 and location-based Scope 2 emissions of its ${factory_count} sites for reporting year ${year}.
   facts:
     - "Document owner: ${analyst}. Approver: ${head_sus}. Version v1, approved 2025-10-01. Status: approved."
     - "Sites in scope:\n${factory_table}"
     - "Scope 1 = natural gas burned (MWh) x ${ef_gas_mwh} tCO2/MWh + test-bed fuel MGO (t) x ${ef_mgo} tCO2/t."
-    - "Scope 2 (location-based) = purchased electricity (MWh) x (1 - renewable share) x grid factor of the site's country. Grid factors: Finland ${grid_fi} tCO2/MWh, Poland ${grid_pl} tCO2/MWh. Renewable electricity is covered by guarantees of origin and counted as zero."
+    - "Scope 2 (location-based) = purchased electricity (MWh) x (1 - renewable share) x grid factor of the site's country. Grid factors: ${grid_factors}. Renewable electricity is covered by guarantees of origin and counted as zero."
     - "Worked example, ${f3_name} (${f3_country}): natural gas ${f3_gas} MWh x ${ef_gas_mwh} = ${f3_s1_gas} tCO2; test-bed fuel ${f3_testfuel} t x ${ef_mgo} = ${f3_s1_test} tCO2; Scope 1 = ${f3_s1} tCO2. Electricity ${f3_elec} MWh, ${f3_ren}% renewable, fossil share ${f3_elec_fossil} MWh x ${grid_pl} = Scope 2 ${f3_s2} tCO2."
-    - "Results ${year}: ${f1_name} Scope 1 ${f1_s1}, Scope 2 ${f1_s2}; ${f2_name} Scope 1 ${f2_s1}, Scope 2 ${f2_s2}; ${f3_name} Scope 1 ${f3_s1}, Scope 2 ${f3_s2} (tCO2e). Totals: Scope 1 ${scope1_total} tCO2e, Scope 2 ${scope2_total} tCO2e."
+    - "Results ${year} (tCO2e): ${factory_results}. Totals: Scope 1 ${scope1_total} tCO2e, Scope 2 ${scope2_total} tCO2e."
     - "Source data: annual site energy files from Facilities (one file per site)."
   must_include:
     Calculation method: ["${ef_gas_mwh}", "${grid_pl}"]
     Worked example: ["${f3_s1}", "${f3_s2}"]
     Results summary: ["${scope1_total}", "${scope2_total}"]
+  defects: []
+
+- id: P14
+  path: sustainability/FY2025_sustainability_summary.md
+  doc_type: management_update
+  title: "Sustainability summary ${year} - Management Board"
+  author: head_sus
+  date: "2026-01-20"
+  task: Full-year summary of ${year} sustainability figures for the management board, after the year close.
+  facts:
+    - "Prepared by ${head_sus}, with ${analyst}."
+    - "Engines delivered in ${year}: ${units_total} (${units_by_product})."
+    - "Category 11 (methodology v3, baseline): ${cat11_v3_baseline_total} tCO2e; by product: ${cat11_v3_baseline_by_product}. Transition scenario: ${cat11_v3_transition_total} tCO2e (${cat11_transition_vs_base_pct}%). Under v2 the same deliveries would give ${cat11_v2_baseline_total} tCO2e."
+    - "Category 1 purchased goods: ${cat1_total} tCO2e; ${epd_count} of ${supplier_count} key suppliers have a verified EPD, covering ${cat1_coverage}% of spend."
+    - "Own operations: Scope 1 ${scope1_total} tCO2e, Scope 2 (location-based) ${scope2_total} tCO2e across ${factory_count} sites."
+    - "Telemetry: ${telemetry_all_connected} of ${telemetry_all_delivered} engines delivered in ${year} send operating data."
+    - "Claims: C01 ${claim_c01_status}, C02 ${claim_c02_status}, C03 ${claim_c03_status}, C04 ${claim_c04_status}."
+  must_include:
+    Key messages: ["${cat11_v3_baseline_total}"]
+    Supply chain (Category 1): ["${cat1_coverage}"]
+  defects: []
+
+- id: P15
+  path: meetings/2025-10-20_claims_review.txt
+  doc_type: meeting_notes
+  title: Sustainability claims review board
+  author: coord
+  date: "2025-10-20"
+  task: Notes of the claims review board deciding which sustainability claims may be used externally.
+  facts:
+    - "Attendees: ${head_sus} (chair); ${analyst}; ${sales}; ${rnd}; note taker ${coord}."
+    - "C01 '${claim_c01_text}' - approved on 2025-10-14, basis test-bed SFOC (ISO 3046, MGO)."
+    - "C04 '${claim_c04_text}' - approved on 2025-10-14."
+    - "C02 '${claim_c02_text}' - rejected today. Reason: ${claim_c02_reason}"
+    - "Sales and R&D intend to submit an LNG lifecycle claim in early November; the board requires methane slip to be included."
+    - "Action: ${sales_first} to remove the rejected wording from sales material by end of October."
+  sections:
+    - {heading: Header and attendees, words: 70, instruction: "Date, title, attendees with roles, note taker."}
+    - {heading: "1. Product claims C01 and C04", words: 170, instruction: "Confirmation of the two approved claims and the evidence behind them."}
+    - {heading: "2. Zero-emission wording (C02)", words: 220, instruction: "Discussion and rejection of the zero-emission wording, with the arguments on both sides."}
+    - {heading: "3. Upcoming LNG claim", words: 150, instruction: "What the board expects before an LNG lifecycle claim can be approved."}
+    - {heading: Decisions and action items, words: 110, instruction: "Decisions and actions with owners and deadlines."}
+  must_include:
+    "2. Zero-emission wording (C02)": ["C02"]
+  defects: []
+
+- id: P16
+  path: meetings/2025-11-26_fleet_data_review.txt
+  doc_type: meeting_notes
+  title: Fleet telemetry data review
+  author: coord
+  date: "2025-11-26"
+  task: Notes of a review of fleet telemetry coverage and quality, and its use in Category 11 reporting.
+  facts:
+    - "Attendees: ${fleet}; ${analyst}; ${rnd}; note taker ${coord}."
+    - "Engines delivered this year that send telemetry, by type: ${telemetry_by_product}. In total ${telemetry_all_connected} of ${telemetry_all_delivered}."
+    - "Several telemetry exports have months missing; ${fleet_first} will list the affected vessels."
+    - "Observed container average load is close to the 65% used in methodology v3."
+    - "Decision: telemetry is used to check assumptions, not to replace them, until coverage improves."
+    - "Action: ${fleet_first} to contact owners about connecting more engines; ${analyst_first} to compare telemetry loads with methodology assumptions every quarter."
+  sections:
+    - {heading: Header and attendees, words: 70, instruction: "Date, title, attendees with roles, note taker."}
+    - {heading: "1. Telemetry coverage by engine type", words: 200, instruction: "Coverage by engine type and in total, and why some engines are not connected."}
+    - {heading: "2. Data quality", words: 170, instruction: "Missing months and other quality issues, without naming vessels."}
+    - {heading: "3. Use in Category 11", words: 170, instruction: "How telemetry supports the methodology assumptions."}
+    - {heading: Decisions and action items, words: 110, instruction: "Decisions and actions with owners."}
+  must_include:
+    "1. Telemetry coverage by engine type": ["${telemetry_all_connected}"]
   defects: []

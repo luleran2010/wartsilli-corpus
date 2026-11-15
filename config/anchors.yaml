@@ -1,60 +1,60 @@
 # Starting values for the synthetic Wartsilli corpus.
-# TODO: replace each value with a public Wärtsilä figure (product guide / annual report),
-# record the source URL, then apply the perturbation so nothing equals the real number.
+# TODO: replace product values with public Wärtsilä figures (product guides / annual report) and record sources;
+# the generator perturbs them so nothing equals a real number.
+# Every entity has its own random seed, so adding entities never changes existing ones.
 perturbation_pct: 8          # max +/- shift applied to anchored values
 reporting_year: 2025
 company: Wartsilli Oyj
 
 scale:
-  suppliers: 15
-  supplier_pcf_share: 0.4     # share of suppliers with a verified EPD
-  vessels: 8                  # vessels in the fleet sample
-  vessels_with_telemetry: 6
+  suppliers: 40
+  supplier_pcf_share: 0.55    # share of mass-based suppliers with a verified EPD
+  vessels: 25                 # vessels in the fleet sample
+  vessels_with_telemetry: 20
+  voyage_report_vessels: 6    # dual-fuel vessels with telemetry that get shipowner voyage exports
+  service_reports: 6          # vessels with a fleet-service visit report
 
-products:
-  W-20:
-    rated_mw: 1.6
-    fuels: [MGO]
-    sfoc_g_per_kwh: {25: 214, 50: 199, 75: 192, 100: 195}
-    units_sold: {container: 14, cruise: 10, power_plant: 0}
-    anchor_source: "TODO"
-  W-26:
-    rated_mw: 4.0
-    fuels: [MGO]
-    sfoc_g_per_kwh: {25: 206, 50: 191, 75: 184, 100: 187}
-    units_sold: {container: 18, cruise: 6, power_plant: 0}
-    anchor_source: "TODO"
-  W-32DF:
-    rated_mw: 9.0
-    fuels: [MGO, LNG]
-    sfoc_g_per_kwh: {25: 201, 50: 186, 75: 177, 100: 180}
-    methane_slip_g_per_kwh: 3.0
-    units_sold: {container: 10, cruise: 8, power_plant: 12}
-    anchor_source: "TODO"
-  W-46F:
-    rated_mw: 14.0
-    fuels: [MGO]
-    sfoc_g_per_kwh: {25: 197, 50: 181, 75: 172, 100: 175}
-    units_sold: {container: 6, cruise: 0, power_plant: 4}
-    anchor_source: "TODO"
+products:                     # W-46F must keep the lowest SFOC at 75% load (approved claim C04)
+  W-14:   {rated_mw: 0.9,  fuels: [MGO],      sfoc_g_per_kwh: {25: 221, 50: 205, 75: 198, 100: 201}, units_sold: {container: 0,  cruise: 12, power_plant: 0},  telemetry_connected: 3}
+  W-20:   {rated_mw: 1.6,  fuels: [MGO],      sfoc_g_per_kwh: {25: 214, 50: 199, 75: 192, 100: 195}, units_sold: {container: 14, cruise: 10, power_plant: 0},  telemetry_connected: 5}
+  W-26:   {rated_mw: 4.0,  fuels: [MGO],      sfoc_g_per_kwh: {25: 206, 50: 191, 75: 184, 100: 187}, units_sold: {container: 18, cruise: 6,  power_plant: 0},  telemetry_connected: 9}
+  W-31:   {rated_mw: 7.0,  fuels: [MGO],      sfoc_g_per_kwh: {25: 203, 50: 188, 75: 180, 100: 183}, units_sold: {container: 8,  cruise: 4,  power_plant: 0},  telemetry_connected: 6}
+  W-32DF: {rated_mw: 9.0,  fuels: [MGO, LNG], sfoc_g_per_kwh: {25: 201, 50: 186, 75: 177, 100: 180}, units_sold: {container: 10, cruise: 8,  power_plant: 12}, telemetry_connected: 14, methane_slip_g_per_kwh: 3.0}
+  W-34DF: {rated_mw: 9.6,  fuels: [MGO, LNG], sfoc_g_per_kwh: {25: 202, 50: 187, 75: 178, 100: 181}, units_sold: {container: 6,  cruise: 6,  power_plant: 8},  telemetry_connected: 11, methane_slip_g_per_kwh: 2.6}
+  W-38:   {rated_mw: 8.2,  fuels: [MGO],      sfoc_g_per_kwh: {25: 202, 50: 187, 75: 179, 100: 182}, units_sold: {container: 6,  cruise: 2,  power_plant: 0},  telemetry_connected: 4}
+  W-46F:  {rated_mw: 14.0, fuels: [MGO],      sfoc_g_per_kwh: {25: 197, 50: 181, 75: 172, 100: 175}, units_sold: {container: 6,  cruise: 0,  power_plant: 4},  telemetry_connected: 6}
+  W-50DF: {rated_mw: 17.5, fuels: [MGO, LNG], sfoc_g_per_kwh: {25: 200, 50: 185, 75: 177, 100: 180}, units_sold: {container: 4,  cruise: 0,  power_plant: 6},  telemetry_connected: 5, methane_slip_g_per_kwh: 2.2}
+  W-25SG: {rated_mw: 10.4, fuels: [LNG],      sfoc_g_per_kwh: {25: 206, 50: 191, 75: 183, 100: 186}, units_sold: {container: 0,  cruise: 0,  power_plant: 10}, telemetry_connected: 7, methane_slip_g_per_kwh: 3.5}
 
-telemetry_connected: {W-20: 5, W-26: 9, W-32DF: 14, W-46F: 6}   # engines delivered this year that send data
+customers:
+  - {id: K1, name: NordShip AS,          country: NO, contact: "Erik Solberg, Technical Superintendent",          segment: container}
+  - {id: K2, name: BalticGrid S.A.,      country: PL, contact: "Marta Kowalczyk, Energy Projects Manager",       segment: power_plant}
+  - {id: K3, name: Aurora Cruises Oy,    country: FI, contact: "Liisa Rantanen, Fleet Technical Manager",       segment: cruise}
+  - {id: K4, name: Kvarken Line AB,      country: SE, contact: "Johan Berg, Newbuilding Manager",                segment: container}
+  - {id: K5, name: Celtic Ferries Ltd,   country: IE, contact: "Siobhan Byrne, Head of Fleet Decarbonisation",   segment: cruise}
+  - {id: K6, name: Hanse Container GmbH, country: DE, contact: "Lukas Weber, Superintendent",                    segment: container}
+
+tenders:                      # T1 is written by hand (jobs P06, P09); T2, T3 come from templates
+  - {id: T1, customer: K1, product: W-32DF, segment: container, vessel_type: "1,800 TEU container feeder", deadline: "2026-01-31", engines: 2}
+  - {id: T2, customer: K3, product: W-34DF, segment: cruise,    vessel_type: "3,200-passenger cruise ship", deadline: "2026-02-27", engines: 4}
+  - {id: T3, customer: K4, product: W-31,   segment: container, vessel_type: "ro-pax container vessel",     deadline: "2026-03-13", engines: 2}
 
 factories:
   - {id: F1, name: Ostrobothnia Engine Works, country: FI, electricity_mwh: 41000, renewable_share: 0.62, natural_gas_mwh: 18500, testbed_fuel_t: 2900}
-  - {id: F2, name: Saimaa Components, country: FI, electricity_mwh: 12800, renewable_share: 0.45, natural_gas_mwh: 6200, testbed_fuel_t: 0}
-  - {id: F3, name: Gdansk Assembly, country: PL, electricity_mwh: 9600, renewable_share: 0.18, natural_gas_mwh: 4100, testbed_fuel_t: 650}
+  - {id: F2, name: Saimaa Components,         country: FI, electricity_mwh: 12800, renewable_share: 0.45, natural_gas_mwh: 6200,  testbed_fuel_t: 0}
+  - {id: F3, name: Gdansk Assembly,           country: PL, electricity_mwh: 9600,  renewable_share: 0.18, natural_gas_mwh: 4100,  testbed_fuel_t: 650}
+  - {id: F4, name: Trieste Service Centre,    country: IT, electricity_mwh: 5400,  renewable_share: 0.35, natural_gas_mwh: 2300,  testbed_fuel_t: 120}
+  - {id: F5, name: Turku Propulsion,          country: FI, electricity_mwh: 7700,  renewable_share: 0.70, natural_gas_mwh: 1900,  testbed_fuel_t: 0}
+  - {id: F6, name: Rotterdam Parts Hub,       country: NL, electricity_mwh: 3100,  renewable_share: 0.50, natural_gas_mwh: 800,   testbed_fuel_t: 0}
 
 emission_factors:            # tCO2 per t fuel (IMO-style values)
   MGO: 3.206
   LNG: 2.750
-grid_tco2_per_mwh: {FI: 0.072, PL: 0.660}   # location-based, illustrative
+grid_tco2_per_mwh: {FI: 0.072, PL: 0.660, IT: 0.250, NL: 0.330}   # location-based, illustrative
 natural_gas_tco2_per_mwh: 0.202
 gwp100_ch4: 29.8             # IPCC AR6, fossil methane
 
-# Customer voyage reports (shipowner MRV-style exports) for FuelEU scope
 voyage_reports:
-  vessels: [V01, V02, V04]          # dual-fuel W-32DF vessels
-  owner: NordShip AS
+  owner_by_vessel: true       # voyage exports come from each vessel's owner
   eu_ports: [Rotterdam, Hamburg, Antwerp, Gdansk, Helsinki, Gothenburg, Le Havre, Bremerhaven]
   non_eu_ports: [Felixstowe, Southampton, Halifax]

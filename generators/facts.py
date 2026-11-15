@@ -148,6 +148,25 @@ def build_context():
         V[f"{k}_fueleu_share"] = str(fs["in_scope_share_pct"])
         V[f"{k}_voyages"] = str(fs["voyages"])
     V["product_list"] = ", ".join(f"{k} ({v['rated_mw']} MW)" for k, v in prod.items())
+
+    # portfolio-wide summaries (so jobs never hard-code the product list)
+    V["units_by_product"] = ", ".join(f"{p_} {sum(units[p_].values())}" for p_ in prod)
+    for key in ("v2_baseline", "v3_baseline", "v3_transition"):
+        V[f"cat11_{key}_by_product"] = ", ".join(f"{p_} {n(c11[key][p_])}" for p_ in prod)
+    V["telemetry_by_product"] = ", ".join(f"{p_} {t['connected']} of {t['delivered']}" for p_, t in tel.items())
+    V["epd_count"] = str(sum("pcf" in x for x in sup))
+    V["factory_count"] = str(len(fac))
+    V["factory_results"] = "; ".join(f"{fac[r['id']]['name']} Scope 1 {n(r['scope1_tco2e'])}, Scope 2 {n(r['scope2_location_tco2e'])}"
+                                     for r in s12["by_factory"])
+    V["grid_factors"] = ", ".join(f"{c} {g} tCO2/MWh" for c, g in anc["grid_tco2_per_mwh"].items())
+    for qn, q in tot["quarters"].items():
+        k = qn.lower()
+        V[f"{k}_date"], V[f"{k}_method"] = q["report_date"], q["method"]
+        V[f"{k}_units"], V[f"{k}_cat11"] = str(q["units_ytd_total"]), n(q["cat11_ytd_baseline"]["total"])
+        V[f"{k}_units_by_product"] = ", ".join(f"{p_} {sum(v.values())}" for p_, v in q["units_ytd"].items() if sum(v.values()))
+    for c in _t("customers"):
+        k = c["id"].lower()
+        V[f"{k}_name"], V[f"{k}_contact"] = c["name"], f"{c['contact']}, {c['name']}"
     return V
 
 
@@ -185,6 +204,67 @@ def build_entities():
                                              "item_load": str(v["avg_load_2025_pct"])})
     for f in fac:
         ent["factories"].append({"item_id": f["id"], "item_name": f["name"], "item_country": f["country"]})
+
+    # all suppliers (for email threads); EPD suppliers also carry their contact
+    for x in ent["suppliers_pcf"]:
+        x["item_contact"] = next(s["contact"] for s in sup if s["id"] == x["item_id"])
+    ent["suppliers_all"] = [{"item_id": s["id"], "item_name": s["name"], "item_category": s["category"].replace("_", " "),
+                             "item_contact": s["contact"], "item_spend": n(s["spend_eur"]), "item_mass": n(s.get("mass_t", 0)),
+                             "item_basis": s["basis"], "item_has_pcf": "pcf" in s,
+                             "item_pcf": str(s["pcf"]["value"]) if "pcf" in s else "", "item_unit": s["generic_factor_unit"],
+                             "item_valid": s["pcf"]["valid_until"] if "pcf" in s else ""} for s in sup]
+
+    # customers with their first vessel (product, segment) and the matching per-engine figures
+    asm = _t("assumptions")["versions"]
+    cust = _t("customers")
+    seg_label = {"container": "container vessels", "cruise": "cruise ships", "power_plant": "power plants"}
+    def engine_facts(prod_name, seg, version="v3"):
+        pe = tot["per_engine"][f"{version}_baseline"][prod_name][seg]
+        a = asm[version]["segments"][seg]
+        p_ = prod[prod_name]
+        return {"item_product": prod_name, "item_segment": seg, "item_segment_label": seg_label[seg],
+                "item_mw": str(p_["rated_mw"]), "item_fuels": " and ".join(p_["fuels"]),
+                "item_sfoc_table": "\n".join(f"  - {l}% load: {v} g/kWh" for l, v in p_["sfoc_g_per_kwh"].items()),
+                "item_sfoc_75": str(p_["sfoc_g_per_kwh"][75]), "item_conditions": p_["sfoc_conditions"],
+                "item_hours": str(a["hours_per_year"]), "item_load": str(a["avg_load_pct"]), "item_lifetime": str(a["lifetime_years"]),
+                "item_life": n(pe["lifetime_tco2e"]), "item_annual": n(pe["annual_tco2e"]), "item_fuel_life": n(pe["lifetime_fuel_t"]),
+                "item_slip": f"{p_['methane_slip_g_per_kwh']} g CH4/kWh" if "methane_slip_g_per_kwh" in p_ else "not applicable"}
+    ent["customers"] = []
+    for c in cust:
+        v = next((x for x in ves if x["customer"] == c["id"]), None)
+        if not v:
+            continue
+        ent["customers"].append({"item_id": c["id"], "item_name": c["name"], "item_contact": f"{c['contact']}, {c['name']}",
+                                 "item_country": c["country"], "item_vessel": v["name"], "item_vessel_id": v["id"],
+                                 "item_engines": str(v["engines"]), **engine_facts(v["product"], v["segment"])})
+    req_dates = {"T1": "2025-11-10", "T2": "2025-11-24", "T3": "2025-12-03"}
+    kick_dates = {"T1": "2025-11-13", "T2": "2025-11-27", "T3": "2025-12-08"}
+    ent["tenders"] = []
+    for t in _t("tenders"):
+        c = next(x for x in cust if x["id"] == t["customer"])
+        ent["tenders"].append({"item_id": t["id"], "item_slug": "".join(ch for ch in c["name"].split()[0] if ch.isalnum()), "item_customer": c["name"], "item_contact": f"{c['contact']}, {c['name']}",
+                               "item_country": c["country"], "item_vessel_type": t["vessel_type"], "item_deadline": t["deadline"],
+                               "item_engine_count": str(t["engines"]), "item_request_date": req_dates[t["id"]],
+                               "item_kickoff_date": kick_dates[t["id"]], **engine_facts(t["product"], t["segment"])})
+    ent["tenders_templated"] = [t for t in ent["tenders"] if t["item_id"] != "T1"]
+
+    # service visits
+    ent["service_visits"] = []
+    for sv in _t("service_visits"):
+        v = next(x for x in ves if x["id"] == sv["vessel"])
+        c = next(x for x in cust if x["id"] == v["customer"])
+        ent["service_visits"].append({"item_id": v["id"], "item_name": v["name"], "item_owner": c["name"], "item_product": v["product"],
+                                      "item_engines": str(v["engines"]), "item_date": sv["date"], "item_counter": n(sv["engine_hours_counter"]),
+                                      "item_hours_2025": n(sv["running_hours_2025"]), "item_load_stated": str(sv["avg_load_2025_pct"]),
+                                      "item_findings": "; ".join(sv["findings"])})
+
+    # quarterly updates written from templates (Q1, Q2; Q3 and the full-year summary are hand-written jobs)
+    ent["quarters_early"] = []
+    for qn in ("Q1", "Q2"):
+        q = tot["quarters"][qn]
+        ent["quarters_early"].append({"item": qn, "item_date": q["report_date"], "item_method": q["method"],
+                                      "item_units": str(q["units_ytd_total"]), "item_cat11": n(q["cat11_ytd_baseline"]["total"]),
+                                      "item_units_by_product": ", ".join(f"{p_} {sum(v.values())}" for p_, v in q["units_ytd"].items() if sum(v.values()))})
     return ent
 
 
