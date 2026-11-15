@@ -16,14 +16,15 @@ write the request down (section 9.3) and it will be produced there.
 
 | Asset | Location | What it is |
 |---|---|---|
-| Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (46 files), `truth/` (answer key), `eval/` (questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
+| Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (50 files), `truth/` (answer key), `eval/` (13 dev questions, 12 held-out questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
 | FuelEU library | `C:\Users\luler\Development\nordwerk\backend\src\fueleu` | Traceable pydantic calculation graph for FuelEU Maritime (Regulation (EU) 2023/1805): `trace.py`, `graph.py`, `calc/`, `factors/`, `models.py`, `assess.py`, `flexibility.py`, `pooling.py` |
 | Local models | Ollama on the developer laptop | `gemma4:12b` (chat), `nomic-embed-text` (embeddings) |
 
 **Hard rules**
 
 1. The system under test reads **only** `corpus/` and its own `config/`/`profiles/`. It must never read
-   `truth/`, `eval/defects.json` or `eval/questions.jsonl` answers. Violating this makes every score meaningless.
+   `truth/`, `eval/defects.json`, `eval/questions.jsonl` or `eval/questions_heldout.jsonl`. Violating this makes
+   every score meaningless.
    Add a test that fails if any runtime module opens a path under `truth/` or `eval/`.
 2. **The language model never does arithmetic.** Every number in an answer or narrative is a `CalcStep`
    produced by code, or a value quoted from a document with its source.
@@ -65,11 +66,12 @@ Baseline failures and their cause (from `eval/results/rag_baseline.jsonl`):
 
 ## 2. The corpus in brief (what the system must handle)
 
-- **Documents** (22, Markdown/TXT/EML): methodology notes (current v3, archived v2), FAT reports per engine,
-  supplier EPD summaries (+ one archived, expired EPD), email threads (supplier, customers), meeting notes,
-  tender request and draft answer, quarterly management update.
-- **Tables** (24, CSV/XLSX): test-bench curves per engine, vendor spend, supplier carbon questionnaires,
-  vessel telemetry (monthly), deliveries, facility energy, claim register.
+- **Documents** (23, Markdown/TXT/EML): methodology notes (Category 11 current v3 and archived v2, Scope 1/2
+  operations v1), FAT reports per engine, supplier EPD summaries (+ one archived, expired EPD), email threads
+  (supplier, customers), meeting notes, tender request and draft answer, quarterly management update.
+- **Tables** (27, CSV/XLSX): test-bench curves per engine, vendor spend, supplier carbon questionnaires,
+  vessel telemetry (monthly), customer voyage reports (MRV scope per voyage), deliveries, facility energy,
+  claim register.
 - **Entities:** 4 engine models (W-20, W-26, W-32DF, W-46F), 15 suppliers (S01-S15, "Supplier A Oy"...),
   8 vessels (V01-V08, named), 3 factories, 10 people, 4 sustainability claims (C01-C04).
 - **Planted defects** (12): conflicting values (supplier email, two questionnaires), unit mismatch, superseded
