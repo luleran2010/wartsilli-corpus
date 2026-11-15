@@ -164,7 +164,7 @@ storyteller/
     ingest/                       # loaders, chunking, catalog (5.2)
     entities/                     # entity index (5.3)
     facts/                        # extraction, rules, conflicts, plausibility (5.4)
-    store/                        # SQLite structured store, completeness checks (5.5)
+    store/                        # SQLite structured store, completeness checks, trace index (5.5)
     calc/                         # calculation module API + registry (5.5)
       modules/
         fueleu/                   # ported FuelEU library
@@ -175,7 +175,7 @@ storyteller/
     llm.py                        # Ollama client (chat, embed, JSON-schema output)
   prompts/                        # every prompt as a separate file
   tests/
-  runs/                           # run outputs, scored with wartsilli-corpus/baseline/score.py
+  runs/                           # run outputs (answers + traces/), scored with wartsilli-corpus/baseline/score.py
 ```
 
 Answers for scoring are written in the same JSONL format as `wartsilli-corpus/baseline/rag_baseline.py`
@@ -369,6 +369,42 @@ Sourced = Annotated[...]          # a value plus Evidence (+ Alternatives); reco
 - **Linking:** use `Trace.link_upstream` to join an engine-level trace (SFOC from the FAT report) into the FuelEU
   trace of a customer vessel, so one fact feeds both the OEM's Category 11 and the customer's FuelEU balance.
 
+**4c. Trace storage.** Every calculation result is persisted, so any number in any answer or narrative can be
+audited later and recalculated when an input changes.
+
+- **Trace files:** one JSON file per calculation, written with `Trace.to_json()`:
+  `runs/<run>/traces/<trace_id>.json`. `trace_id` = `<module>:<inputs_hash[:12]>` (e.g.
+  `cat11_use_phase:3f9a1c0b7d2e`), so the same inputs always map to the same file.
+- **Index table** in the structured store (SQLite):
+
+  ```sql
+  CREATE TABLE calc_results (
+    trace_id        TEXT PRIMARY KEY,
+    module          TEXT NOT NULL,      -- cat11_use_phase, scope12_operations, fueleu, ...
+    module_version  TEXT NOT NULL,      -- code version + reference document version (e.g. "1.0/methodology v3")
+    inputs_hash     TEXT NOT NULL,      -- hash of all input values, units and their evidence sources
+    headline_id     TEXT NOT NULL,      -- CalcStep id of the main result
+    headline_value  TEXT NOT NULL,      -- Decimal as text, never float
+    unit            TEXT NOT NULL,
+    run             TEXT NOT NULL,
+    created_at      TEXT NOT NULL,
+    status          TEXT NOT NULL DEFAULT 'current'   -- current | stale
+  );
+  CREATE TABLE calc_inputs (            -- which facts each result used (for change tracking)
+    trace_id TEXT, fact_key TEXT, evidence_source TEXT,
+    PRIMARY KEY (trace_id, fact_key)
+  );
+  ```
+
+- **Reuse:** before running a module, look up `(module, module_version, inputs_hash)`; if a current result exists,
+  return the stored trace instead of recomputing.
+- **Links from text:** every answer and narrative stores the `trace_id`s it used (in the run's JSONL output and next
+  to the narrative), so each number in a text points to its stored trace and HTML graph.
+- **Change tracking:** when a resolved fact changes (e.g. a corrected EPD or a new methodology version), all results
+  whose `calc_inputs` contain that fact are marked `stale`; the next request recomputes them, and the old trace is
+  kept for comparison ("what changed and why").
+- Traces are never edited in place: a recomputation writes a new file and a new row.
+
 **Acceptance:** Q06 answered within 3% with a trace whose evidence cites the v3 methodology note and the W-38
 FAT report; Q12 reports the three missing months of the vessel it asks about; Q13 returns Scope 1 and 2 within 3%
 with a trace from the six facility files (and agrees with the Scope 1/2 note and the full-year summary).
@@ -389,7 +425,8 @@ with a trace from the six facility files (and agrees with the Scope 1/2 note and
    (else regenerate); every cited path must exist; no text matching a non-approved claim from the claim
    register (claim guard).
 
-Output for scoring: JSONL as described in section 4, with `retrieved` = all evidence sources used.
+Output for scoring: JSONL as described in section 4, with `retrieved` = all evidence sources used and `traces` =
+the `trace_id`s of every calculation the answer relies on (see 4c).
 
 ### 5.7 Narrative generation (the Storyteller output)
 
@@ -536,7 +573,7 @@ the ported library is corrected too).
 | **0. Setup** (0.5 day) | New repo, `pyproject`, Ollama client with JSON-schema output, settings, path guard test (rule 1), copy FuelEU library into `calc/modules/fueleu/`, port its tests | FuelEU tests pass in the new repo; guard test passes |
 | **1. tracecalc** (1 day) | Generalise trace/graph (5.1): `Evidence`, `Alternative`, `citations()`, JSON round-trip, graph shows status | Unit tests; HTML graph of a FuelEU example opens and shows evidence |
 | **2. Catalog + entities** (2 days) | 5.2 and 5.3, retrieval with entity expansion and status labels; answer writer v0 | `st_entities` run: Q08 and Q10 pass, no trap citations; >= 10/13 |
-| **3. Store + calc modules** (2-3 days) | 5.5: SQLite store, completeness checks, tools, `cat11_use_phase`, `scope12_operations`, orchestrator tool loop | `st_calc` run: Q06, Q12, Q13 pass; traces cite the right files; >= 12/13 |
+| **3. Store + calc modules** (2-3 days) | 5.5: SQLite store, completeness checks, tools, `cat11_use_phase`, `scope12_operations`, trace storage (4c), orchestrator tool loop | `st_calc` run: Q06, Q12, Q13 pass; traces cite the right files; >= 12/13 |
 | **4. Facts + rules** (2-3 days) | 5.4: extraction, source rules, conflicts, plausibility; resolved facts feed the calc input bindings | `st_facts` run: Q09 passes, Q03/Q08 answers explain the conflict and the rule; 13/13; judge >= 1.8 |
 | **5. Narratives** (2 days) | 5.7: content plan, audience prompts, claim guard, trace export | Narrative rubric set passes; no unapproved claims in any output |
 | **6. Codegen agent** (3-4 days) | Section 6: spec extraction, scaffolding, validation loop, G1-G3 | G1 within 0.5%; G2 matches the ported FuelEU library and independent worked examples; generated `cat11_use_phase` can replace the phase-3 one with identical eval results |
