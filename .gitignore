@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 .vscode/
+baseline/.index_*.json
+eval/results/*_mock*

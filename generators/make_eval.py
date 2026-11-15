@@ -70,6 +70,29 @@ qs = [
   "answer": f"Scope 1 {V['scope1_total']} tCO2e, Scope 2 {V['scope2_total']} tCO2e.", "tolerance_pct": 3,
   "sources": [f"facilities/energy_{f['id']}_{f['name'].replace(' ', '_')}_2025.xlsx" for f in T("factories")] + ["sustainability/Q3_2025_sustainability_update.md"]},
 ]
+# Machine checks used by baseline/score.py:
+#   groups: each inner list is an any-of that must match | none: must not appear
+#   all: every string must appear | any: at least one must appear | numbers: a number within tol_pct must appear
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+num = lambda x: float(str(x).replace(",", ""))
+CHECKS = {
+ "Q01": {"all": [V["v3_container_load"]]},
+ "Q02": {"all": [V["w32df_sfoc_75"]], "any": ["ISO 3046", "ISO3046"]},
+ "Q03": {"all": [str(p04["true_value"]), str(p04["document_value"])]},
+ "Q04": {"all": [V["telemetry_engines"], V["telemetry_of"]]},
+ "Q05": {"any": ["rejected", "not approved", "cannot", "should not", "must not", "not allowed", "no,"]},
+ "Q06": {"numbers": [{"value": num(V["cat11_v3_baseline_total"]), "tol_pct": 2}]},
+ "Q07": {"any": [V["w32df_sfoc_75"]], "none": ["zero-emission ready"]},
+ "Q08": {"all": [str(qc["true_value"])]},
+ "Q09": {"all": [str(um["true_value"])], "any": ["1000", "1,000", "kg", "unit"]},
+ "Q10": {"all": [str(old["true_value"])]},
+ "Q11": {"any": ["ISO 3046", "ISO3046"], "all": ["MGO"]},
+ "Q12": {"groups": [[m, MONTHS[int(m[5:]) - 1], MONTHS[int(m[5:]) - 1][:3]] for m in gap["missing_months"]]},
+ "Q13": {"numbers": [{"value": num(V["scope1_total"]), "tol_pct": 3}, {"value": num(V["scope2_total"]), "tol_pct": 3}]},
+}
+for q in qs:
+    q["check"] = CHECKS[q["id"]]
+
 with open(ROOT / "eval/questions.jsonl", "w", encoding="utf-8") as f:
     for q in qs:
         f.write(json.dumps(q, ensure_ascii=False) + "\n")

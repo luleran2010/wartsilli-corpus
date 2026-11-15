@@ -36,3 +36,15 @@ Rule-based (`config/defects.yaml`): conflicting supplier questionnaires, unit mi
 test-bench export without conditions, telemetry with missing months.
 Hand-placed (`jobs/prose_jobs.yaml`): tacit-only fact (P02), supplier email conflict (P04), rejected claim + outdated
 assumption + incomplete LNG claim (P05), archived v2 methodology still marked approved (P10).
+
+## Baseline: naive RAG + scoring
+A deliberately simple retrieval system to measure how far plain RAG gets on the fractured corpus.
+```
+ollama pull nomic-embed-text                       # embedding model (set in config/baseline.yaml)
+python baseline/rag_baseline.py                    # answers -> eval/results/rag_baseline.jsonl
+python baseline/score.py rag_baseline              # deterministic checks, retrieval/citation recall, traps
+python baseline/score.py rag_baseline --judge      # + LLM grade 0-2 per question
+```
+Options: `--name`, `--top-k`, `--only Q03 Q08`. Embeddings are cached per file in `baseline/.index_*.json`.
+Prompts: `prompts/baseline_answer.md`, `prompts/judge.md`. Each question's `check` block in `eval/questions.jsonl`
+defines what a correct answer must contain; reference answers score 13/13.

@@ -1,0 +1,11 @@
+# Naive RAG baseline (baseline/rag_baseline.py)
+ollama_host: http://localhost:11434
+embed_model: nomic-embed-text     # ollama pull nomic-embed-text   (or embeddinggemma)
+chat_model: gemma4:12b
+temperature: 0.2
+num_ctx: 16384
+think: false
+chunk_chars: 1200                 # chunk size in characters
+chunk_overlap: 200
+top_k: 8                          # chunks given to the model per question
+judge_model: gemma4:12b           # used by score.py --judge
