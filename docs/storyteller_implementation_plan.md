@@ -17,7 +17,7 @@ write the request down (section 9.3) and it will be produced there.
 | Asset | Location | What it is |
 |---|---|---|
 | Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (137 files, git tag `stage-137`), `truth/` (answer key), `eval/` (13 dev questions, 12 held-out questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
-| FuelEU library | `C:\Users\luler\Development\nordwerk\backend\src\fueleu` | Traceable pydantic calculation graph for FuelEU Maritime (Regulation (EU) 2023/1805): `trace.py`, `graph.py`, `calc/`, `factors/`, `models.py`, `assess.py`, `flexibility.py`, `pooling.py` |
+| FuelEU library | `C:\Users\luler\Development\nordwerk\backend\src\fueleu` | Traceable pydantic calculation graph for FuelEU Maritime (Regulation (EU) 2023/1805), generated with Claude: `trace.py`, `graph.py`, `calc/`, `factors/`, `models.py`, `assess.py`, `flexibility.py`, `pooling.py` |
 | Local models | Ollama on the developer laptop | `gemma4:12b` (chat), `nomic-embed-text` (embeddings) |
 
 **Hard rules**
@@ -28,7 +28,7 @@ write the request down (section 9.3) and it will be produced there.
    Add a test that fails if any runtime module opens a path under `truth/` or `eval/`.
 2. **The language model never does arithmetic.** Every number in an answer or narrative is a `CalcStep`
    produced by code, or a value quoted from a document with its source.
-3. Runtime is local (Ollama). Development-time tools (the code generator, section 6) may use a stronger model.
+3. Runtime is local (Ollama). Development-time tools (the code generator, section 6) use Claude.
 4. Nothing company-specific in the core packages. Wartsilli lives in `profiles/wartsilli/`.
 5. The FuelEU library may be **copied and modified** into the new codebase (permission given by its owner).
    Keep its tests passing after the move.
@@ -416,7 +416,8 @@ Evaluation: eval Q07 (rubric) plus a small set of narrative requests scored by t
 GHG Protocol guidance, EU ETS maritime, CII...) into a calculation module that implements the API in 5.5,
 so the system adapts to a new company by adding documents and configuration, not hand-written code.
 
-It runs at **development time**, with human review, and may use a stronger model than the runtime.
+It runs at **development time**, with human review, and uses Claude (decision 9.2-2). The FuelEU library itself
+was produced this way, so it is the first worked example of the approach.
 
 ### 6.1 Pipeline
 
@@ -470,7 +471,9 @@ document does not define goes to `open_questions`, never guessed.
 4. Worked examples reproduced within tolerance.
 5. Property tests from the spec (e.g. output scales linearly with hours; non-negative).
 6. **Cross-check against a reference implementation where one exists** (FuelEU: generated module vs the ported
-   hand-written library on its examples).
+   library on its examples). Because the ported library was also generated with Claude, the two may share a
+   mistake: always add **independent** checks as well - numeric examples printed in the regulation or in official
+   guidance, and hand-calculated cases reviewed by a person.
 
 **D. Registration:** add the module to `calc/modules/`, the binding to `calc_modules.yaml`, and the reviewed
 spec + validation report next to it (`spec.yaml`, `VALIDATION.md`).
@@ -480,11 +483,12 @@ spec + validation report next to it (`spec.yaml`, `VALIDATION.md`).
 | Case | Input document | Reference for checking |
 |---|---|---|
 | G1 | `corpus/sustainability/methodology_note_cat11_v3.md` | `wartsilli-corpus/truth/computed_totals.json` (offline test only, never at runtime) |
-| G2 | FuelEU Maritime Regulation text (Annex I, IV) | ported hand-written `fueleu` library |
+| G2 | FuelEU Maritime Regulation text (Annex I, IV) | ported `fueleu` library (earlier Claude-generated version) + independent worked examples |
 | G3 | `corpus/sustainability/methodology_note_scope12_operations.md` (Scope 1/2 formulas + worked example) | `truth/computed_totals.json` -> `scope_1_2` |
 
-Success: G1 within 0.5% of the truth totals for all products and scenarios; G2 equal to the hand-written library
-on its examples.
+Success: G1 within 0.5% of the truth totals for all products and scenarios; G2 equal to the ported library on its
+examples **and** to the independent worked examples (where the two disagree, the independent example decides and
+the ported library is corrected too).
 
 ### 6.3 Prompts (draft, store in `prompts/codegen_*.md`)
 
@@ -535,11 +539,11 @@ on its examples.
 | **3. Store + calc modules** (2-3 days) | 5.5: SQLite store, completeness checks, tools, `cat11_use_phase`, `scope12_operations`, orchestrator tool loop | `st_calc` run: Q06, Q12, Q13 pass; traces cite the right files; >= 12/13 |
 | **4. Facts + rules** (2-3 days) | 5.4: extraction, source rules, conflicts, plausibility; resolved facts feed the calc input bindings | `st_facts` run: Q09 passes, Q03/Q08 answers explain the conflict and the rule; 13/13; judge >= 1.8 |
 | **5. Narratives** (2 days) | 5.7: content plan, audience prompts, claim guard, trace export | Narrative rubric set passes; no unapproved claims in any output |
-| **6. Codegen agent** (3-4 days) | Section 6: spec extraction, scaffolding, validation loop, G1-G3 | G1 within 0.5%; G2 matches the hand-written FuelEU library; generated `cat11_use_phase` can replace the hand-written one with identical eval results |
+| **6. Codegen agent** (3-4 days) | Section 6: spec extraction, scaffolding, validation loop, G1-G3 | G1 within 0.5%; G2 matches the ported FuelEU library and independent worked examples; generated `cat11_use_phase` can replace the phase-3 one with identical eval results |
 | **7. FuelEU customer story** (1-2 days) | Telemetry -> FuelEU adapter, `link_upstream` from engine trace, customer narrative | Traceable "what this engine means for your FuelEU balance" for the six vessels with voyage reports (V01, V02, V04, V09, V10, V13); telemetry gaps noted in the trace |
 
 Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the most effort; the generator
-(phase 6) is built once the module API has been proven by hand-written modules.
+(phase 6) is built once the module API has been proven by the phase-3 modules.
 
 ---
 
@@ -552,13 +556,14 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
 | Local 12B model unreliable at tool calling | JSON plan fallback executed by code; keep tool count small |
 | LLM extraction invents values | verbatim-in-source check; plausibility ranges; reject and log |
 | Overfitting to the synthetic corpus | profile-driven config, held-out questions, second synthetic company later |
-| Generated calc code subtly wrong | human-reviewed spec, unit checks, worked examples, cross-check with reference implementations |
+| Generated calc code subtly wrong | human-reviewed spec, unit checks, worked examples, cross-check with reference implementations; independent examples, because two Claude-generated implementations can share a mistake |
 | FuelEU scope assumptions misread as facts | record every assumption as an explicit `constant`/`input` step with a note |
 
 ### 9.2 Decisions to confirm with the project owner
 
 1. New repository name and location (proposed `storyteller/` next to `wartsilli-corpus/`).
-2. Stronger model for the codegen agent (development time) - acceptable, or local only?
+2. ~~Stronger model for the codegen agent (development time) - acceptable, or local only?~~ **Decided:** Claude is
+   used for the codegen agent at development time (the FuelEU library was generated the same way); runtime stays local.
 3. Whether `tracecalc` should be published as its own package (useful beyond Wartsilli).
 4. Reporting date for status derivation (proposed 2025-12-31, the corpus reporting year end).
 
