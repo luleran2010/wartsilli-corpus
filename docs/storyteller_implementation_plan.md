@@ -450,7 +450,7 @@ spec + validation report next to it (`spec.yaml`, `VALIDATION.md`).
 |---|---|---|
 | G1 | `corpus/sustainability/methodology_note_cat11_v3.md` | `wartsilli-corpus/truth/computed_totals.json` (offline test only, never at runtime) |
 | G2 | FuelEU Maritime Regulation text (Annex I, IV) | ported hand-written `fueleu` library |
-| G3 | `scope12_operations` from a short methodology paragraph (to be written in the corpus repo) | `truth/computed_totals.json` -> `scope_1_2` |
+| G3 | `corpus/sustainability/methodology_note_scope12_operations.md` (Scope 1/2 formulas + worked example) | `truth/computed_totals.json` -> `scope_1_2` |
 
 Success: G1 within 0.5% of the truth totals for all products and scenarios; G2 equal to the hand-written library
 on its examples.
@@ -489,7 +489,8 @@ on its examples.
   - conflict-detection recall against the planted conflicts (offline test may read `eval/defects.json`),
   - calculation modules vs `truth/computed_totals.json` (offline test only).
 - **Regression:** CI runs component tests on every commit; the full LLM eval runs on demand.
-- Watch for **overfitting** to 13 questions: phase 5 adds held-out questions (requested from the corpus repo).
+- Watch for **overfitting** to the 13 development questions: `eval/questions_heldout.jsonl` (12 questions) is reserved
+  for final comparisons after each phase; never tune prompts or rules on it.
 
 ---
 
