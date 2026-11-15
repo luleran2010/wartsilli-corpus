@@ -373,8 +373,9 @@ Sourced = Annotated[...]          # a value plus Evidence (+ Alternatives); reco
 audited later and recalculated when an input changes.
 
 - **Trace files:** one JSON file per calculation, written with `Trace.to_json()`:
-  `runs/<run>/traces/<trace_id>.json`. `trace_id` = `<module>:<inputs_hash[:12]>` (e.g.
-  `cat11_use_phase:3f9a1c0b7d2e`), so the same inputs always map to the same file.
+  `runs/<run>/traces/<trace_id>.json`. `trace_id` = `<module>:<hash(module_version + inputs_hash)[:12]>` (e.g.
+  `cat11_use_phase:3f9a1c0b7d2e`), so the same module version with the same inputs always maps to the same file,
+  and a new module version or a changed input always gets a new one.
 - **Index table** in the structured store (SQLite):
 
   ```sql
