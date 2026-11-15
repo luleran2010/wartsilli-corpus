@@ -16,7 +16,7 @@ write the request down (section 9.3) and it will be produced there.
 
 | Asset | Location | What it is |
 |---|---|---|
-| Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (50 files), `truth/` (answer key), `eval/` (13 dev questions, 12 held-out questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
+| Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (137 files, git tag `stage-137`), `truth/` (answer key), `eval/` (13 dev questions, 12 held-out questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
 | FuelEU library | `C:\Users\luler\Development\nordwerk\backend\src\fueleu` | Traceable pydantic calculation graph for FuelEU Maritime (Regulation (EU) 2023/1805): `trace.py`, `graph.py`, `calc/`, `factors/`, `models.py`, `assess.py`, `flexibility.py`, `pooling.py` |
 | Local models | Ollama on the developer laptop | `gemma4:12b` (chat), `nomic-embed-text` (embeddings) |
 
@@ -46,16 +46,16 @@ retrieval recall, citation recall, trap citations, optional LLM judge).
 
 | Run | Checks passed | Judge mean | Trap citations | Notes |
 |---|---|---|---|---|
-| Naive RAG baseline (`rag_baseline`) | 8/13* | 1.38 | 1 | *Q06 was replaced after this run; re-run `--only Q06` |
+| Naive RAG baseline (`rag_baseline`, stage-137 corpus) | 7/13 | 1.38 | 0 | retrieval recall 0.60, citation recall 0.53 |
 | Target after phase 2 | >= 10/13 | >= 1.6 | 0 | Q08, Q10 fixed |
 | Target after phase 3 | >= 12/13 | >= 1.7 | 0 | Q06, Q12, Q13 fixed |
 | Target after phase 4 | 13/13 | >= 1.8 | 0 | Q09 fixed, Q03/Q08 explain conflicts |
 
-Baseline failures and their cause (from `eval/results/rag_baseline.jsonl`):
+Baseline failures and their cause (observed on the earlier 50-file corpus; re-check against `eval/results/rag_baseline.jsonl` for stage-137):
 
 | Q | Type | Baseline behaviour | Fixed by |
 |---|---|---|---|
-| Q06 | calculation | (new question) needs rated power + interpolated SFOC + v3 assumptions + emission factor | Calculation modules (5.5) |
+| Q06 | calculation | needs rated power + SFOC interpolated at 65% load + v3 assumptions + emission factor (W-38, container; not stated anywhere) | Calculation modules (5.5) |
 | Q08 | reconciliation | Retrieved EPD and questionnaire, chose questionnaire value | Source rules (5.4) |
 | Q09 | normalisation | Noticed implausibility, no reason, no EPD value | Plausibility checks (5.4) |
 | Q10 | version awareness | Used expired 2021 EPD; current EPD not retrieved | Catalog (5.2) + entity index (5.3) |
@@ -66,17 +66,24 @@ Baseline failures and their cause (from `eval/results/rag_baseline.jsonl`):
 
 ## 2. The corpus in brief (what the system must handle)
 
-- **Documents** (23, Markdown/TXT/EML): methodology notes (Category 11 current v3 and archived v2, Scope 1/2
-  operations v1), FAT reports per engine, supplier EPD summaries (+ one archived, expired EPD), email threads
-  (supplier, customers), meeting notes, tender request and draft answer, quarterly management update.
-- **Tables** (27, CSV/XLSX): test-bench curves per engine, vendor spend, supplier carbon questionnaires,
-  vessel telemetry (monthly), customer voyage reports (MRV scope per voyage), deliveries, facility energy,
-  claim register.
-- **Entities:** 4 engine models (W-20, W-26, W-32DF, W-46F), 15 suppliers (S01-S15, "Supplier A Oy"...),
-  8 vessels (V01-V08, named), 3 factories, 10 people, 4 sustainability claims (C01-C04).
-- **Planted defects** (12): conflicting values (supplier email, two questionnaires), unit mismatch, superseded
-  EPD, archived methodology still marked approved, test export without conditions, telemetry gap, tacit-only
-  fact (meeting notes), rejected claim used by sales, outdated assumption, incomplete LNG claim.
+Stage-137 (git tag `stage-137`): 137 files = 68 documents (~72k words, generated with gemma4:12b) + 69 tables.
+
+- **Documents** (68, Markdown/TXT/EML): methodology notes (Category 11 v3 and archived v2, Scope 1/2 operations),
+  FAT reports for 10 engines, 14 supplier EPD summaries (+ 2 archived, expired EPDs), 9 supplier email threads,
+  6 customer email threads, 3 tender requests + 3 draft answers, 7 meeting notes (assumptions workshop, supplier
+  data review, claims review board, fleet data review, 3 tender kickoffs), 6 service reports, quarterly updates
+  Q1-Q3 and a full-year summary.
+- **Tables** (69, CSV/XLSX): test-bench curves (10), vendor spend, 24 supplier carbon questionnaires, vessel
+  telemetry (20), shipowner voyage reports with MRV scope per voyage (6), deliveries (full year + by quarter),
+  facility energy (6), claim register.
+- **Entities:** 10 engine models (W-14 ... W-50DF, incl. dual-fuel W-32DF/W-34DF/W-50DF and gas engine W-25SG),
+  40 suppliers (S01-S40, "Supplier A Oy" ... "Supplier AN Oy"), 25 vessels (V01-V25, named), 6 customers (K1-K6),
+  6 sites, 3 tenders (T1-T3), 11 people, 4 sustainability claims (C01-C04).
+- **Planted defects** (24): conflicting values (supplier emails, questionnaires, a service report vs telemetry),
+  unit mismatches, superseded EPDs, archived methodology still marked approved, test exports without conditions,
+  telemetry gaps, a tacit fact in meeting notes, rejected claim used by sales (two threads), outdated v2
+  assumptions in a customer email, an incomplete LNG claim. **Version trap:** Q1 and Q2 updates use methodology v2,
+  Q3 and the full-year summary use v3.
 - Sales and sustainability use **different segment names** ("Merchant - Container" vs "container vessels").
 
 The defect list is the specification of what the knowledge layer must detect. Do not read `eval/defects.json`
@@ -214,7 +221,7 @@ main path; they go to the structured store (5.5). Keep a text rendering of small
 
 Embeddings: Ollama `nomic-embed-text`, cached by content hash (same approach as `baseline/rag_baseline.py`).
 
-**Acceptance:** the catalog marks `procurement/archive/EPD_summary_S05_2021.md` as expired and
+**Acceptance:** the catalog marks both archived EPDs (`procurement/archive/EPD_summary_*_2021.md`) as expired and
 `sustainability/archive/methodology_note_cat11_v2.md` as superseded by the v3 note, without access to `truth/`.
 
 ### 5.3 Entity index (step 2)
@@ -232,8 +239,8 @@ Embeddings: Ollama `nomic-embed-text`, cached by content hash (same approach as 
   ranked by similarity, plus the normal top-k. Current-status documents rank above superseded/expired ones;
   superseded/expired are kept but labelled.
 
-**Acceptance:** for Q10 ("Which EPD value is valid for Supplier E Oy?") both the current and the archived S05
-EPD are retrieved and labelled with their status.
+**Acceptance:** for Q10 ("Which EPD value is valid for <supplier>?") both the current and the archived EPD of that
+supplier are retrieved and labelled with their status.
 
 ### 5.4 Fact table, source rules, conflicts and plausibility (step 3)
 
@@ -269,9 +276,10 @@ Pick the winner by rules; record losers as `Alternative`s with the reason. Outpu
 Out-of-range values get a diagnosis attempt: if value/1000 is in range -> "probable kg/t labelled as t/t".
 
 **Acceptance:**
-- S14 and S03: EPD value wins over questionnaire, conflict recorded (Q08).
-- S10: questionnaire value 1680 flagged as probable unit error; EPD value used (Q09).
-- S02: supplier email value loses to EPD (Q03).
+- All conflicting questionnaires and supplier emails: EPD value wins, conflict recorded (Q03, Q08, H04).
+- Both unit-mismatch questionnaires flagged as probable kg/t errors; EPD value used (Q09).
+- The service report load that contradicts telemetry is flagged; telemetry wins.
+(Targets are listed in `truth/defect_plan.json`; use it only in offline tests.)
 
 ### 5.5 Structured store and calculation modules (step 4)
 
@@ -340,7 +348,7 @@ Sourced = Annotated[...]          # a value plus Evidence (+ Alternatives); reco
 - **Linking:** use `Trace.link_upstream` to join an engine-level trace (SFOC from the FAT report) into the FuelEU
   trace of a customer vessel, so one fact feeds both the OEM's Category 11 and the customer's FuelEU balance.
 
-**Acceptance:** Q06 answered within 3% with a trace whose evidence cites the v3 methodology note and the W-26
+**Acceptance:** Q06 answered within 3% with a trace whose evidence cites the v3 methodology note and the W-38
 FAT report; Q12 reports months 2025-02..04 missing; Q13 returns Scope 1 and 2 within 3% with a trace from the
 three facility files (and agrees with the Q3 update).
 
@@ -546,5 +554,8 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
   MRV scope label (intra-EU / EU-to-non-EU / non-EU-to-EU) and MGO/LNG consumed. Voyage fuel sums exactly to the
   telemetry totals. The FuelEU share rule (100% intra-EU, 50% to or from a non-EU port) is not stated in the
   corpus: it must come from the FuelEU module.
+
+- **Stage-137 corpus** (2026-11-15): the full-scale corpus described in section 2, 24 planted defects, all verified
+  present after generation. Calculation questions (Q06, H05, H10) are guarded: their answers are not stated in any document.
 
 Still open, request when needed: a second synthetic company with different document conventions.
