@@ -286,7 +286,7 @@ Out-of-range values get a diagnosis attempt: if value/1000 is in range -> "proba
 **4a. Structured store.** Load every CSV/XLSX into SQLite with normalised column names and a `source_file`
 column. Keep a table registry: name, source file, columns, units (parsed from headers like `SFOC_g/kWh`), entity
 links. **Completeness checks** run at load time and are stored as facts, e.g. time series per vessel:
-months present vs expected (V05: 9 of 12, missing 2025-02..04).
+months present vs expected (e.g. V20 Riga Courier: 9 of 12, missing 2025-05..07).
 
 Tools exposed to the orchestrator (pydantic input/output models, auto-converted to JSON schema):
 
@@ -349,8 +349,8 @@ Sourced = Annotated[...]          # a value plus Evidence (+ Alternatives); reco
   trace of a customer vessel, so one fact feeds both the OEM's Category 11 and the customer's FuelEU balance.
 
 **Acceptance:** Q06 answered within 3% with a trace whose evidence cites the v3 methodology note and the W-38
-FAT report; Q12 reports months 2025-02..04 missing; Q13 returns Scope 1 and 2 within 3% with a trace from the
-three facility files (and agrees with the Q3 update).
+FAT report; Q12 reports the three missing months of the vessel it asks about; Q13 returns Scope 1 and 2 within 3%
+with a trace from the six facility files (and agrees with the Scope 1/2 note and the full-year summary).
 
 ### 5.6 Orchestrator and answer writer (steps 5-6)
 
@@ -515,7 +515,7 @@ on its examples.
 | **4. Facts + rules** (2-3 days) | 5.4: extraction, source rules, conflicts, plausibility; resolved facts feed the calc input bindings | `st_facts` run: Q09 passes, Q03/Q08 answers explain the conflict and the rule; 13/13; judge >= 1.8 |
 | **5. Narratives** (2 days) | 5.7: content plan, audience prompts, claim guard, trace export | Narrative rubric set passes; no unapproved claims in any output |
 | **6. Codegen agent** (3-4 days) | Section 6: spec extraction, scaffolding, validation loop, G1-G3 | G1 within 0.5%; G2 matches the hand-written FuelEU library; generated `cat11_use_phase` can replace the hand-written one with identical eval results |
-| **7. FuelEU customer story** (1-2 days) | Telemetry -> FuelEU adapter, `link_upstream` from engine trace, customer narrative | Traceable "what this engine means for your FuelEU balance" for V01-V06, V05 gap noted in the trace |
+| **7. FuelEU customer story** (1-2 days) | Telemetry -> FuelEU adapter, `link_upstream` from engine trace, customer narrative | Traceable "what this engine means for your FuelEU balance" for the six vessels with voyage reports (V01, V02, V04, V09, V10, V13); telemetry gaps noted in the trace |
 
 Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the most effort; the generator
 (phase 6) is built once the module API has been proven by hand-written modules.
@@ -544,13 +544,14 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
 ### 9.3 Data delivered by the corpus repository (2026-11-15)
 
 - **Scope 1/2 methodology note** (`corpus/sustainability/methodology_note_scope12_operations.md`, job P13): formulas,
-  emission factors, a worked example for Gdansk Assembly, per-site results. Input for codegen case G3. Note: site
-  values are rounded individually, so they sum to 1 tCO2e more than the stated totals (realistic rounding).
+  emission factors, a worked example for Gdansk Assembly, per-site results for six sites. Input for codegen case G3.
+  Note: site values are rounded individually, so they sum to slightly different totals than stated (Scope 1: 1 tCO2e
+  less, Scope 2: 2 tCO2e more) - realistic rounding that a careful system may flag.
 - **Held-out questions** (`eval/questions_heldout.jsonl`, H01-H12): retrieval, version awareness, claim safety,
   reconciliation, calculations, aggregation from telemetry, knowledge capture, a FuelEU scope share, and one
   abstention question (2024 data does not exist). Use only for final comparisons, never during development.
   Score with `python baseline/score.py <run> --questions eval/questions_heldout.jsonl`.
-- **Customer voyage reports** (`corpus/fleet/voyage_reports/`, vessels V01, V02, V04): per voyage the ports, the
+- **Customer voyage reports** (`corpus/fleet/voyage_reports/`, six dual-fuel vessels V01, V02, V04, V09, V10, V13): per voyage the ports, the
   MRV scope label (intra-EU / EU-to-non-EU / non-EU-to-EU) and MGO/LNG consumed. Voyage fuel sums exactly to the
   telemetry totals. The FuelEU share rule (100% intra-EU, 50% to or from a non-EU port) is not stated in the
   corpus: it must come from the FuelEU module.
