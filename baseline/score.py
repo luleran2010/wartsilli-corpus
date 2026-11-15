@@ -53,9 +53,9 @@ def cited_files(answer, files):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("name"); ap.add_argument("--judge", action="store_true")
+    ap.add_argument("name"); ap.add_argument("--judge", action="store_true"); ap.add_argument("--questions", default="eval/questions.jsonl")
     a = ap.parse_args()
-    qs = {q["id"]: q for q in map(json.loads, (ROOT / "eval/questions.jsonl").read_text(encoding="utf-8").splitlines()) if q}
+    qs = {q["id"]: q for q in map(json.loads, (ROOT / a.questions).read_text(encoding="utf-8").splitlines()) if q}
     res = [json.loads(l) for l in (ROOT / f"eval/results/{a.name}.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
     files = [str(p.relative_to(ROOT / "corpus")).replace("\\", "/") for p in (ROOT / "corpus").rglob("*") if p.is_file()]
     cfg = load_cfg() if a.judge else None
@@ -68,7 +68,8 @@ def main():
         cited = cited_files(r["answer"], files)
         got = {x["file"] for x in r["retrieved"]}
         row = {"id": q["id"], "type": q["type"], "check": ok, "why": why,
-               "retrieval": round(len(src & got) / len(src), 2), "citation": round(len(src & cited) / len(src), 2),
+               "retrieval": round(len(src & got) / len(src), 2) if src else 1.0,
+               "citation": round(len(src & cited) / len(src), 2) if src else (1.0 if not cited else 0.0),
                "trap": sorted(traps & cited)}
         if a.judge:
             g = json.loads(chat(cfg, jt.substitute(question=q["question"], reference=q.get("answer", "(see rubric)"),

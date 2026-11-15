@@ -51,3 +51,10 @@ emission_factors:            # tCO2 per t fuel (IMO-style values)
 grid_tco2_per_mwh: {FI: 0.072, PL: 0.660}   # location-based, illustrative
 natural_gas_tco2_per_mwh: 0.202
 gwp100_ch4: 29.8             # IPCC AR6, fossil methane
+
+# Customer voyage reports (shipowner MRV-style exports) for FuelEU scope
+voyage_reports:
+  vessels: [V01, V02, V04]          # dual-fuel W-32DF vessels
+  owner: NordShip AS
+  eu_ports: [Rotterdam, Hamburg, Antwerp, Gdansk, Helsinki, Gothenburg, Le Havre, Bremerhaven]
+  non_eu_ports: [Felixstowe, Southampton, Halifax]

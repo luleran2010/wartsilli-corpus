@@ -1,0 +1,37 @@
+Vessel,Voyage No,Departure,Port of departure,Port of arrival,MRV scope,MGO consumed (t),LNG consumed (t)
+Kvarken Star,V04-001,2025-01-03,Hamburg,Antwerp,intra-EU,146.7,103.4
+Kvarken Star,V04-002,2025-01-13,Antwerp,Helsinki,intra-EU,175.7,123.9
+Kvarken Star,V04-003,2025-01-21,Helsinki,Southampton,EU-to-non-EU,162.2,114.3
+Kvarken Star,V04-004,2025-02-04,Southampton,Bremerhaven,non-EU-to-EU,196.5,113.4
+Kvarken Star,V04-005,2025-02-10,Bremerhaven,Southampton,EU-to-non-EU,247.8,143.0
+Kvarken Star,V04-006,2025-02-16,Southampton,Bremerhaven,non-EU-to-EU,194.5,112.2
+Kvarken Star,V04-007,2025-02-22,Bremerhaven,Hamburg,intra-EU,117.6,67.8
+Kvarken Star,V04-008,2025-03-03,Hamburg,Gothenburg,intra-EU,180.1,201.6
+Kvarken Star,V04-009,2025-03-11,Gothenburg,Halifax,EU-to-non-EU,158.2,177.1
+Kvarken Star,V04-010,2025-03-20,Halifax,Rotterdam,non-EU-to-EU,95.8,107.2
+Kvarken Star,V04-011,2025-04-03,Rotterdam,Southampton,EU-to-non-EU,126.6,107.7
+Kvarken Star,V04-012,2025-04-08,Southampton,Bremerhaven,non-EU-to-EU,125.8,107.1
+Kvarken Star,V04-013,2025-04-17,Bremerhaven,Gdansk,intra-EU,188.7,160.6
+Kvarken Star,V04-014,2025-04-25,Gdansk,Felixstowe,EU-to-non-EU,132.6,112.8
+Kvarken Star,V04-015,2025-05-02,Felixstowe,Rotterdam,non-EU-to-EU,94.6,91.1
+Kvarken Star,V04-016,2025-05-10,Rotterdam,Hamburg,intra-EU,109.6,105.6
+Kvarken Star,V04-017,2025-05-18,Hamburg,Rotterdam,intra-EU,184.6,177.8
+Kvarken Star,V04-018,2025-05-22,Rotterdam,Antwerp,intra-EU,96.0,92.4
+Kvarken Star,V04-019,2025-06-01,Antwerp,Le Havre,intra-EU,265.6,202.5
+Kvarken Star,V04-020,2025-06-16,Le Havre,Antwerp,intra-EU,315.9,240.8
+Kvarken Star,V04-021,2025-07-04,Antwerp,Le Havre,intra-EU,144.4,63.4
+Kvarken Star,V04-022,2025-07-09,Le Havre,Bremerhaven,intra-EU,84.6,37.1
+Kvarken Star,V04-023,2025-07-16,Bremerhaven,Hamburg,intra-EU,160.4,70.3
+Kvarken Star,V04-024,2025-07-24,Hamburg,Halifax,EU-to-non-EU,147.7,64.8
+Kvarken Star,V04-025,2025-08-02,Halifax,Gothenburg,non-EU-to-EU,172.4,177.9
+Kvarken Star,V04-026,2025-08-12,Gothenburg,Hamburg,intra-EU,255.4,263.6
+Kvarken Star,V04-027,2025-08-19,Hamburg,Halifax,EU-to-non-EU,155.7,160.8
+Kvarken Star,V04-028,2025-09-02,Halifax,Bremerhaven,non-EU-to-EU,212.7,230.0
+Kvarken Star,V04-029,2025-09-18,Bremerhaven,Halifax,EU-to-non-EU,190.2,205.6
+Kvarken Star,V04-030,2025-10-03,Halifax,Hamburg,non-EU-to-EU,143.0,104.2
+Kvarken Star,V04-031,2025-10-10,Hamburg,Le Havre,intra-EU,302.9,220.7
+Kvarken Star,V04-032,2025-10-19,Le Havre,Gdansk,intra-EU,161.5,117.7
+Kvarken Star,V04-033,2025-11-01,Gdansk,Le Havre,intra-EU,180.1,174.0
+Kvarken Star,V04-034,2025-11-17,Le Havre,Rotterdam,intra-EU,253.4,245.0
+Kvarken Star,V04-035,2025-12-04,Rotterdam,Gothenburg,intra-EU,281.9,219.2
+Kvarken Star,V04-036,2025-12-18,Gothenburg,Rotterdam,intra-EU,188.3,146.4

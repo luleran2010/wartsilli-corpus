@@ -412,5 +412,55 @@
     ],
     "scope1_total": 17199,
     "scope2_total": 6824
+  },
+  "fueleu_scope": {
+    "V01": {
+      "voyages": 38,
+      "fuel_mgo_t": 6199.0,
+      "fuel_lng_t": 4956.6,
+      "in_scope_mgo_t": 4686.7,
+      "in_scope_lng_t": 3658.4,
+      "in_scope_share_pct": 74.8,
+      "by_scope": {
+        "intra-EU": 19,
+        "EU-to-non-EU": 9,
+        "non-EU-to-EU": 9,
+        "non-EU": 1
+      }
+    },
+    "V02": {
+      "voyages": 38,
+      "fuel_mgo_t": 5499.1,
+      "fuel_lng_t": 4100.3,
+      "in_scope_mgo_t": 3868.9,
+      "in_scope_lng_t": 2918.9,
+      "in_scope_share_pct": 70.7,
+      "by_scope": {
+        "intra-EU": 18,
+        "EU-to-non-EU": 9,
+        "non-EU-to-EU": 9,
+        "non-EU": 2
+      }
+    },
+    "V04": {
+      "voyages": 36,
+      "fuel_mgo_t": 6349.7,
+      "fuel_lng_t": 5163.0,
+      "in_scope_mgo_t": 5071.6,
+      "in_scope_lng_t": 4098.4,
+      "in_scope_share_pct": 79.7,
+      "by_scope": {
+        "intra-EU": 20,
+        "EU-to-non-EU": 8,
+        "non-EU-to-EU": 8,
+        "non-EU": 0
+      }
+    }
+  },
+  "fueleu_scope_rule": {
+    "intra-EU": 1.0,
+    "EU-to-non-EU": 0.5,
+    "non-EU-to-EU": 0.5,
+    "non-EU": 0.0
   }
 }

@@ -288,3 +288,24 @@
   must_include:
     Message 2: ["${pe_v3_baseline_w46f_power_plant_life}", "${w46f_sfoc_75}"]
   defects: []
+
+- id: P13
+  path: sustainability/methodology_note_scope12_operations.md
+  doc_type: ops_methodology_note
+  title: "Methodology note: Scope 1 and Scope 2 emissions of own operations (v1)"
+  author: analyst
+  date: "2025-10-01"
+  task: Document how ${company} calculates Scope 1 and location-based Scope 2 emissions of its three production sites for reporting year ${year}.
+  facts:
+    - "Document owner: ${analyst}. Approver: ${head_sus}. Version v1, approved 2025-10-01. Status: approved."
+    - "Sites in scope:\n${factory_table}"
+    - "Scope 1 = natural gas burned (MWh) x ${ef_gas_mwh} tCO2/MWh + test-bed fuel MGO (t) x ${ef_mgo} tCO2/t."
+    - "Scope 2 (location-based) = purchased electricity (MWh) x (1 - renewable share) x grid factor of the site's country. Grid factors: Finland ${grid_fi} tCO2/MWh, Poland ${grid_pl} tCO2/MWh. Renewable electricity is covered by guarantees of origin and counted as zero."
+    - "Worked example, ${f3_name} (${f3_country}): natural gas ${f3_gas} MWh x ${ef_gas_mwh} = ${f3_s1_gas} tCO2; test-bed fuel ${f3_testfuel} t x ${ef_mgo} = ${f3_s1_test} tCO2; Scope 1 = ${f3_s1} tCO2. Electricity ${f3_elec} MWh, ${f3_ren}% renewable, fossil share ${f3_elec_fossil} MWh x ${grid_pl} = Scope 2 ${f3_s2} tCO2."
+    - "Results ${year}: ${f1_name} Scope 1 ${f1_s1}, Scope 2 ${f1_s2}; ${f2_name} Scope 1 ${f2_s1}, Scope 2 ${f2_s2}; ${f3_name} Scope 1 ${f3_s1}, Scope 2 ${f3_s2} (tCO2e). Totals: Scope 1 ${scope1_total} tCO2e, Scope 2 ${scope2_total} tCO2e."
+    - "Source data: annual site energy files from Facilities (one file per site)."
+  must_include:
+    Calculation method: ["${ef_gas_mwh}", "${grid_pl}"]
+    Worked example: ["${f3_s1}", "${f3_s2}"]
+    Results summary: ["${scope1_total}", "${scope2_total}"]
+  defects: []

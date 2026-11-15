@@ -1,0 +1,25 @@
+label: Internal methodology note for own operations (controlled document)
+format: md
+tone: Formal, precise, explanatory. Written for internal reviewers and external auditors.
+sections:
+  - heading: Document control
+    words: 110
+    instruction: Owner, approver, version, approval date, status and related documents. A short Markdown table is welcome.
+  - heading: Purpose and scope
+    words: 180
+    instruction: Why Scope 1 and Scope 2 emissions of own operations are reported, which sites are covered, and the reporting year.
+  - heading: Calculation method
+    words: 300
+    instruction: Write out each formula in words and as a simple equation using the exact factors given - Scope 1 from natural gas and from test-bed fuel, Scope 2 location-based from purchased electricity net of the renewable share. Explain each term and unit.
+  - heading: Emission factors
+    words: 160
+    instruction: Present all emission factors in a Markdown table with unit and source type, then explain briefly.
+  - heading: Worked example
+    words: 260
+    instruction: Walk through the calculation for the one site given in the facts, step by step with the intermediate values exactly as given, ending with its Scope 1 and Scope 2 results.
+  - heading: Results summary
+    words: 180
+    instruction: Report Scope 1 and Scope 2 per site in a Markdown table and the company totals, restating key figures.
+  - heading: Limitations and review cycle
+    words: 140
+    instruction: Market-based Scope 2 not yet reported, data quality of meter readings and fuel records, annual review.

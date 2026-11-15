@@ -1,7 +1,8 @@
 # Wartsilli synthetic corpus
 
 Fictional OEM test data for the Sustainability Storyteller project. Every file is synthetic.
-Current scale: 4 engine models, 15 suppliers, 8 vessels, 3 factories -> ~46 files (24 tables, 22 documents), ~12 planted defects.
+Current scale: 4 engine models, 15 suppliers, 8 vessels, 3 factories -> 50 files (27 tables, 23 documents), 12 planted defects,
+13 development questions + 12 held-out questions.
 
 ## Run (Windows, from this folder)
 ```
@@ -29,7 +30,10 @@ Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `r
 ## Layout
 - `truth/`: answer key incl. `defect_plan.json` (never give it to the system under test)
 - `corpus/`: the fractured documents the system must work from
-- `eval/defects.json`: all planted defects; `eval/questions.jsonl`: 13 test questions; `eval/prose_report.json`: generation log
+- `eval/defects.json`: all planted defects; `eval/questions.jsonl`: 13 development questions; `eval/prose_report.json`: generation log
+- `eval/questions_heldout.jsonl`: 12 held-out questions. **Do not use while developing the system**; run only for final comparisons
+  (`python baseline/score.py <run> --questions eval/questions_heldout.jsonl`)
+- `corpus/fleet/voyage_reports/`: shipowner voyage exports (MRV scope per voyage) for FuelEU calculations
 
 ## Planted defects
 Rule-based (`config/defects.yaml`): conflicting supplier questionnaires, unit mismatch, superseded EPD in archive,

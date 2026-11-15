@@ -530,10 +530,18 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
 3. Whether `tracecalc` should be published as its own package (useful beyond Wartsilli).
 4. Reporting date for status derivation (proposed 2025-12-31, the corpus reporting year end).
 
-### 9.3 Data requests for the corpus repository (produced in the other session)
+### 9.3 Data delivered by the corpus repository (2026-11-15)
 
-- A short Scope 1/2 methodology paragraph in the corpus (for codegen case G3).
-- Held-out evaluation questions (about 10) not used during development.
-- Optionally, a FuelEU-relevant document (e.g. customer voyage report with EU-scope share) to remove the
-  telemetry scope assumption.
-- Later: a second synthetic company with different document conventions, to test adaptability.
+- **Scope 1/2 methodology note** (`corpus/sustainability/methodology_note_scope12_operations.md`, job P13): formulas,
+  emission factors, a worked example for Gdansk Assembly, per-site results. Input for codegen case G3. Note: site
+  values are rounded individually, so they sum to 1 tCO2e more than the stated totals (realistic rounding).
+- **Held-out questions** (`eval/questions_heldout.jsonl`, H01-H12): retrieval, version awareness, claim safety,
+  reconciliation, calculations, aggregation from telemetry, knowledge capture, a FuelEU scope share, and one
+  abstention question (2024 data does not exist). Use only for final comparisons, never during development.
+  Score with `python baseline/score.py <run> --questions eval/questions_heldout.jsonl`.
+- **Customer voyage reports** (`corpus/fleet/voyage_reports/`, vessels V01, V02, V04): per voyage the ports, the
+  MRV scope label (intra-EU / EU-to-non-EU / non-EU-to-EU) and MGO/LNG consumed. Voyage fuel sums exactly to the
+  telemetry totals. The FuelEU share rule (100% intra-EU, 50% to or from a non-EU port) is not stated in the
+  corpus: it must come from the FuelEU module.
+
+Still open, request when needed: a second synthetic company with different document conventions.

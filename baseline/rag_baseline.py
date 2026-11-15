@@ -89,13 +89,13 @@ def retrieve(cfg, index, question, k, mock):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--name", default="rag_baseline"); ap.add_argument("--top-k", type=int)
-    ap.add_argument("--only", nargs="*"); ap.add_argument("--mock", action="store_true")
+    ap.add_argument("--only", nargs="*"); ap.add_argument("--questions", default="eval/questions.jsonl"); ap.add_argument("--mock", action="store_true")
     a = ap.parse_args()
     cfg = load_cfg()
     k = a.top_k or cfg["top_k"]
     tmpl = Template((ROOT / "prompts/baseline_answer.md").read_text(encoding="utf-8"))
     index = build_index(cfg, a.mock)
-    qs = [json.loads(l) for l in (ROOT / "eval/questions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    qs = [json.loads(l) for l in (ROOT / a.questions).read_text(encoding="utf-8").splitlines() if l.strip()]
     out_dir = ROOT / "eval/results"; out_dir.mkdir(parents=True, exist_ok=True)
     results = []
     for q in qs:

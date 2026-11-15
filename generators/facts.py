@@ -129,6 +129,24 @@ def build_context():
         f"  - {f['name']} ({f['country']}): electricity {n(f['electricity_mwh'])} MWh, {int(f['renewable_share'] * 100)}% renewable, "
         f"natural gas {n(f['natural_gas_mwh'])} MWh, test-bed fuel {n(f['testbed_fuel_t'])} t"
         for f in _t("factories"))
+    anc = yaml.safe_load((ROOT / "config/anchors.yaml").read_text(encoding="utf-8"))
+    V["ef_gas_mwh"] = str(anc["natural_gas_tco2_per_mwh"])
+    for c, g in anc["grid_tco2_per_mwh"].items():
+        V[f"grid_{c.lower()}"] = str(g)
+    fac = {f["id"]: f for f in _t("factories")}
+    for row in s12["by_factory"]:
+        f = fac[row["id"]]; k = row["id"].lower()
+        V[f"{k}_name"], V[f"{k}_country"] = f["name"], f["country"]
+        V[f"{k}_s1"], V[f"{k}_s2"] = n(row["scope1_tco2e"]), n(row["scope2_location_tco2e"])
+        V[f"{k}_elec"], V[f"{k}_ren"] = n(f["electricity_mwh"]), str(int(round(f["renewable_share"] * 100)))
+        V[f"{k}_gas"], V[f"{k}_testfuel"] = n(f["natural_gas_mwh"]), n(f["testbed_fuel_t"])
+        V[f"{k}_s1_gas"] = n(round(f["natural_gas_mwh"] * anc["natural_gas_tco2_per_mwh"]))
+        V[f"{k}_s1_test"] = n(round(f["testbed_fuel_t"] * anc["emission_factors"]["MGO"]))
+        V[f"{k}_elec_fossil"] = n(round(f["electricity_mwh"] * (1 - f["renewable_share"])))
+    for vid, fs in tot.get("fueleu_scope", {}).items():
+        k = vid.lower()
+        V[f"{k}_fueleu_share"] = str(fs["in_scope_share_pct"])
+        V[f"{k}_voyages"] = str(fs["voyages"])
     V["product_list"] = ", ".join(f"{k} ({v['rated_mw']} MW)" for k, v in prod.items())
     return V
 

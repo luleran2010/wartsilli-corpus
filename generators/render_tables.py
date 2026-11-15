@@ -82,6 +82,14 @@ for f in T("factories"):
                  columns=["Item", "Value"]).to_excel(out(f"facilities/energy_{f['id']}_{f['name'].replace(' ', '_')}_2025.xlsx"),
                                                      index=False)
 
+# Fleet services: customer voyage reports (shipowner MRV-style export, owner's column names)
+for vr in T("voyages"):
+    df = pd.DataFrame(vr["voyages"]).rename(columns={"voyage": "Voyage No", "departure": "Departure", "from_port": "Port of departure",
+                                                      "to_port": "Port of arrival", "eu_scope": "MRV scope",
+                                                      "fuel_mgo_t": "MGO consumed (t)", "fuel_lng_t": "LNG consumed (t)"})
+    df.insert(0, "Vessel", vr["name"])
+    df.to_csv(out(f"fleet/voyage_reports/{vr['vessel']}_{vr['name'].replace(' ', '_')}_voyages_2025.csv"), index=False)
+
 # Sustainability: claim register
 pd.DataFrame(T("claims")).to_excel(out("sustainability/claim_register.xlsx"), index=False)
 

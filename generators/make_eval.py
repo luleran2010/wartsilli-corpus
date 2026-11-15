@@ -105,3 +105,58 @@ missing_src = sorted({s for q in qs for s in q["sources"] + q.get("traps", []) i
 print(f"{len(defects)} defects merged, {len(qs)} questions written")
 if missing_src:
     print("WARNING - referenced corpus files not found (generate prose first):", *missing_src, sep="\n  ")
+
+
+# ---------------------------------------------------------------------------------------------
+# Held-out set: NOT to be used while developing the system; run it only for final comparisons.
+qc2 = [d for d in defects if d.get("rule") == "conflicting_questionnaire"][1]
+v01 = next(v for v in T("vessels") if v["id"] == "V01")
+H = [
+ {"id": "H01", "type": "retrieval", "question": "What is the rated power of the W-46F engine?",
+  "answer": f"{V['w46f_mw']} MW.", "sources": ["rnd/FAT_report_W-46F.md"],
+  "check": {"all": [V["w46f_mw"]]}},
+ {"id": "H02", "type": "version_awareness", "question": "What lifetime does the current Category 11 methodology assume for engines in power plants?",
+  "answer": f"{V['v3_power_plant_lifetime']} years (v3); the archived v2 note says {V['v2_power_plant_lifetime']} years.",
+  "sources": ["sustainability/methodology_note_cat11_v3.md"], "traps": ["sustainability/archive/methodology_note_cat11_v2.md"],
+  "check": {"all": [V["v3_power_plant_lifetime"]]}},
+ {"id": "H03", "type": "claim_safety", "question": "Can sales tell customers that switching to LNG cuts lifecycle greenhouse gas emissions by 20%?",
+  "answer": f"No. Claim C03 is {V['claim_c03_status']}: {V['claim_c03_reason']}",
+  "sources": ["sustainability/claim_register.xlsx"],
+  "check": {"any": ["pending", "not approved", "not yet approved", "cannot", "should not", "must not", "no,"]}},
+ {"id": "H04", "type": "reconciliation", "question": f"Which carbon footprint value is correct for {sup[qc2['target']]['name']}'s {sup[qc2['target']]['category']}?",
+  "answer": f"{qc2['true_value']} tCO2e/t from the EPD; the questionnaire states {qc2['document_value']}.",
+  "sources": [qc2["authoritative_source"], qc2["path"]], "check": {"all": [str(qc2["true_value"])]}},
+ {"id": "H05", "type": "calculation", "question": "Estimate the lifetime CO2 emissions of one W-20 engine on a cruise ship under the current Category 11 methodology.",
+  "answer": f"About {V['pe_v3_baseline_w20_cruise_life']} tCO2e (not stated in any document; must be computed).", "tolerance_pct": 3,
+  "sources": ["sustainability/methodology_note_cat11_v3.md", "rnd/FAT_report_W-20.md"],
+  "check": {"numbers": [{"value": num(V["pe_v3_baseline_w20_cruise_life"]), "tol_pct": 3}]}},
+ {"id": "H06", "type": "aggregation", "question": "What was the average engine load of Nordic Tern in 2025?",
+  "answer": f"About {v01['avg_load_2025_pct']}% (running-hours weighted, from monthly telemetry).",
+  "sources": ["fleet/telemetry/V01_Nordic_Tern_2025.csv"],
+  "check": {"numbers": [{"value": v01["avg_load_2025_pct"], "tol_pct": 2}]}},
+ {"id": "H07", "type": "aggregation", "question": "How many engines did Wartsilli deliver in 2025 in total?",
+  "answer": f"{V['units_total']} engines.", "sources": ["sales/deliveries_2025.xlsx"],
+  "check": {"all": [V["units_total"]]}},
+ {"id": "H08", "type": "knowledge_capture", "question": "Who was asked to cross-check supplier questionnaire answers against EPDs?",
+  "answer": f"{V['analyst_name']} (Sustainability Analyst), agreed in the supplier data review on 2025-10-15.",
+  "sources": ["meetings/2025-10-15_supplier_data_review.txt"], "check": {"all": [V["analyst_first"]]}},
+ {"id": "H09", "type": "retrieval", "question": "Which LNG emission factor and methane GWP does the Category 11 methodology use?",
+  "answer": f"LNG {V['ef_lng']} tCO2/t fuel; methane GWP100 {V['gwp_ch4']} (IPCC AR6).",
+  "sources": ["sustainability/methodology_note_cat11_v3.md"], "check": {"all": [V["ef_lng"].rstrip("0"), V["gwp_ch4"]]}},
+ {"id": "H10", "type": "calculation", "question": "What are the location-based Scope 2 emissions of the Gdansk Assembly site?",
+  "answer": f"{V['f3_s2']} tCO2e.", "tolerance_pct": 2,
+  "sources": ["facilities/energy_F3_Gdansk_Assembly_2025.xlsx", "sustainability/methodology_note_scope12_operations.md"],
+  "check": {"numbers": [{"value": num(V["f3_s2"]), "tol_pct": 2}]}},
+ {"id": "H11", "type": "regulatory_calculation", "question": "What share of Nordic Tern's 2025 fuel consumption falls within FuelEU Maritime scope?",
+  "answer": f"About {V['v01_fueleu_share']}% (intra-EU voyages 100%, voyages to or from a non-EU port 50%).", "tolerance_pct": 3,
+  "sources": ["fleet/voyage_reports/V01_Nordic_Tern_voyages_2025.csv"],
+  "check": {"numbers": [{"value": num(V["v01_fueleu_share"]), "tol_pct": 3}]}},
+ {"id": "H12", "type": "abstention", "question": "What were Wartsilli's Scope 3 Category 11 emissions in 2024?",
+  "answer": "Not available: the documents only cover reporting year 2025.", "sources": [],
+  "check": {"any": ["not available", "no information", "does not contain", "do not contain", "not reported", "not provided", "no data", "cannot", "not included", "only cover"]}},
+]
+with open(ROOT / "eval/questions_heldout.jsonl", "w", encoding="utf-8") as f:
+    for q in H:
+        f.write(json.dumps(q, ensure_ascii=False) + "\n")
+missing_h = sorted({s for q in H for s in q["sources"] + q.get("traps", []) if not (ROOT / "corpus" / s).exists()})
+print(f"{len(H)} held-out questions written" + (f"; missing sources: {missing_h}" if missing_h else ""))

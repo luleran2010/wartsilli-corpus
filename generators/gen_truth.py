@@ -200,12 +200,52 @@ computed = {
     "scope_1_2": scope12(),
 }
 
+# ---------- Customer voyage reports (separate RNG so earlier truth stays identical) ----------
+vrng = random.Random(SEED + 1000)
+VR = anchors.get("voyage_reports", {})
+SCOPE_SHARE = {"intra-EU": 1.0, "EU-to-non-EU": 0.5, "non-EU-to-EU": 0.5, "non-EU": 0.0}
+voyages, fueleu_scope = [], {}
+for vid in VR.get("vessels", []):
+    v = next(x for x in vessels if x["id"] == vid)
+    port, rows, n = vrng.choice(VR["eu_ports"]), [], 0
+    for mo in v["monthly"]:
+        k = vrng.randint(2, 4)                                   # voyages this month
+        w = [vrng.uniform(0.6, 1.4) for _ in range(k)]
+        mgo_left, lng_left = mo["fuel_mgo_t"], mo["fuel_lng_t"]
+        for i in range(k):
+            nxt = vrng.choice(VR["non_eu_ports"]) if vrng.random() < 0.22 else vrng.choice(VR["eu_ports"])
+            if nxt == port:
+                nxt = vrng.choice([p_ for p_ in VR["eu_ports"] if p_ != port])
+            eu_from, eu_to = port in VR["eu_ports"], nxt in VR["eu_ports"]
+            scope = ("intra-EU" if eu_from and eu_to else "EU-to-non-EU" if eu_from else
+                     "non-EU-to-EU" if eu_to else "non-EU")
+            if i < k - 1:
+                mgo = round(mo["fuel_mgo_t"] * w[i] / sum(w), 1); lng = round(mo["fuel_lng_t"] * w[i] / sum(w), 1)
+                mgo_left = round(mgo_left - mgo, 1); lng_left = round(lng_left - lng, 1)
+            else:
+                mgo, lng = mgo_left, lng_left                    # last voyage closes the month exactly
+            n += 1
+            day = min(28, 1 + i * (28 // k) + vrng.randint(0, 3))
+            rows.append({"voyage": f"{vid}-{n:03d}", "departure": f"{mo['month']}-{day:02d}", "from_port": port,
+                         "to_port": nxt, "eu_scope": scope, "fuel_mgo_t": mgo, "fuel_lng_t": lng})
+            port = nxt
+    voyages.append({"vessel": vid, "name": v["name"], "owner": VR["owner"], "voyages": rows})
+    tot_m = sum(r["fuel_mgo_t"] for r in rows); tot_l = sum(r["fuel_lng_t"] for r in rows)
+    in_m = sum(r["fuel_mgo_t"] * SCOPE_SHARE[r["eu_scope"]] for r in rows)
+    in_l = sum(r["fuel_lng_t"] * SCOPE_SHARE[r["eu_scope"]] for r in rows)
+    fueleu_scope[vid] = {"voyages": len(rows), "fuel_mgo_t": round(tot_m, 1), "fuel_lng_t": round(tot_l, 1),
+                         "in_scope_mgo_t": round(in_m, 1), "in_scope_lng_t": round(in_l, 1),
+                         "in_scope_share_pct": round(100 * (in_m + in_l) / (tot_m + tot_l), 1),
+                         "by_scope": {sc: sum(1 for r in rows if r["eu_scope"] == sc) for sc in SCOPE_SHARE}}
+computed["fueleu_scope"] = fueleu_scope
+computed["fueleu_scope_rule"] = SCOPE_SHARE
+
 out = ROOT / "truth"
 out.mkdir(exist_ok=True)
 for name, obj in [("products", products), ("assumptions", assumptions), ("units_sold", units_sold),
                   ("fuel_scenarios", fuel_scenarios), ("suppliers", suppliers), ("claims", claims),
                   ("methodology", methodology), ("vessels", vessels), ("telemetry", telemetry),
-                  ("factories", anchors["factories"])]:
+                  ("factories", anchors["factories"]), ("voyages", voyages)]:
     (out / f"{name}.yaml").write_text(yaml.safe_dump(obj, sort_keys=False, allow_unicode=True), encoding="utf-8")
 (out / "computed_totals.json").write_text(json.dumps(computed, indent=2), encoding="utf-8")
 
@@ -215,3 +255,4 @@ print("Cat1:", f"{computed['category_1_tco2e']['total']:,}", "| primary coverage
 print("Scope 1:", f"{computed['scope_1_2']['scope1_total']:,}", "| Scope 2:", f"{computed['scope_1_2']['scope2_total']:,}")
 print("Products:", {k: v["sfoc_g_per_kwh"][75] for k, v in products.items()}, "| PCF suppliers:", [s["id"] for s in suppliers if "pcf" in s])
 print("Vessels with telemetry:", [(v["id"], v["product"], v.get("avg_load_2025_pct")) for v in vessels if v["telemetry"]])
+print("FuelEU scope:", {k: (v["voyages"], v["in_scope_share_pct"]) for k, v in fueleu_scope.items()})
