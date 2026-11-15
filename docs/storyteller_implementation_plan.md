@@ -18,6 +18,8 @@ write the request down (section 9.3) and it will be produced there.
 |---|---|---|
 | Synthetic corpus repo | `C:\Users\luler\Development\wartsilli-corpus` | Fictional OEM "Wartsilli Oyj": `corpus/` (137 files, git tag `stage-137`), `truth/` (answer key), `eval/` (13 dev questions, 12 held-out questions, defects, baseline results), `baseline/` (naive RAG + scorer) |
 | FuelEU library | `C:\Users\luler\Development\nordwerk\backend\src\fueleu` | Traceable pydantic calculation graph for FuelEU Maritime (Regulation (EU) 2023/1805), generated with Claude: `trace.py`, `graph.py`, `calc/`, `factors/`, `models.py`, `assess.py`, `flexibility.py`, `pooling.py` |
+| Kompass chat agent | `C:\Users\luler\Development\nordwerk\backend\src\kompass` | Chat agent over FuelEU traces, generated with Claude: agent loop with tools, `{{F3}}` fact references, citation checker with one repair round, FastAPI + SSE server, single-page UI. Basis for the consulting chat (5.8); may be copied and modified |
+| Frontend plan | `docs/storyteller_frontend_plan.md` (this repo) | Web application and HTTP API for companies; built on this plan |
 | Local models | Ollama on the developer laptop | `gemma4:12b` (chat), `nomic-embed-text` (embeddings) |
 
 **Hard rules**
@@ -30,7 +32,8 @@ write the request down (section 9.3) and it will be produced there.
    produced by code, or a value quoted from a document with its source.
 3. Runtime is local (Ollama). Development-time tools (the code generator, section 6) use Claude.
 4. Nothing company-specific in the core packages. Wartsilli lives in `profiles/wartsilli/`.
-5. The FuelEU library may be **copied and modified** into the new codebase (permission given by its owner).
+5. The FuelEU library and the Kompass chat agent may be **copied and modified** into the new codebase (permission
+   given by their owner).
    Keep its tests passing after the move.
 
 ---
@@ -118,6 +121,9 @@ flowchart TB
     M --> O
     O --> W["6 Answer / narrative writer (LLM)<br/>claim guard, number checks"]
     W --> OUT[/"Answer + citations + Trace graph"/]
+    F --> CH["7 Consulting chat (from Kompass)<br/>tools over facts, traces, documents;<br/>fact references + citation check"]
+    M --> CH
+    CH --> OUT
 
     subgraph dev ["Development time"]
         direction LR
@@ -171,9 +177,12 @@ storyteller/
         cat11_use_phase/          # Scope 3 Category 11 per methodology note
     orchestrator/                 # routing, evidence assembly, tool calling (5.6)
     writer/                       # answers and narratives, claim guard (5.6, 5.7)
+    chat/                         # consulting chat ported from Kompass (5.8)
+    api/                          # FastAPI layer for the web app (frontend plan, section 5)
     codegen/                      # calculation-module generator agent (section 6)
     llm.py                        # Ollama client (chat, embed, JSON-schema output)
   prompts/                        # every prompt as a separate file
+  web/                            # Vue frontend (frontend plan)
   tests/
   runs/                           # run outputs (answers + traces/), scored with wartsilli-corpus/baseline/score.py
 ```
@@ -446,6 +455,58 @@ fuel efficiency for NordShip" or "Category 11 paragraph for the annual report".
 Evaluation: eval Q07 (rubric) plus a small set of narrative requests scored by the judge with rubrics
 (correct figures, current assumptions, no unapproved claims, sources cited).
 
+### 5.8 Consulting chat (ported from Kompass)
+
+Besides one-shot answers (5.6) and narratives (5.7), people need to **consult** the system in a conversation:
+"where does this number come from?", "what changes if we used methodology v2?", "what does this engine mean for
+the customer's FuelEU balance?", "why not the questionnaire value?". Kompass
+(`nordwerk/backend/src/kompass`) already does this for FuelEU results. Port it into `storyteller/chat/` and
+generalise it from "FuelEU result files" to everything the system knows.
+
+**Keep from Kompass (copy, then adapt):**
+
+| Kompass file | What it does | Keep |
+|---|---|---|
+| `agent.py` | Model and tools loop; streams events (`text`, `thinking`, `progress`, `tool_call`, `tool_result`, `facts`, `repair`, `done`, `error`); round limit; rolls history back on API errors; keeps the draft with fewest citation problems | As is |
+| `facts.py` | `FactBook`: every value a tool returns gets a short reference `{{F3}}`; the model writes the reference, code inserts the exact value, unit and citation marker; auto-cites numbers that match exactly one known fact | As is |
+| `citations.py` | Checks every number in a reply against the cited step within the writer's rounding; lists uncited numbers; ignores years, article numbers, counts and identifiers | Extend marker grammar (below) |
+| `tools.py` | Read-only tools with pydantic argument models -> JSON schema; `step_card` with origin, source, legal reference | Replace the result store, add tools |
+| `config.py` | Provider switch (`ollama` / `anthropic`) through the official `anthropic` SDK (Ollama serves `/v1/messages`) | As is; default `ollama` |
+| `prompts/system_prompt.md` | Number rule, "say what kind of number it is", interpretation choices, style | Rewrite for the Storyteller domain; company part from the profile |
+| `server.py`, `static/index.html` | FastAPI + SSE, single page with citation side panel | Move endpoints into `api/`; the UI becomes the frontend plan's chat screen |
+
+**What changes:**
+
+| Kompass | Storyteller chat |
+|---|---|
+| `ResultStore` over FuelEU JSON files | Trace index (4c) + resolved facts (5.4) + document catalog (5.2) |
+| Marker `{{result::step}}`, `{{a>b::step}}`, `{{a>b::step%}}` | Same with `trace_id` instead of result id, plus `{{fact:<entity>.<attribute>}}` for resolved facts and `[path#locator]` for quoted document text |
+| `origin()`: report / assumption / default factor / constant / calculated | From `CalcStep.kind` + `Evidence.status`: current document, assumption, factor, calculated; superseded/expired only when shown as a rejected alternative, and always labelled |
+| Tools: `list_results`, `get_summary`, `search_steps`, `get_step`, `explain_step`, `compare_results` | Same six over stored traces, plus `search_documents` (entity-aware retrieval, 5.3), `get_fact` (winner, alternatives, rule), `run_calc` (what-if; result stored as a trace labelled what-if, never mixed into reported totals), `completeness` (coverage of a series), `claim_status` (claim register) |
+| Sessions in memory | Conversations persisted in SQLite: `conversations(id, workspace, user, title, created_at)`, `messages(conversation_id, seq, role, content_json)`, `fact_books(conversation_id, json)`; restoring a conversation restores its fact references |
+| `[Focus result: id]` | `[Focus: <kind>:<id>]` for any object selected in the UI: trace, document, entity, issue or narrative |
+| Runs only Kompass checks | Also the claim guard (5.6 post-check 3): no text matching a non-approved claim |
+
+**One citation mechanism for the whole system.** The fact-reference and citation-check code from Kompass also
+replaces the number post-check of the answer writer (5.6 step 5) and the narrative writer (5.7). The model writes
+`{{F3}}`, and code inserts the value. There is then one implementation, and its tests cover chat, answers and
+narratives.
+
+**Prompts:** `prompts/chat_system.md` (domain rules, number rule, tool guidance), plus a short company section
+generated from the profile (company name, products, segments, reporting year, active calculation modules).
+
+**Evaluation:**
+- `st_chat`: the 13 dev questions sent as single chat turns, scored with `baseline/score.py` like any run. The
+  `retrieved` field is filled from the tool calls.
+- Multi-turn scenarios: follow-up, "where does this come from?", what-if, the user pushing for a wrong source
+  ("use the questionnaire value"), and an unapproved claim requested by sales. Checks per turn: citation report
+  `ok`, the correct value cited, no unapproved claim, and the system holds to the source rule while explaining
+  it. Scenario data is requested from the corpus repository (9.3).
+- Report the repair rate (share of answers needing a `[Citation check]` round) and the auto-cite count per model.
+
+**Acceptance:** `st_chat` passes at least as many checks as `st_full` on the dev questions; 100% of numbers in
+final answers are cited or visibly marked unverified; all multi-turn scenarios pass with `gemma4:12b`.
+
 ---
 
 ## 6. Calculation-module generator agent (company-agnostic)
@@ -579,9 +640,12 @@ the ported library is corrected too).
 | **5. Narratives** (2 days) | 5.7: content plan, audience prompts, claim guard, trace export | Narrative rubric set passes; no unapproved claims in any output |
 | **6. Codegen agent** (3-4 days) | Section 6: spec extraction, scaffolding, validation loop, G1-G3 | G1 within 0.5%; G2 matches the ported FuelEU library and independent worked examples; generated `cat11_use_phase` can replace the phase-3 one with identical eval results |
 | **7. FuelEU customer story** (1-2 days) | Telemetry -> FuelEU adapter, `link_upstream` from engine trace, customer narrative | Traceable "what this engine means for your FuelEU balance" for the six vessels with voyage reports (V01, V02, V04, V09, V10, V13); telemetry gaps noted in the trace |
+| **8. Consulting chat** (2-3 days; can start after phase 3) | 5.8: port Kompass into `chat/`, trace/fact/document tools, persisted conversations, extended marker grammar; switch 5.6/5.7 number checks to the shared citation code; chat endpoints in `api/` | `st_chat` >= `st_full` checks; multi-turn scenarios pass; frontend phase F1 runs against it |
 
 Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the most effort; the generator
-(phase 6) is built once the module API has been proven by the phase-3 modules.
+(phase 6) is built once the module API has been proven by the phase-3 modules. The chat (phase 8) needs stored
+traces (phase 3) and gains its full tools with phase 4; a minimal version can be built early for the frontend demo.
+The web application is planned separately in `docs/storyteller_frontend_plan.md`.
 
 ---
 
@@ -593,6 +657,7 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
 |---|---|
 | Local 12B model unreliable at tool calling | JSON plan fallback executed by code; keep tool count small |
 | LLM extraction invents values | verbatim-in-source check; plausibility ranges; reject and log |
+| Chat states a number that no tool returned | Kompass fact references + citation check with repair; unverified numbers shown greyed out in the UI |
 | Overfitting to the synthetic corpus | profile-driven config, held-out questions, second synthetic company later |
 | Generated calc code subtly wrong | human-reviewed spec, unit checks, worked examples, cross-check with reference implementations; independent examples, because two Claude-generated implementations can share a mistake |
 | FuelEU scope assumptions misread as facts | record every assumption as an explicit `constant`/`input` step with a note |
@@ -604,6 +669,8 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
    used for the codegen agent at development time (the FuelEU library was generated the same way); runtime stays local.
 3. Whether `tracecalc` should be published as its own package (useful beyond Wartsilli).
 4. Reporting date for status derivation (proposed 2025-12-31, the corpus reporting year end).
+5. Chat provider at runtime: local (`ollama`) by default. Allow a company to opt in to the Anthropic provider
+   (better tool use, but data leaves the premises), or keep the chat local only?
 
 ### 9.3 Data delivered by the corpus repository (2026-11-15)
 
@@ -623,4 +690,5 @@ Order rationale: phases 2-3 fix most baseline failures cheaply; phase 4 is the m
 - **Stage-137 corpus** (2026-11-15): the full-scale corpus described in section 2, 24 planted defects, all verified
   present after generation. Calculation questions (Q06, H05, H10) are guarded: their answers are not stated in any document.
 
-Still open, request when needed: a second synthetic company with different document conventions.
+Still open, request when needed: a second synthetic company with different document conventions; multi-turn
+chat scenarios for 5.8 (scripted conversations with expected values, sources and refusals per turn).
