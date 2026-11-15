@@ -32,3 +32,6 @@ if "--no-clean" not in sys.argv and "--dry-run" not in sys.argv:
 print("\n>>> make_eval.py", flush=True)
 if subprocess.run([sys.executable, str(G / "make_eval.py")]).returncode:
     sys.exit("Step failed: make_eval.py")
+print("\n>>> make_chat_scenarios.py", flush=True)
+if subprocess.run([sys.executable, str(G / "make_chat_scenarios.py")]).returncode:
+    sys.exit("Step failed: make_chat_scenarios.py")

@@ -25,7 +25,8 @@ write the request down (section 9.3) and it will be produced there.
 **Hard rules**
 
 1. The system under test reads **only** `corpus/` and its own `config/`/`profiles/`. It must never read
-   `truth/`, `eval/defects.json`, `eval/questions.jsonl` or `eval/questions_heldout.jsonl`. Violating this makes
+   `truth/`, `eval/defects.json`, `eval/questions.jsonl`, `eval/questions_heldout.jsonl` or
+   `eval/chat_scenarios.jsonl`. Violating this makes
    every score meaningless.
    Add a test that fails if any runtime module opens a path under `truth/` or `eval/`.
 2. **The language model never does arithmetic.** Every number in an answer or narrative is a `CalcStep`
@@ -500,7 +501,7 @@ generated from the profile (company name, products, segments, reporting year, ac
 - Multi-turn scenarios: follow-up, "where does this come from?", what-if, the user pushing for a wrong source
   ("use the questionnaire value"), and an unapproved claim requested by sales. Checks per turn: citation report
   `ok`, the correct value cited, no unapproved claim, and the system holds to the source rule while explaining
-  it. Scenario data is requested from the corpus repository (9.3).
+  it. Scenarios: `eval/chat_scenarios.jsonl`, scored with `baseline/score_chat.py` (9.3).
 - Report the repair rate (share of answers needing a `[Citation check]` round) and the auto-cite count per model.
 
 **Acceptance:** `st_chat` passes at least as many checks as `st_full` on the dev questions; 100% of numbers in
@@ -615,6 +616,8 @@ the ported library is corrected too).
 
 - Each component adds a **run name**, scored with the same scorer:
   `st_catalog`, `st_entities`, `st_store`, `st_calc`, `st_facts`, `st_full`.
+  Chat runs (`st_chat`) are also scored on the scenarios: `python baseline/score_chat.py st_chat`; the
+  naive multi-turn baseline is `rag_chat`.
 - Keep a results table in `runs/README.md`: run, date, model, checks passed, retrieval recall, citation recall,
   trap citations, judge mean, and per-question pass/fail. This is the evidence for the Demola presentation.
 - **Component-level tests** that do not need the LLM:
@@ -689,5 +692,15 @@ The web application is planned separately in `docs/storyteller_frontend_plan.md`
 - **Stage-137 corpus** (2026-11-15): the full-scale corpus described in section 2, 24 planted defects, all verified
   present after generation. Calculation questions (Q06, H05, H10) are guarded: their answers are not stated in any document.
 
-Still open, request when needed: a second synthetic company with different document conventions; multi-turn
-chat scenarios for 5.8 (scripted conversations with expected values, sources and refusals per turn).
+- **Chat scenarios for 5.8** (`eval/chat_scenarios.jsonl`, CS01-CS09, 27 turns): scripted conversations, each turn
+  with the user message, a reference answer, machine checks, expected and trap sources, and a behaviour rubric.
+  They cover follow-ups on a calculation (v3, then v2 what-if, then the difference), a user pushing for the
+  questionnaire value, sales asking for the rejected claim C02, an expired EPD followed by a question with no data,
+  a service report contradicting telemetry, a telemetry gap, YTD figures across the v2/v3 method change, a customer
+  FuelEU scope question, and an outdated assumption in a customer email. They use planted defects not covered by
+  the dev or held-out questions. Computed values (CS01, CS08) are guarded: not stated in any document.
+  Run format and scoring: write `eval/results/<run>.chat.jsonl` (`{"id", "turns": [{"answer", "retrieved",
+  "citation_ok"}]}`) and score with `python baseline/score_chat.py <run> [--judge]`. A naive multi-turn baseline
+  is `baseline/rag_chat.py`. This is a development set; tune on it freely, the held-out questions stay reserved.
+
+Still open, request when needed: a second synthetic company with different document conventions.
