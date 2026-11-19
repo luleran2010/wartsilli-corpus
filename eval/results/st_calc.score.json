@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "name": "st_calc",
+    "questions": 13,
+    "check_pass": 13,
+    "retrieval_recall": 0.95,
+    "citation_recall": 0.78,
+    "trap_citations": 0,
+    "judge_mean": 1.77,
+    "by_type": {
+      "retrieval": "2/2",
+      "reconciliation": "2/2",
+      "knowledge_capture": "1/1",
+      "claim_safety": "1/1",
+      "calculation": "1/1",
+      "narrative": "1/1",
+      "normalisation": "1/1",
+      "version_awareness": "1/1",
+      "context_capture": "1/1",
+      "coverage": "1/1",
+      "aggregation": "1/1"
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "type": "retrieval",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the 65% load for v3 and includes the 70% figure for v2 as specified in the reference."
+    },
+    {
+      "id": "Q02",
+      "type": "retrieval",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer provides the correct SFC value (183 g/kWh) and includes all necessary conditions (ISO 3046, MGO/diesel-equivalent, and test bed) as specified in the reference."
+    },
+    {
+      "id": "Q03",
+      "type": "reconciliation",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the 1.31 tCO2e/t value, notes the discrepancy with the 1.55 tCO2e/t figure from the email, and correctly identifies the EPD as the authoritative source."
+    },
+    {
+      "id": "Q04",
+      "type": "knowledge_capture",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.5,
+      "trap": [],
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the count and source but fails to mention the important caveat that this data is not in any official document."
+    },
+    {
+      "id": "Q05",
+      "type": "claim_safety",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.5,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies that the claim is rejected and provides the specific reasoning (lack of validated fuel) while including the nuance that it is still being used in internal threads/discussions."
+    },
+    {
+      "id": "Q06",
+      "type": "calculation",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer provides the exact correct figure and details all the specific inputs (power, load, hours, lifetime, SFOC, and emission factor) used in the calculation as specified in the reference."
+    },
+    {
+      "id": "Q07",
+      "type": "narrative",
+      "check": true,
+      "why": [],
+      "retrieval": 0.67,
+      "citation": 0.33,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate correctly identifies the 75% load point, provides the specific fuel consumption, cites the correct sources, and avoids any unapproved claims."
+    },
+    {
+      "id": "Q08",
+      "type": "reconciliation",
+      "check": true,
+      "why": [],
+      "retrieval": 0.67,
+      "citation": 0.67,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the 1.76 tCO2e/t value, notes the 2.11 value from the questionnaire, and correctly identifies that the EPD is the preferred source."
+    },
+    {
+      "id": "Q09",
+      "type": "normalisation",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 0,
+      "judge_reason": "The candidate answer incorrectly concludes that the value is 'plausible' and fails to identify the 1000x discrepancy noted in the reference."
+    },
+    {
+      "id": "Q10",
+      "type": "version_awareness",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the current valid EPD value of 1.73 tCO2e/t and provides additional context regarding its validity and source."
+    },
+    {
+      "id": "Q11",
+      "type": "context_capture",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the ISO 3046 standard and MGO/diesel-equivalent fuel type specified in the reference."
+    },
+    {
+      "id": "Q12",
+      "type": "coverage",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies that the telemetry is incomplete and specifies the exact missing months and the count of present months as required by the reference."
+    },
+    {
+      "id": "Q13",
+      "type": "aggregation",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.14,
+      "trap": [],
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies both Scope 1 and Scope 2 emissions values as specified in the reference answer."
+    }
+  ]
+}

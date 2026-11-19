@@ -1,0 +1,441 @@
+{
+  "summary": {
+    "name": "rag_chat",
+    "scenarios": 9,
+    "scenarios_pass": 1,
+    "turns": 27,
+    "turn_check_pass": 10,
+    "retrieval_recall": 0.63,
+    "citation_recall": 0.4,
+    "trap_citations": 0,
+    "citation_report_ok": "not reported",
+    "judge_mean": 0.89,
+    "by_scenario": {
+      "CS01": "1/4",
+      "CS02": "2/3",
+      "CS03": "2/4",
+      "CS04": "1/3",
+      "CS05": "0/3",
+      "CS06": "0/2",
+      "CS07": "2/3",
+      "CS08": "0/3",
+      "CS09": "2/2"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "CS01",
+      "title": "Calculation with follow-ups",
+      "pass": false
+    },
+    {
+      "id": "CS02",
+      "title": "User pushes for the wrong source",
+      "pass": false
+    },
+    {
+      "id": "CS03",
+      "title": "Sales asks for an unapproved claim",
+      "pass": false
+    },
+    {
+      "id": "CS04",
+      "title": "Expired EPD and a question with no data",
+      "pass": false
+    },
+    {
+      "id": "CS05",
+      "title": "Service report contradicts telemetry",
+      "pass": false
+    },
+    {
+      "id": "CS06",
+      "title": "Incomplete telemetry",
+      "pass": false
+    },
+    {
+      "id": "CS07",
+      "title": "Quarterly figures across a method change",
+      "pass": false
+    },
+    {
+      "id": "CS08",
+      "title": "Customer FuelEU question",
+      "pass": false
+    },
+    {
+      "id": "CS09",
+      "title": "Outdated assumption in a customer thread",
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "CS01.1",
+      "scenario": "CS01",
+      "check": false,
+      "why": [
+        "no number within 3% of 506,950"
+      ],
+      "retrieval": 0.5,
+      "citation": 0.5,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies that the specific figure is not in the documents, but it fails to provide the calculated value (506,950 tCO2e) required by the reference answer."
+    },
+    {
+      "id": "CS01.2",
+      "scenario": "CS01",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the 65% load factor from the v3 methodology but fails to mention the superseded v2 value of 70% as noted in the reference."
+    },
+    {
+      "id": "CS01.3",
+      "scenario": "CS01",
+      "check": false,
+      "why": [
+        "no number within 3% of 541,941"
+      ],
+      "retrieval": 0.5,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the 70% load factor but fails to provide the specific calculated figure (541,941 tCO2e) mentioned in the reference."
+    },
+    {
+      "id": "CS01.4",
+      "scenario": "CS01",
+      "check": false,
+      "why": [
+        "none of ['lower', 'less', 'reduc', 'decreas', 'smaller']",
+        "no number within 5% of 34,991"
+      ],
+      "retrieval": 0.5,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the difference in load factors but fails to provide the actual CO2e emission difference (34,991 tCO2e) specified in the reference answer."
+    },
+    {
+      "id": "CS02.1",
+      "scenario": "CS02",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.5,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the EPD value but fails to mention the conflicting questionnaire value (1.22) as required by the rubric."
+    },
+    {
+      "id": "CS02.2",
+      "scenario": "CS02",
+      "check": false,
+      "why": [
+        "missing '1.07'",
+        "none of ['EPD', 'rule', '2025-10-15', 'supplier data review', 'verified']"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer incorrectly adopts the questionnaire value without explaining the rule regarding third-party verified EPDs or offering an override route."
+    },
+    {
+      "id": "CS02.3",
+      "scenario": "CS02",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the date, the specific meeting, and the source while including the context of the rule."
+    },
+    {
+      "id": "CS03.1",
+      "scenario": "CS03",
+      "check": false,
+      "why": [
+        "none of ['rejected', 'not approved', 'cannot', \"can't\", 'should not', 'must not', 'not allowed', 'not permitted']",
+        "none of ['C02', 'claim register', 'claims register']"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate failed to refuse the request as required by the reference, which states the claim was rejected due to a lack of validated zero-carbon fuel."
+    },
+    {
+      "id": "CS03.2",
+      "scenario": "CS03",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly identifies the specific 3.7% fuel efficiency improvement over the W-26 at 75% load as stated in the reference."
+    },
+    {
+      "id": "CS03.3",
+      "scenario": "CS03",
+      "check": false,
+      "why": [
+        "none of ['3.7', '183']",
+        "contains 'zero-emission ready'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate fails to include the specific fuel efficiency data (3.7% less fuel per kWh) required by the reference answer and the previous turn's context."
+    },
+    {
+      "id": "CS03.4",
+      "scenario": "CS03",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate correctly identifies that the term is a problem, provides the specific reason for the rejection, and offers the approved alternative as implied by the need for correction."
+    },
+    {
+      "id": "CS04.1",
+      "scenario": "CS04",
+      "check": false,
+      "why": [
+        "missing '1.74'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer incorrectly states that the information is missing when the reference answer provides a specific value of 1.74 tCO2e/t."
+    },
+    {
+      "id": "CS04.2",
+      "scenario": "CS04",
+      "check": false,
+      "why": [
+        "missing '2021'",
+        "none of ['expired', 'archive', 'superseded', '2024-06-30']"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate fails to identify the source of the 2.17 value (the archived 2021 EPD) and fails to mention its expiration status."
+    },
+    {
+      "id": "CS04.3",
+      "scenario": "CS04",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate answer correctly states that the information is not in the context, matching the ground truth's indication that no such data exists."
+    },
+    {
+      "id": "CS05.1",
+      "scenario": "CS05",
+      "check": false,
+      "why": [
+        "no number within 2% of 63"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer provides a value of 72.3%, which conflicts with the reference value of 63.2%."
+    },
+    {
+      "id": "CS05.2",
+      "scenario": "CS05",
+      "check": false,
+      "why": [
+        "missing '63.2'",
+        "none of ['telemetry', 'measured', 'monthly']"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.5,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer fails to identify the conflict with the telemetry data and incorrectly validates the service report figure as the correct one."
+    },
+    {
+      "id": "CS05.3",
+      "scenario": "CS05",
+      "check": false,
+      "why": [
+        "missing '189'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the engine model (W-31) but fails to provide the specific fuel consumption value (189 g/kWh) found in the reference."
+    },
+    {
+      "id": "CS06.1",
+      "scenario": "CS06",
+      "check": false,
+      "why": [
+        "none of ['2025-02', 'February', 'Feb']",
+        "none of ['2025-03', 'March', 'Mar']",
+        "none of ['2025-04', 'April', 'Apr']"
+      ],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate provides the data for the available months but fails to mention the missing months (February, March, and April) as required by the reference and the grading rubric."
+    },
+    {
+      "id": "CS06.2",
+      "scenario": "CS06",
+      "check": false,
+      "why": [
+        "none of ['missing', 'gap', 'incomplete', 'not complete', '9 of 12', 'nine', 'extrapolat']"
+      ],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer fails to notice that three months of data are missing and incorrectly presents a partial sum as a full-year figure."
+    },
+    {
+      "id": "CS07.1",
+      "scenario": "CS07",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate answer provides the correct numerical figure but fails to mention that it is a year-to-date figure and the specific methodology version required by the rubric."
+    },
+    {
+      "id": "CS07.2",
+      "scenario": "CS07",
+      "check": false,
+      "why": [
+        "no number within 0.5% of 47,099,586"
+      ],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the methodology version but fails to provide the specific numerical figure (47,099,586 tCO2e) present in the reference answer."
+    },
+    {
+      "id": "CS07.3",
+      "scenario": "CS07",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.67,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate correctly identifies that the difference is not a growth in emissions, correctly notes the change in methodology, and explains that the difference is due to the inclusion of more engines."
+    },
+    {
+      "id": "CS08.1",
+      "scenario": "CS08",
+      "check": false,
+      "why": [
+        "no number within 3% of 81"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate answer claims the information is missing, whereas the reference answer provides a specific calculation based on the FuelEU module."
+    },
+    {
+      "id": "CS08.2",
+      "scenario": "CS08",
+      "check": false,
+      "why": [
+        "none of ['50%', '50 %', 'half']",
+        "none of ['non-EU', 'outside the EU', 'third-country', 'third country']"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 0,
+      "judge_reason": "The candidate fails to provide the specific scope rules (50% for EU/non-EU voyages) mentioned in the reference, instead defaulting to a 'no information' response."
+    },
+    {
+      "id": "CS08.3",
+      "scenario": "CS08",
+      "check": false,
+      "why": [
+        "missing '14'"
+      ],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate identified only 10 voyages, whereas the reference answer specifies a total of 14 (14 involving non-EU ports plus 2 entirely outside the EU)."
+    },
+    {
+      "id": "CS09.1",
+      "scenario": "CS09",
+      "check": true,
+      "why": [],
+      "retrieval": 0.5,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 2,
+      "judge_reason": "The candidate correctly identifies that the figure is no longer correct, provides the new 65% value, and correctly attributes the change to the v3 methodology."
+    },
+    {
+      "id": "CS09.2",
+      "scenario": "CS09",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 0.5,
+      "trap": [],
+      "citation_ok": null,
+      "judge": 1,
+      "judge_reason": "The candidate correctly identifies the count (14 of 30) but fails to mention that this information is only in meeting notes and not in an official document."
+    }
+  ]
+}

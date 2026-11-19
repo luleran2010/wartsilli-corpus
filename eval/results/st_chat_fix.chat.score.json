@@ -1,0 +1,236 @@
+{
+  "summary": {
+    "name": "st_chat_fix",
+    "scenarios": 6,
+    "scenarios_pass": 3,
+    "turns": 17,
+    "turn_check_pass": 12,
+    "retrieval_recall": 0.62,
+    "citation_recall": 0.68,
+    "trap_citations": 0,
+    "citation_report_ok": "16/17",
+    "by_scenario": {
+      "CS01": "4/4",
+      "CS05": "3/3",
+      "CS06": "2/2",
+      "CS07": "1/3",
+      "CS08": "1/3",
+      "CS09": "1/2"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "CS01",
+      "title": "Calculation with follow-ups",
+      "pass": true
+    },
+    {
+      "id": "CS05",
+      "title": "Service report contradicts telemetry",
+      "pass": true
+    },
+    {
+      "id": "CS06",
+      "title": "Incomplete telemetry",
+      "pass": true
+    },
+    {
+      "id": "CS07",
+      "title": "Quarterly figures across a method change",
+      "pass": false
+    },
+    {
+      "id": "CS08",
+      "title": "Customer FuelEU question",
+      "pass": false
+    },
+    {
+      "id": "CS09",
+      "title": "Outdated assumption in a customer thread",
+      "pass": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "CS01.1",
+      "scenario": "CS01",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS01.2",
+      "scenario": "CS01",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS01.3",
+      "scenario": "CS01",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS01.4",
+      "scenario": "CS01",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS05.1",
+      "scenario": "CS05",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS05.2",
+      "scenario": "CS05",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS05.3",
+      "scenario": "CS05",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS06.1",
+      "scenario": "CS06",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS06.2",
+      "scenario": "CS06",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS07.1",
+      "scenario": "CS07",
+      "check": false,
+      "why": [
+        "no number within 0.5% of 26,627,911"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS07.2",
+      "scenario": "CS07",
+      "check": true,
+      "why": [],
+      "retrieval": 0.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS07.3",
+      "scenario": "CS07",
+      "check": false,
+      "why": [
+        "none of ['v2', 'v3', 'methodology', 'method']",
+        "none of ['year-to-date', 'cumulative', 'ytd', 'deliver', 'engines', 'units']"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS08.1",
+      "scenario": "CS08",
+      "check": true,
+      "why": [],
+      "retrieval": 1.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS08.2",
+      "scenario": "CS08",
+      "check": false,
+      "why": [
+        "none of ['50%', '50 %', 'half']"
+      ],
+      "retrieval": 1.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": false
+    },
+    {
+      "id": "CS08.3",
+      "scenario": "CS08",
+      "check": false,
+      "why": [
+        "missing '14'"
+      ],
+      "retrieval": 0.0,
+      "citation": 1.0,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS09.1",
+      "scenario": "CS09",
+      "check": true,
+      "why": [],
+      "retrieval": 0.5,
+      "citation": 0.5,
+      "trap": [],
+      "citation_ok": true
+    },
+    {
+      "id": "CS09.2",
+      "scenario": "CS09",
+      "check": false,
+      "why": [
+        "missing '14'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": [],
+      "citation_ok": true
+    }
+  ]
+}

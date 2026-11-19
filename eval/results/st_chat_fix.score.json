@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "name": "st_chat_fix",
+    "questions": 2,
+    "check_pass": 1,
+    "retrieval_recall": 0.17,
+    "citation_recall": 0.17,
+    "trap_citations": 0,
+    "by_type": {
+      "knowledge_capture": "0/1",
+      "reconciliation": "1/1"
+    }
+  },
+  "rows": [
+    {
+      "id": "Q04",
+      "type": "knowledge_capture",
+      "check": false,
+      "why": [
+        "missing '14'"
+      ],
+      "retrieval": 0.0,
+      "citation": 0.0,
+      "trap": []
+    },
+    {
+      "id": "Q08",
+      "type": "reconciliation",
+      "check": true,
+      "why": [],
+      "retrieval": 0.33,
+      "citation": 0.33,
+      "trap": []
+    }
+  ]
+}
