@@ -1,0 +1,74 @@
+SUSTAINABILITY CLAIMS REVIEW BOARD
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-10-20
+
+HEADER AND ATTENDEES
+**Date:** 2025-10-20
+**Meeting:** Sustainability Claims Review Board
+
+**Attendees:**
+- Heidi Nieminen, Head of Sustainability (Chair)
+- Anna Virtanen, Sustainability Analyst
+- Jussi Koskinen, Sales Manager Marine
+- Petri Salo, Senior Test Engineer
+- Sanna Heikkinen, Project Coordinator (Note taker)
+
+1. PRODUCT CLAIMS C01 AND C04
+Confirmed that both C01 and C04 are officially approved for external marketing and technical datasheets. Heidi noted that these were already validated during the preliminary review on 2025-10-14, but we need to ensure the specific test conditions are clearly cited in the brochures to avoid any "greenwashing" accusations.
+
+Current status of approved claims:
+
+| Claim ID | Description | Approval Date | Testing Basis |
+| :--- | :--- | :--- | :--- |
+| C01 | At 75% load, W-32DF uses 3.7% less fuel per kWh than W-26. | 2025-10-14 | Test-bed SFOC (ISO 3046, MGO) |
+| C04 | W-46F has the lowest specific fuel consumption in the Wartsilli portfolio: 179 g/kWh at 75% load. | 2025-10-14 | Internal portfolio audit |
+
+Petri mentioned that the SFOC data for C01 is solid, but Jussi asked if we can highlight the 3.7% figure more prominently in the marine sales deck. Anna reminded everyone that the fuel type (MGO) must be stated. No changes needed to the underlying data at this stage.
+
+2. ZERO-EMISSION WORDING (C02)
+Detailed discussion on the proposed wording for C02: "W-32DF is a zero-emission ready engine."
+
+- Jussi pushed for the "zero-emission ready" phrasing to be used in the primary marketing materials for the Q1 2026 launch. Argument: It highlights the future-proofing of the W-32DF and differentiates us from competitors who are still stuck on traditional heavy fuel oils.
+- Anna raised significant concerns about the lack of a validated zero-carbon fuel source in our current testing cycle. From a regulatory standpoint, "zero-emission" is a high-risk term.
+- Petri clarified the technical side: while the engine architecture supports various fuels, we have no data proving zero-carbon output at scale.
+- Heidi ruled that we cannot use this claim today. The primary reason is that we have no zero-carbon fuel validated in the current test-bed parameters. Claiming "zero-emission ready" without evidence of actual reduction or a clear path to zero-carbon fuel makes the company vulnerable to greenwashing audits.
+- Consensus: C02 is rejected for current use. We must stick to the fuel efficiency metrics (C01 and C04) until the R&D data is finalized.
+
+| Claim ID | Proposed Wording | Status | Decision Date | Reasoning |
+| :--- | :--- | :--- | :--- | :--- |
+| C02 | W-32DF is a zero-emission ready engine. | Rejected | 2025-10-20 | No zero-carbon fuel validated; capability claim lacks reduction evidence. |
+
+3. UPCOMING LNG CLAIM
+Discussed the planned submission of the LNG lifecycle claim from Sales and R&D, expected in early November. Current status: Board will not approve without comprehensive methane slip data. 
+
+Jussi and the R&D team need to provide a full breakdown of methane emissions during the lifecycle analysis. We can't have a "clean" LNG claim if the slip rates aren't accounted for in the final figures. The board is looking for a "full picture" approach to ensure we stay compliant with upcoming maritime regulations.
+
+Requirements for approval:
+- Complete methane slip measurements from the latest test cycles.
+- Comparative data against current MGO benchmarks.
+- Clear distinction between "well-to-wake" and "tank-to-wake" metrics.
+
+Petri to confirm when the updated test results are ready for review. We need these figures finalized before the early November submission deadline to avoid any delays in the Q1 2026 marketing rollout. 
+
+| Required Data Point | Source | Deadline | Status |
+| :--- | :--- | :--- | :--- |
+| Methane Slip (g/kWh) | R&D / Petri | 2025-11-05 | Pending |
+| Lifecycle Analysis | Sales / R&D | 2025-11-05 | Pending |
+
+DECISIONS AND ACTION ITEMS
+Summary of final decisions and assigned tasks from the review meeting held on 2025-10-20.
+
+### Summary of Decisions
+- **C01 Claim:** Approved. Validated on 2025-10-14. Statement: "At 75% load, W-32DF uses 3.7% less fuel per kWh than W-26." (Basis: test-bed SFOC, ISO 3046, MGO).
+- **C04 Claim:** Approved. Validated on 2025-10-14. Statement: "W-46F has the lowest specific fuel consumption in the Wartsilli portfolio: 179 g/kWh at 75% load."
+- **C02 Claim:** Rejected. The phrasing "W-32DF is a zero-emission ready engine" cannot be used due to lack of validated zero-carbon fuel sources in current cycles.
+
+### Action Items
+
+| Action Item | Owner | Deadline |
+| :--- | :--- | :--- |
+| Remove rejected C02 "zero-emission ready" wording from all pending sales materials | Jussi Koskinen | 2025-10-31 |
+| Provide full methane slip breakdown for LNG lifecycle analysis | Jussi Koskinen / R&D Team | Early November |
+| Finalize LNG claim submission with methane slip data | Sales / R&D | Early November |
+
+[SYNTHETIC - Wartsilli test corpus | job P15 | model gemma4:12b]

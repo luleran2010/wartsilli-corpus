@@ -17,6 +17,7 @@ python generators/run_all.py --no-clean   # keep corpus files the current plan n
 ```
 Steps, in order: `gen_truth.py` -> `plan_defects.py` -> `render_tables.py` -> `render_prose.py` -> `make_eval.py`.
 `python generators/postprocess.py` re-cleans existing documents (duplicate headings, look-alike Unicode).
+`python generators/make_demo_corpus.py` copies a 55-file demonstration subset into `corpus_demo/` (the Storyteller demo workspace reads it); two extra planted defects there are listed in the script and are not in `eval/`.
 
 ## Where to change what
 | To change...                                | Edit                              |

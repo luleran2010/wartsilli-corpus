@@ -1,0 +1,116 @@
+USE-PHASE ASSUMPTIONS WORKSHOP
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-08-21
+
+HEADER AND ATTENDEES
+Date: 2025-08-21
+Meeting: Use-phase assumptions workshop
+Location: Microsoft Teams
+Time: 13:00-14:30
+
+Attendees:
+| Name | Role |
+| --- | --- |
+| Anna Virtanen | Sustainability Analyst |
+| Mikko Laine | Manager Fleet Services |
+| Jussi Koskinen | Sales Manager Marine |
+| Sanna Heikkinen | Project Coordinator (Note taker) |
+
+Agenda:
+- Review v2 methodology assumptions (approved 2024-03-15)
+- Container load percentage discrepancies
+- Power plant lifetime adjustments
+- Telemetry data coverage audit
+- Sales marketing claims alignment
+
+1. CONTAINER LOAD ASSUMPTION
+Discussion on the current 70% average load figure from the v2 methodology (approved 2024-03-15).
+
+*   **Mikko's input:** Presented actual fleet data from Fleet Services. Shows container engines are running at ~65% average load. 
+*   **The Gap:** There is a 5% discrepancy between our current model and real-world operations. 
+*   **Impact:** If we keep it at 70%, we might be overestimating efficiency in the use-phase calculations.
+*   **Anna's stance:** Needs to be careful with the shift. If we lower it, we have to justify why the v2 was higher. Is it a shift in trade routes or just better data collection now?
+*   **Jussi's concern:** He's worried that lowering the load percentage might negatively impact the "green" credentials of the W-32DF in sales pitches. He wants the numbers to look as favorable as possible for the upcoming tender cycle.
+*   **Comparison Table:**
+
+| Parameter | v2 Methodology (Current) | Fleet Data (Mikko) | Proposed Change |
+| --- | --- | --- | --- |
+| Container Average Load | 70% | 65% | 65% |
+
+*   **Action point:** Mikko to double-check if there are specific outliers in the 65% data that we should exclude before we commit to the new number in v3.
+*   **Note:** We need to decide if this 65% is a global average or just for specific regions. Mikko to clarify.
+
+2. POWER PLANT LIFETIME
+*   **Current status:** Reviewing the 25-year lifetime currently used in the v2 methodology (approved 2024-03-15).
+*   **Anna’s proposal:** Suggested bumping the figure to 30 years. 
+*   **Reasoning:** Alignment with long-term service agreements. If we want to reflect the true lifecycle of our power plants, the model needs to account for the fact that these units are designed to stay in service longer than the current 25-year cap.
+*   **Mikko's feedback:** Generally agrees but wants to ensure we aren't ignoring the maintenance overhead. If we extend the life to 30 years in the calculation, we need to be sure the "use-phase" impact doesn't look artificially low because of the spread over a longer period.
+*   **Jussi's take:** From a sales perspective, 30 years is a huge selling point for sustainability metrics. It helps the "long-term investment" narrative.
+*   **Discussion on consistency:** 
+    *   Current v2 (2024-03-15) = 25 years.
+    *   Proposed v3 = 30 years.
+*   **Risk:** Anna noted that changing this affects the annual carbon footprint per year of operation. We need to be consistent across all engine types, not just the container models.
+*   **Summary of points:**
+| Metric | v2 Methodology (Current) | Proposed v3 Update |
+| --- | --- | --- |
+| Power Plant Lifetime | 25 years | 30 years |
+| Alignment | Standard usage | Long-term service agreements |
+
+*   **Open question:** Does the 30-year extension apply to all engine models or just the high-durability units? Anna needs to check the technical specs for the smaller units before we finalize.
+
+3. TELEMETRY COVERAGE AND DATA GAPS
+*   **Data source check:** Mikko pulled the current numbers for telemetry connectivity.
+*   **The Situation:** Out of the 30 W-32DF engines delivered so far this year, only 14 are actually sending telemetry back to us. 
+*   **Why the gap?** 
+    *   Older vessels often lack the hardware infrastructure to push real-time data.
+    *   Some owners are simply refusing to share data due to privacy concerns or internal policies.
+*   **Confidence in the figures:** This is a big issue for the v3 methodology update. If we only have data for less than half of the new installs, how much can we trust the 65% average load figure Mikko presented?
+*   **Discussion on Representative Samples:** 
+    *   Jussi asked if we can just assume the 14 engines are "typical."
+    *   Anna disagreed—we need to be transparent about the data gap in the report.
+*   **Summary Table: Telemetry Status (Current Year)**
+
+| Engine Model | Total Units Delivered | Units Sending Telemetry | Connectivity Rate |
+|---|---|---|---|
+| W-32DF | 30 | 14 | 46.67% |
+
+*   **Risk:** If we rely too heavily on the 14 engines, we might miss outliers in the remaining 16 units.
+*   **Alternative:** Maybe we should weight the telemetry data differently in the use-phase calculations? 
+*   **Next Step:** Mikko to reach out to those specific owners who haven't opted in to see if there's a way to get "snapshot" data instead of live streams. We need to bridge this gap before the end of September.
+
+4. SALES QUESTIONS ABOUT CLAIMS
+*   **Jussi on marketing language:** Jussi wants to be able to tell customers flat out that the W-32DF is a "zero-emission ready engine." He’s getting pushback from some prospective clients who want a clear statement on future-proofing.
+*   **Anna’s pushback:** Hard no on that specific phrasing. Anna was very clear that "zero-emission ready" is not an approved term under the current sustainability framework. 
+*   **The "Why":** Anna explained that until we have the full methodology v3 finalized and validated, we can't make broad claims about zero-emission readiness. It’s a regulatory risk.
+*   **Compromise/Alternative:** Jussi needs to know what he *can* say. Anna suggested focusing on the dual-fuel capabilities and the specific carbon reduction percentages provided in the standard data sheets, rather than the "ready" terminology.
+
+| Proposed Claim | Status | Approved Alternative |
+| :--- | :--- | :--- |
+| "Zero-emission ready" | **REJECTED** | "Dual-fuel capable for low-carbon transition" |
+| "Full lifecycle carbon neutral" | **PENDING** | Refer to specific v2 methodology data |
+
+*   **Jussi's concern:** If we can't use the "zero-emission" hook, it makes the pitch harder against competitors who are being more aggressive with their wording.
+*   **Anna's note:** We have to stick to the facts to avoid greenwashing accusations. We'll look at the wording again once the v3 draft is circulating in late September.
+*   **Open question:** Can we create a "safe" cheat sheet for the sales team? Jussi wants a list of approved bullet points by the time v3 is drafted.
+
+DECISIONS AND ACTION ITEMS
+Summary of agreed changes for the upcoming methodology v3 update based on today's session (2025-08-21).
+
+**Key Decisions:**
+*   **Container Load:** We will move away from the v2 assumption of 70%. Based on Mikko’s fleet data, we will adopt the 65% average load for container engines in the new calculations.
+*   **Power Plant Lifetime:** Agreed to increase the assumption from 25 years to 30 years. This aligns our sustainability reporting with our long-term service agreements.
+*   **Marketing Language:** Confirmed that "zero-emission ready" is strictly prohibited. Sales must use approved terminology until v3 is finalized.
+
+**Action Items:**
+
+| Action Item | Owner | Deadline |
+| :--- | :--- | :--- |
+| Draft methodology v3 incorporating 65% load and 30-year lifetime | Anna Virtanen | 2025-09-30 |
+| Outreach to owners to see if telemetry gaps can be closed | Mikko Laine | 2025-09-15 |
+| Provide Sales with a list of approved "future-proofing" phrases | Anna Virtanen | 2025-09-20 |
+
+**Open Questions for next meeting:**
+*   How do we handle the specific risk of data gaps for the remaining 16 W-32DF engines?
+*   What is the specific threshold for "long-term" in the service agreements to ensure 30 years is fully defensible?
+
+[SYNTHETIC - Wartsilli test corpus | job P02 | model gemma4:12b]

@@ -1,0 +1,87 @@
+FLEET TELEMETRY DATA REVIEW
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-11-26
+
+HEADER AND ATTENDEES
+Date: 2025-11-26
+Topic: Fleet telemetry data review
+
+| Name | Role |
+| :--- | :--- |
+| Mikko Laine | Manager Fleet Services |
+| Anna Virtanen | Sustainability Analyst |
+| Petri Salo | Senior Test Engineer |
+| Sanna Heikkinen | Project Coordinator (Note taker) |
+
+1. TELEMETRY COVERAGE BY ENGINE TYPE
+Current status of telemetry integration for engines delivered in 2025 (as of 2025-11-26):
+
+| Engine Type | Units with Telemetry | Total Units Delivered | Coverage % |
+| :--- | :--- | :--- | :--- |
+| W-14 | 3 | 12 | 25.0% |
+| W-20 | 5 | 24 | 20.8% |
+| W-26 | 9 | 24 | 37.5% |
+| W-31 | 6 | 12 | 50.0% |
+| W-32DF | 14 | 30 | 46.7% |
+| W-34DF | 11 | 20 | 55.0% |
+| W-38 | 4 | 8 | 50.0% |
+| W-46F | 6 | 10 | 60.0% |
+| W-50DF | 5 | 10 | 50.0% |
+| W-25SG | 7 | 10 | 70.0% |
+| **Total** | **70** | **160** | **43.75%** |
+
+*   Low coverage on W-14 and W-20 units—need to find out why owners are hesitating.
+*   W-25SG is looking strongest at 70% coverage, but still need more.
+*   Issues with data continuity: several exports are missing months of data. Mikko to provide the specific list of vessels with gaps.
+*   Load factor observation: current container average load is sitting close to the 65% figure we used in methodology v3. 
+*   Discussion on "telemetry vs. methodology": agreed that because 70 of 160 units are only sending data, we can't rely on it fully yet. 
+*   Current stance: use telemetry to validate/check our existing assumptions, but don't swap the methodology out for live data until we get those numbers up.
+*   Open question: Is the lack of telemetry on W-20 due to hardware issues or just owner preference? Mikko to check.
+
+2. DATA QUALITY
+Petri pointed out some inconsistencies in the raw exports. Major issue: missing months in several telemetry streams. Hard to do a continuous trend analysis when data gaps are this wide. Mikko is going to provide a specific list of the affected vessels so we can see if it's a hardware/sensor issue or just downtime.
+
+Regarding the load factors, the current telemetry data is looking decent. Observed container average load is close to the 65% used in methodology v3. This is a good sign for the accuracy of our current models, but we can't rely on it entirely yet given the patchy coverage.
+
+Summary of quality observations (as of 2025-11-26):
+
+| Issue Type | Status | Impact on Reporting |
+| :--- | :--- | :--- |
+| Missing Months | High | Affects longitudinal trend analysis |
+| Load Factor | Stable | Aligns with 65% methodology v3 |
+| Sensor Variance | Moderate | Needs more sampling from W-26 and W-32DF |
+
+Decision: telemetry is used to check assumptions, not to replace them, until coverage improves. Need to be careful not to over-index on the 70 units currently reporting.
+
+3. USE IN CATEGORY 11
+Discussed how we actually use this data for Category 11 reporting. Main point: telemetry is a validation tool right now, not a primary source. Because we only have 70 of 160 units sending data (as of 2025-11-26), we can't swap out the methodology assumptions yet. 
+
+Current stats for verification:
+- W-14: 3 of 12
+- W-20: 5 of 24
+- W-26: 9 of 24
+- W-31: 6 of 12
+- W-32DF: 14 of 30
+- W-34DF: 11 of 20
+- W-38: 4 of 8
+- W-46F: 6 of 10
+- W-50DF: 5 of 10
+- W-25SG: 7 of 10
+
+The fact that the observed container average load is close to the 65% from methodology v3 is huge for our credibility. It proves our baseline is realistic. However, until we get better coverage on the W-14 and W-20 lines, we have to stick to the current assumptions. We'll use the telemetry to "sanity check" the numbers. If the data starts drifting from the 65% mark, that's when we trigger a methodology review.
+
+DECISIONS AND ACTION ITEMS
+Summary of agreed points and next steps from the review held on 2025-11-26.
+
+### Key Decisions
+- Telemetry data remains a validation tool only. We will not replace current methodology assumptions with telemetry-derived figures until coverage is significantly higher.
+- The 65% load factor from methodology v3 remains the standard for Category 11 reporting as it aligns with current observed container averages.
+
+### Action Items
+| Action Item | Owner | Deadline |
+| :--- | :--- | :--- |
+| Identify and list specific vessels with missing months in telemetry exports | Mikko Laine | 2025-12-15 |
+| Contact ship owners to coordinate installation of telemetry on remaining units | Mikko Laine | 2025-12-30 |
+| Establish quarterly comparison report between telemetry loads and methodology assumptions | Anna Virtanen | 2026-01-30 |
+
+[SYNTHETIC - Wartsilli test corpus | job P16 | model gemma4:12b]

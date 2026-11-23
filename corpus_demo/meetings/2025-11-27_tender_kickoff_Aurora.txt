@@ -1,0 +1,81 @@
+TENDER KICKOFF - AURORA CRUISES OY
+Author: Sanna Heikkinen, Project Coordinator
+Date: 2025-11-27
+
+HEADER AND ATTENDEES
+Date: 2025-11-27
+Meeting: Aurora Cruises Oy Tender Kickoff
+Location: Microsoft Teams
+
+| Name | Role |
+| :--- | :--- |
+| Jussi Koskinen | Sales Manager Marine |
+| Anna Virtanen | Sustainability Analyst |
+| Petri Salo | Senior Test Engineer |
+| Sanna Heikkinen | Project Coordinator (Note taker) |
+
+1. CUSTOMER REQUEST
+Aurora Cruises Oy is looking to outfit a new 3,200-passenger cruise ship with a total of 4 engines. Based on the initial request received on 2025-11-24, we are proposing the W-34DF model for this project. 
+
+The submission deadline is 2026-02-27, so we need to move fast on the technical specs. Key requirements from the customer:
+- Full lifetime tCO2e per engine.
+- Explicit list of all underlying assumptions.
+- Detailed methane slip data.
+
+Anna noted that we must stick to methodology v3 for these calculations. This assumes a 60% average load specifically for cruise ship operations and a 25 years lifetime. Based on this, the per-engine lifetime figure is 480,002 tCO2e.
+
+Petri highlighted that fuel consumption figures must come strictly from FAT test-bed data. For the W-34DF, we are looking at 185 g/kWh at 75% load as the standard reference point.
+
+2. ENGINE DATA AND FIGURES
+Discussion on the specific figures for the W-34DF. We need to be very careful here because Aurora is asking for the full lifetime tCO2e per engine. 
+
+Anna confirmed we are sticking to methodology v3 for the calculations. This means we use the 60% average load specifically for cruise ships and a 25 years lifetime. Based on this, the figure to present is 480,002 tCO2e per engine. 
+
+Petri was firm about the fuel consumption data. He insists we only quote figures from the FAT test-bed data. We cannot use any estimated figures or older lab data. The specific data point for the W-34DF is 185 g/kWh at 75% load. 
+
+| Parameter | Value | Basis / Source |
+| :--- | :--- | :--- |
+| Engine Model | W-34DF | Proposed for Aurora |
+| Average Load | 60% | Cruise ship standard (v3) |
+| Lifetime | 25 years | Methodology v3 |
+| Lifetime Emissions | 480,002 tCO2e | Per engine calculation |
+| Fuel Consumption | 185 g/kWh | FAT test-bed data at 75% load |
+
+Petri mentioned we need to double-check the methane slip figures against the FAT results before the 2026-02-27 deadline. We need to make sure the assumptions listed in the proposal align perfectly with these test-bed results to avoid any discrepancies during the audit.
+
+3. CLAIMS AND WORDING
+Discussed specific phrasing for the proposal. We need to be very careful not to overpromise on the "green" aspects since Aurora is quite strict on the technical audit.
+
+Jussi and Anna agreed on the following constraints for the wording:
+
+| Claim ID | Description | Status | Instruction |
+| --- | --- | --- | --- |
+| C01 | High-efficiency marine power | Approved | Use in primary pitch |
+| C04 | Optimized methane slip control | Approved | Include in technical specs |
+| C02 | Zero-emission ready | Rejected | **Do not use** in any part of the tender |
+
+Petri was very clear: we cannot use any "estimated" performance ranges that aren't backed by the FAT test-bed data. Every performance claim must link back to the W-34DF 185 g/kWh at 75% load figure. 
+
+Regarding the methane slip, Anna warned that we should only use the specific methodology v3 values. We shouldn't use any marketing fluff about "minimal" slip; it has to be the hard data.
+
+Jussi to draft the initial response draft by next week. Anna needs to do a final sanity check on every single emission number before we hit send on 2026-02-27.
+
+DECISIONS AND ACTION ITEMS
+Summary of key decisions and the immediate roadmap for the Aurora Cruises Oy tender (deadline 2026-02-27).
+
+### Finalized Technical Positions
+- **Emissions Methodology:** Confirmed use of methodology v3. All figures must reflect the 60% average load and 25 years lifetime.
+- **Core Figure:** The 480,002 tCO2e per engine figure is locked for the proposal.
+- **Fuel Data Source:** Only FAT test-bed data to be used. Specifically, the W-34DF 185 g/kWh at 75% load standard is the only permitted reference.
+- **Marketing/Claims:** C01 and C04 are approved for the pitch. C02 (Zero-emission ready) is strictly forbidden from the final documentation.
+
+### Action Items
+
+| Task | Owner | Deadline |
+| --- | --- | --- |
+| Draft full tender response based on agreed claims and figures | Jussi | 2025-12-15 |
+| Verify all emissions calculations against methodology v3 | Anna | 2025-12-20 |
+| Final technical review of W-34DF specs | Petri | 2025-12-22 |
+| Internal sign-off before submission | Sanna | 2026-02-10 |
+
+[SYNTHETIC - Wartsilli test corpus | job KICK-T2 | model gemma4:12b]

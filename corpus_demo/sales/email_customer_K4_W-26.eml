@@ -1,0 +1,109 @@
+X-Synthetic: SYNTHETIC - Wartsilli test corpus | job CUSTMAIL-K4 | model gemma4:12b
+
+From: Jussi Koskinen, Sales Manager Marine
+To: Johan Berg, Newbuilding Manager, Kvarken Line AB
+Date: 2025-11-21 11:00
+Subject: Re: W-26 for Kvarken Line AB - fuel consumption and lifetime emissions
+
+Dear Johan,
+
+Thank you for your follow-up regarding the methodology behind our emissions calculations. I am happy to clarify the underlying assumptions used to derive the figures for the Aurora Spirit.
+
+The calculations provided in my previous email were generated using our internal methodology version 3. To arrive at the annual figure of 9,421 tCO2e and the lifetime figure of 235,527 tCO2e per engine, we applied the following operational parameters:
+
+- An annual operation of 6000 running hours.
+- An average load of 65%.
+- A projected vessel lifetime of 25 years.
+
+These assumptions are standard for the Aurora Spirit container vessel configuration and are used to ensure consistency across our reporting for the 2 x W-26 propulsion system. Please note that as these engines are configured for MGO, methane slip in gas mode is not applicable to these figures.
+
+If your sustainability committee requires a more technical walkthrough of these parameters or the specific fuel consumption data—which includes the 190 g/kWh at 75% load and 197 g/kWh at 100% load—I would be more than happy to arrange a call. Please let me know your availability, and I can coordinate a meeting with our technical team to support your submission.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Johan Berg, Newbuilding Manager, Kvarken Line AB
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-19 08:10
+Subject: Re: W-26 for Kvarken Line AB - fuel consumption and lifetime emissions
+
+Dear Jussi,
+
+Thank you for providing the specific fuel consumption data and the calculated lifetime emissions for the Aurora Spirit. The breakdown for the 2 x W-26 engines is very helpful for our reporting.
+
+I have reviewed the figures you provided, specifically the lifetime emissions of 235,527 tCO2e per engine and the annual figure of 9,421 tCO2e. Before I submit these to our sustainability committee, I would like to verify the underlying methodology. You mentioned that these calculations are based on 6000 running hours per year and a 65% average load over a 25 years lifetime.
+
+Could you please confirm if these assumptions accurately reflect the expected operational profile for a container vessel of this class? We want to ensure that the 65% average load aligns with our projected voyage patterns to avoid any discrepancies in our long-term carbon footprint projections.
+
+Best regards,
+
+Johan Berg
+Newbuilding Manager
+Kvarken Line AB
+
+-----Original message-----
+From: Jussi Koskinen, Sales Manager Marine
+To: Johan Berg, Newbuilding Manager, Kvarken Line AB
+Date: 2025-11-17 14:45
+Subject: Re: W-26 for Kvarken Line AB - fuel consumption and lifetime emissions
+
+Dear Johan,
+
+Thank you for your email regarding the emissions planning for the Aurora Spirit. It is a pleasure to assist you with these granular details to ensure your sustainability reporting is as accurate as possible.
+
+Regarding the propulsion system for the Aurora Spirit, which is configured with 2 x W-26 engines, I have compiled the specific fuel consumption data you requested. Please note that the figures below are based on the ISO 3046 standards for MGO (diesel-equivalent) as measured on our test bed.
+
+The W-26 engine, which provides a power output of 3.9 MW, exhibits the following specific fuel consumption curve:
+- 25% load: 216 g/kWh
+- 50% load: 198 g/kWh
+- 75% load: 190 g/kWh
+- 100% load: 197 g/kWh
+
+To provide the lifetime emissions projections you need for your internal reporting, I have applied our standard methodology v3. For these calculations, we have used the following operational assumptions:
+- Annual running hours: 6000 hours
+- Average load: 65%
+- Vessel lifetime: 25 years
+
+Based on these specific parameters, the projected emissions for a single W-26 engine are as follows:
+- Annual emissions: 9,421 tCO2e
+- Lifetime emissions: 235,527 tCO2e
+
+Please keep in mind that since the W-26 is configured for MGO, methane slip in gas mode is not applicable to these figures. 
+
+If you are comparing these figures against other models in our portfolio for your report, it is worth noting that the W-46F currently holds the lowest specific fuel consumption in the Wartsilli portfolio at 179 g/kWh at 75% load. Additionally, for your reference regarding higher power requirements, the W-32DF uses 3.7% less fuel per kWh than the W-26 when operating at 75% load.
+
+I hope this data provides the clarity needed for your carbon footprint projections. Please let me know if you require any further documentation or technical specifications.
+
+Best regards,
+
+Jussi Koskinen
+Sales Manager Marine
+Wartsilli Oyj
+
+-----Original message-----
+From: Johan Berg, Newbuilding Manager, Kvarken Line AB
+To: Jussi Koskinen, Sales Manager Marine
+Date: 2025-11-14 09:30
+Subject: W-26 for Kvarken Line AB - fuel consumption and lifetime emissions
+
+Dear Jussi,
+
+I hope this email finds you well.
+
+I am currently in the process of finalizing the internal emissions planning and carbon footprint projections for our upcoming container vessel, the Aurora Spirit. As part of our sustainability reporting requirements, we need to provide a granular breakdown of the expected fuel consumption and the resulting lifetime emissions for the propulsion system.
+
+As you know, the Aurora Spirit is configured with 2 x W-26 engines. To ensure our projections are accurate and aligned with your technical specifications, could you please provide the specific fuel consumption figures and the total lifetime emissions per engine? Specifically, I would appreciate it if you could list the consumption data across the various load points (25%, 50%, 75%, and 100%) as per the ISO 3046 standards.
+
+Furthermore, it is essential that you clarify the underlying assumptions used to calculate these figures—such as the annual running hours, the average load percentage assumed, and the total design lifetime of the vessel. This transparency is vital for our internal audit trail.
+
+I look forward to receiving these details at your earliest convenience.
+
+Best regards,
+
+Johan Berg
+Newbuilding Manager
+Kvarken Line AB
